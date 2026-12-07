@@ -2777,12 +2777,15 @@
         {
           "article_ids": [],
           "attempted_at": "2026-12-07T01:46:11.965344+00:00",
+          "chat_id": "8377161362",
           "id": "5a87cda184c0658187c85283:3",
-          "status": "sending",
+          "message_id": 20,
+          "sent_at": "2026-12-07T01:46:13.969676+00:00",
+          "status": "sent",
           "text": "<i>[Parte 3/3]</i>\n\n\n─────────────────────\n<i>Observações por feed nesta coleta: https://www.agencialupa.org/feed/: 0 candidatos na janela; https://www.economist.com/international/rss.xml: 0 candidatos na janela.</i>\n<i>Revisão de fidelidade às evidências concluída em 06/12/2026 às 22:45:58 (Brasília).</i>"
         }
       ],
-      "status": "partial"
+      "status": "complete"
     }
   ],
   "schema_version": 1
