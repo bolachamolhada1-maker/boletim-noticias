@@ -1853,6 +1853,927 @@
         }
       ],
       "status": "complete"
+    },
+    {
+      "created_at": "2026-12-07T01:45:58.240184+00:00",
+      "destination": "8377161362",
+      "editorial": {
+        "bulletin": {
+          "approval": {
+            "conjunto": "f8499d5666ee130c34aee57e8486ca7fac2ef9c9d4e7f597c3629445c0c96448",
+            "events": {
+              "626e37ce78e94bb9": "retomada-operacoes-pan-am-2027",
+              "938430b8b3c05172": "queda-f16-estreito-hormuz-2026",
+              "a171c019820c724e": "eleicao-suplementar-sarutaia-sp-2026",
+              "be63e61007fe5066": "prisao-uruguaio-interpol-buzios-2026",
+              "c449317f94f09d60": "eleicao-suplementar-sao-miguel-do-gostoso-rn-2026",
+              "d48e286f37b73b30": "formacao-governo-israel-eisenkot-2026",
+              "f14a9f703dfd342e": "STF-validacao-lei-dosimetria-brasil-2026"
+            },
+            "items": {
+              "626e37ce78e94bb9": "c4931630271ce394bb8715201c32fddb4f4b3d3082054e4f065bea317de7aebf",
+              "938430b8b3c05172": "bda58b7d0b39f0b7890c4a2f9ece6ee8a1fff8eefd51783575bbc43bcfbd6df3",
+              "a171c019820c724e": "6d206b2fba660b9a3114e9015830244166a11be121a653c391ff481d5d9c9737",
+              "be63e61007fe5066": "94e55a30a63e6b475c12f9ac2e08f46689030a9e5b998bb0fffdeee971733cfc",
+              "c449317f94f09d60": "6fcdc4b17f2dade57d53f584958b19159a746bac225fd2cd8950930adb7888c7",
+              "d48e286f37b73b30": "95fca513db00be38b5dfa95f84f5a20e2b9b920e69eea3bcca1a5f443c06b8f6",
+              "f14a9f703dfd342e": "bd26f3d022eca822bd8fe972074a99bd7c36ac93689de71b1fc8eb5712bd628c"
+            },
+            "panorama": "8d27360469706eeb1238ab4c8b00e0d502fd501a900c6fd443e8cfb1625f254c",
+            "reviewed_at": "2026-12-07T01:45:58.234210+00:00"
+          },
+          "noticias": [
+            {
+              "article_id": "f14a9f703dfd342e",
+              "consequencias": null,
+              "contexto": "A lei foi vetada pelo presidente Lula em janeiro, mas o Congresso derrubou o veto em abril. O ministro Alexandre de Moraes suspendeu sua aplicação em maio, liberando o caso para julgamento apenas em novembro.",
+              "divergencias": "Partidos políticos e a ABI contestam a constitucionalidade da lei, alegando violação aos princípios de individualização da pena, isonomia e separação de Poderes.",
+              "evidence_ids": [
+                "f14a9f703dfd342e",
+                "4675d0cd2c6b31a9"
+              ],
+              "fonte_nome": "Deutsche Welle — DW",
+              "fonte_url": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-br-1031-rdf",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Supremo Tribunal Federal formou maioria para declarar constitucional a Lei da Dosimetria (Lei 15.402/2026). A norma, que altera critérios de cálculo de penas e progressão de regime, pode beneficiar centenas de condenados pelos atos de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. O julgamento, realizado em plenário virtual, conta com votos favoráveis dos ministros Alexandre de Moraes, Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Nunes Marques e Flávio Dino. A aplicação da lei não é automática e dependerá de solicitações individuais de revisão de cálculos pelos condenados.",
+              "tema": "Política",
+              "titulo": "STF forma maioria para validar Lei da Dosimetria"
+            },
+            {
+              "article_id": "c449317f94f09d60",
+              "consequencias": null,
+              "contexto": "A eleição suplementar foi regida pela Resolução nº 189/2026 do TRE-RN, após o processo de cassação originado por uma Ação de Investigação Judicial Eleitoral.",
+              "divergencias": null,
+              "evidence_ids": [
+                "c449317f94f09d60"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/06/jean-dos-morros-e-eleito-prefeito-de-sao-miguel-do-gostoso-em-eleicao-suplementar.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O candidato Jean dos Morros foi eleito prefeito de São Miguel do Gostoso (RN) neste domingo (6) em eleição suplementar, obtendo 82,35% dos votos válidos. O pleito foi convocado pela Justiça Eleitoral após a cassação do mandato do prefeito eleito em 2024, Leonardo Teixeira da Cunha. O novo gestor governará até dezembro de 2028. A eleição ocorreu em 14 locais de votação, com comparecimento de 76,78% do eleitorado apto.",
+              "tema": "Política",
+              "titulo": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso"
+            },
+            {
+              "article_id": "a171c019820c724e",
+              "consequencias": null,
+              "contexto": "A cassação original foi confirmada pelo TRE-SP, que também afastou a inelegibilidade de oito anos aplicada inicialmente aos envolvidos.",
+              "divergencias": null,
+              "evidence_ids": [
+                "a171c019820c724e"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/moises-antunes-e-eleito-prefeito-de-sarutaia-em-eleicao-suplementar.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Moisés Antunes (Podemos) foi eleito prefeito de Sarutaiá (SP) com 55,07% dos votos válidos em eleição suplementar realizada neste domingo (6). O pleito foi necessário após a cassação, em 2025, do mandato do ex-prefeito João Antônio Fuloni por abuso de poder político e compra de votos. O novo prefeito, que já havia concorrido ao cargo em 2024, terá mandato até o final de 2028.",
+              "tema": "Política",
+              "titulo": "Moisés Antunes vence eleição suplementar em Sarutaiá"
+            },
+            {
+              "article_id": "938430b8b3c05172",
+              "consequencias": null,
+              "contexto": "O incidente ocorreu em um ambiente operacional dinâmico, marcado por ameaças aéreas iranianas contra o transporte comercial na região.",
+              "divergencias": "O Irã afirmou que o caça foi atingido por um míssil disparado por outro F-16 americano devido a falhas técnicas.",
+              "evidence_ids": [
+                "938430b8b3c05172",
+                "c31cd27e5329f7bc"
+              ],
+              "fonte_nome": "BBC News",
+              "fonte_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Comando Central dos EUA (Centcom) informou que um caça F-16 caiu próximo ao Estreito de Hormuz após ser atingido por outra aeronave americana em um incidente classificado como \"alvo incorreto\". O piloto ejetou-se com sucesso e foi resgatado por um barco drone, permanecendo em boas condições. O Pentágono determinou a substituição do termo \"fogo amigo\" por \"alvo incorreto\" para descrever engajamentos acidentais entre forças aliadas. O Irã alegou que a queda ocorreu devido a falhas nos sistemas de controle dos EUA.",
+              "tema": "Segurança",
+              "titulo": "EUA investigam queda de F-16 como 'alvo incorreto'"
+            },
+            {
+              "article_id": "d48e286f37b73b30",
+              "consequencias": null,
+              "contexto": "Netanyahu enfrentava dificuldades para manter a maioria parlamentar após as eleições recentes.",
+              "divergencias": null,
+              "evidence_ids": [
+                "d48e286f37b73b30",
+                "a8072121301235e0"
+              ],
+              "fonte_nome": "BBC News Brasil",
+              "fonte_url": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "Gadi Eisenkot, ex-chefe das Forças Armadas de Israel, comunicou ao presidente Isaac Herzog que obteve apoio para formar um novo governo, sinalizando o possível fim da gestão de Binyamin Netanyahu. O anúncio ocorreu próximo ao encerramento do prazo de 28 dias para a formação de uma coalizão. A viabilidade do novo governo ainda depende de uma votação no Parlamento (Knesset).",
+              "tema": "Política",
+              "titulo": "Eisenkot anuncia prontidão para formar novo governo em Israel"
+            },
+            {
+              "article_id": "626e37ce78e94bb9",
+              "consequencias": null,
+              "contexto": "A Pan Am original encerrou atividades em 1991. Desde então, diversas tentativas de retomar a marca foram realizadas sem sucesso duradouro.",
+              "divergencias": null,
+              "evidence_ids": [
+                "626e37ce78e94bb9"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-infra/pan-am-planeja-voltar-a-operar-em-2027-com-so-um-aviao-e-voos-fretados/",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "Investidores americanos planejam relançar a marca Pan Am em 2027, utilizando inicialmente um único Airbus A320-200 para voos fretados. A empresa solicitou autorização ao Departamento de Transportes dos EUA para operar voos domésticos e internacionais sob demanda. O projeto, liderado por Ed Wegel, prevê despesas iniciais de US$ 5,35 milhões. A operação depende de certificações da FAA e autorizações econômicas governamentais.",
+              "tema": "Economia",
+              "titulo": "Pan Am planeja retomar operações em 2027"
+            },
+            {
+              "article_id": "be63e61007fe5066",
+              "consequencias": null,
+              "contexto": "A prisão atende a uma solicitação cautelar das autoridades uruguaias enviada ao Brasil.",
+              "divergencias": null,
+              "evidence_ids": [
+                "be63e61007fe5066"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/uruguaio-procurado-pela-interpol-e-preso-em-acao-da-policia-federal-em-buzios-no-rj.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Um cidadão uruguaio, alvo de uma Difusão Vermelha da Interpol, foi preso na madrugada deste domingo (6) em Armação dos Búzios, no Rio de Janeiro. A operação foi conduzida pelo Núcleo de Cooperação Internacional da Polícia Federal com apoio da Guarda Civil Municipal. O homem, foragido da Justiça do Uruguai há quatro meses, teve a prisão preventiva decretada pelo Supremo Tribunal Federal para fins de extradição. Ele permanece à disposição da Justiça fluminense enquanto aguarda os trâmites legais do processo.",
+              "tema": "Segurança",
+              "titulo": "Uruguaio procurado pela Interpol é preso em Búzios"
+            }
+          ],
+          "panorama": "O Supremo Tribunal Federal formou maioria para validar a Lei da Dosimetria, norma que pode reduzir penas de condenados pelos atos de 8 de janeiro, incluindo o ex-presidente Jair Bolsonaro. Paralelamente, o cenário político nacional registrou a realização de eleições suplementares para prefeituras em diversos municípios brasileiros.",
+          "shortages": {
+            "BR": 0,
+            "MUNDO": 0
+          }
+        },
+        "catalog": [
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "be63e61007fe5066",
+            "published_at": "2026-12-07T00:59:25+00:00",
+            "selection_rank": 1,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Um uruguaio procurado pela Interpol foi preso na madrugada deste domingo (6) em Armação dos Búzios pela Polícia Federal PF Um uruguaio procurado internacionalmente foi preso na madrugada deste domingo (6) em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. Segundo a Polícia Federal, o homem, que não teve o nome divulgado, estava foragido da Justiça do Uruguai havia cerca de quatro meses e era alvo de uma Difusão Vermelha da Interpol, mecanismo de cooperação policial internacional utilizado para localizar e prender foragidos para fins de extradição. A prisão foi realizada por agentes do Núcleo de Cooperação Internacional da Polícia Federal no Rio de Janeiro (NCI/Interpol), com apoio da Guarda Civil Municipal de Búzios. 📱 Siga o canal do g1 Região dos Lagos no WhatsApp. Agora no g1 A ação cumpriu um mandado de prisão preventiva para fins de extradição expedido pelo Supremo Tribunal Federal (STF). De acordo com a PF, as autoridades uruguaias solicitaram a prisão cautelar do suspeito ao Brasil para viabilizar sua extradição ao país de origem. O crime cometido por ele não foi informado pelas autoridades. O preso foi encaminhado ao sistema prisional do estado do Rio de Janeiro, onde permanecerá à disposição da Justiça enquanto aguarda os trâmites do processo de extradição.",
+            "title": "Uruguaio procurado pela Interpol é preso em ação da Polícia Federal em Búzios, no RJ",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/uruguaio-procurado-pela-interpol-e-preso-em-acao-da-policia-federal-em-buzios-no-rj.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "corpo não identificado ou ambíguo",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "d48e286f37b73b30",
+            "published_at": "2026-12-06T22:07:43+00:00",
+            "selection_rank": 2,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Anúncio foi feito horas antes do fim do prazo de 28 dias para que Eisenkot conseguisse formar uma coalizão e se tornar primeiro-ministro. Seu governo ainda precisará passar por uma votação no Parlamento, o Knesset.",
+            "title": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "4b0b8c854db34ada",
+            "published_at": "2026-12-06T18:00:00+00:00",
+            "selection_rank": 3,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O governo de São Paulo repassou R$ 3,86 bilhões aos municípios do estado no atual mandato de Tarcísio de Freitas (Republicanos), uma média anual de R$ 965 milhões. As transferências são coordenadas pela Secretaria de Governo e Relações Institucionais. Leia mais (12/06/2026 - 15h00)",
+            "title": "Governo Tarcísio repassou R$ 3,86 bilhões a municípios durante o mandato",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-tarcisio-repassou-r-386-bilhoes-a-municipios-durante-o-mandato.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "8efd56d41e838249",
+            "published_at": "2026-12-07T01:04:28+00:00",
+            "selection_rank": 4,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
+            "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html"
+          },
+          {
+            "body": "Sob pressão política e após mais de seis meses de suspensão, o Supremo Tribunal Federal (STF) começou a julgar nesta sexta-feira (04/12) a constitucionalidade da Lei da Dosimetria. A análise ocorre no plenário virtual, e os ministros podem votar até 15 de dezembro. Cinco ministros votaram nesta sexta-feira, todos eles a favor da constitucionalidade da nova lei. Os ministros Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Nunes Marques acompanharam o voto do relator, Alexandre de Moraes. Neste domingo, o ministro Flávio Dino também votou a favor da constitucionalidade da lei, apesar de ter feito ressalvas quanto ao que chamou de falhas técnicas na redação da lei. Ele apelou ao Congresso para que corrija as distorções. Com o voto de Dino, o STF tem maioria, entre o total de dez ministros, para considerar constitucional a lei da dosimetria. Com a validação da lei, até 549 réus e condenados pelos atos de 8 de janeiro de 2023 devem ser beneficiados, segundo estimativa da Associação dos Familiares e Vítimas do 8 de Janeiro (Asfav). Entre eles, o ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses de prisão por crimes contra a democracia. Em janeiro deste ano, o presidente Luiz Inácio Lula da Silva vetou a norma integralmente, mas o Congresso derrubou a decisão em abril. Um dia após a promulgação, em 8 de maio, a Lei 15.402/2026 teve sua aplicação suspensa pelo ministro Alexandre de Moraes, relator do caso. Quatro ações diretas de inconstitucionalidade (ADIs), propostas por partidos políticos e pela Associação Brasileira de Imprensa (ABI), contestam a regra. Moraes liberou as ações para julgamento em 19 de novembro, após reunião com o presidente do Senado, Davi Alcolumbre, e o presidente da Câmara, Hugo Motta. O ministro rejeitou ainda um pedido para levar o caso ao plenário presencial. Na última terça-feira, a coalizão Pacto pela Democracia, que reúne mais de 200 organizações, pediu ao STF que declare a lei inconstitucional e julgue a matéria sem interferência de disputas políticas. Nos bastidores do tribunal, a expectativa é de que a lei sobreviva ao julgamento. O que é a Lei da Dosimetria A norma altera regras de dosimetria, cálculo usado para fixar a pena de um condenado, e também modifica critérios da execução penal. Se o STF validar a constitucionalidade da norma, as principais alterações serão: Fim da soma das penas: quando os crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito ocorrerem no mesmo contexto, passa a valer apenas a pena do delito mais grave, acrescida de um aumento definido pelo juiz. A regra se aplica mesmo quando o réu tiver agido com intenções distintas em cada crime. Redutor de multidão: a pena poderá ser reduzida de um terço a dois terços nos casos de crimes praticados em contexto de multidão, desde que o condenado não tenha financiado, organizado ou liderado os atos. Progressão de regime: a regra geral para a passagem do regime fechado para o semiaberto passa a exigir o cumprimento de apenas um sexto da pena. Nos crimes cometidos com violência ou grave ameaça, o percentual continua sendo de 25%, ou de 30% para reincidentes. Já os crimes contra o Estado Democrático de Direito permanecem submetidos à fração de um sexto mesmo quando envolvem violência. Remição: presos em regime domiciliar passam a obter abatimento da pena por trabalho e estudo. O alcance de cada dispositivo varia de acordo com o crime. O fim da soma das penas e o redutor de multidão valem apenas para os crimes contra a democracia. Não afetam condenações por organização criminosa, dano qualificado ou deterioração de patrimônio, por exemplo. Já as alterações sobre progressão de regime e remição alcançam todo o sistema prisional, ressalvadas as exceções citadas. Ao derrubar o veto presidencial, o Congresso recuou e impediu a extensão dos benefícios a condenados por crimes hediondos, milícias e feminicídio. Na prática, a lei reduz o tempo de prisão dos condenados pelos atos de 8 de janeiro e acelera a saída do regime fechado. Por ser potencialmente mais benéfica, pode ser aplicada retroativamente. \"A Constituição admite a retroação da lei penal em benefício do réu, inclusive para situações já transitadas em julgado\", afirma Elival da Silva Ramos, professor titular de Direito Constitucional da USP. Se mantidas, as mudanças beneficiam, portanto, militares acusados de participação na trama golpista, como Walter Braga Netto, Almir Garnier, Augusto Heleno e Paulo Sérgio Nogueira. No caso de Bolsonaro, os cálculos mais conservadores avaliam que ele poderia reduzir sua pena para cerca de 22 anos e deixar o regime fechado em pouco mais de três anos (leia mais abaixo). A redução das penas, porém, não é automática. Cada condenado precisará pedir ao STF a revisão dos cálculos. O que o STF julga As ações agora questionam o fim da soma das penas para os crimes contra a democracia, o redutor para crimes cometidos em contexto de multidão e a progressão de regime após o cumprimento de um sexto da pena.. Os autores afirmam que a norma viola princípios constitucionais: o da individualização da pena, segundo o qual a punição deve levar em conta as circunstâncias específicas da conduta de cada réu; o da isonomia, por supostamente conferir tratamento mais favorável aos condenados por crimes contra a democracia; e o da separação dos Poderes, sob o argumento de que o Congresso estaria alterando efeitos concretos de condenações impostas pelo Judiciário. Também apontam possíveis vícios de tramitação. Os autores sustentam que o Senado promoveu alterações substanciais sem devolver o texto à Câmara e que o Congresso derrubou apenas parte de um veto que havia sido apresentado de forma integral. PSOL, Rede e ABI, por exemplo, afirmam que a lei inverte a lógica do sistema penal ao permitir que quem atentou contra a ordem democrática cumpra pena em condições mais favoráveis do que autores de crimes violentos comuns. Em manifestação favorável à inconstitucionalidade, a Advocacia-Geral da União (AGU) inse",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "f14a9f703dfd342e",
+            "published_at": "2026-12-06T15:09:00+00:00",
+            "selection_rank": 5,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "Norma contestada por partidos pode beneficiar centenas de condenados pelos ataques de 8 de janeiro, com impacto no cálculo das sanções e na passagem para regimes menos rigorosos.",
+            "title": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "Um grupo de investidores norte-americanos planeja retomar as operações da Pan Am (Pan American World Airways) em 2027 com um único Airbus A320-200 usado. A empresa responsável pelo projeto solicitou autorização ao Departamento de Transportes dos Estados Unidos em 25 de novembro. As informações foi divulgada pelos sites especializados em aviação AeroCorner em 1º de dezembro. Sediada em Miami, a nova companhia aérea ainda não dispõe de aeronaves. O plano é iniciar as operações com um avião arrendado para a realização de voos fretados sob demanda. Inicialmente, os clientes terão de contratar a aeronave inteira, sem a possibilidade de comprar passagens individuais. [shortcode-newsletter] A empresa pretende ampliar gradualmente sua frota e passar a comercializar assentos em voos fretados entre o nordeste dos Estados Unidos e o Caribe e entre Miami e a América Latina. A retomada dos voos comerciais regulares é um objetivo de longo prazo. Segundo o AeroCorner, a companhia estima despesas de US$ 5,35 milhões antes do início das operações e de US$ 17,3 milhões no 1º ano de atividade. O projeto é capitaneado por investidores que adquiriram os direitos da marca Pan Am em 2024. A empresa é comandada por Ed Wegel, fundador da companhia de fretamentos Global Crossing Airlines. O executivo também participou de uma tentativa de relançar a Eastern Air Lines. O início das operações depende da autorização econômica do Departamento de Transportes e da certificação operacional da FAA (Administração Federal de Aviação, na sigla em inglês). Ainda não há uma data definida para o 1º voo. HISTÓRIA DA PAN AM Fundada em 1927, a Pan Am foi uma das principais companhias aéreas do mundo no século 20. Foi pioneira na popularização dos voos comerciais com aeronaves a jato e na utilização do Boeing 747, conhecido como Jumbo. A companhia encerrou suas atividades em 4 de dezembro de 1991, depois de enfrentar dificuldades financeiras e entrar com um pedido de proteção contra credores. Desde então, diferentes grupos empresariais tentaram, sem sucesso duradouro, retomar as operações da marca.",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "626e37ce78e94bb9",
+            "published_at": "2026-12-07T00:00:37+00:00",
+            "selection_rank": 6,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Companhia aérea que encerrou suas atividades há 35 anos solicita autorização ao governo dos EUA para realizar voos fretados domésticos e internacionais",
+            "title": "Pan Am planeja voltar a operar em 2027 com só um avião e voos fretados",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-infra/pan-am-planeja-voltar-a-operar-em-2027-com-so-um-aviao-e-voos-fretados/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "37d6265e714dff34",
+            "published_at": "2026-12-06T21:13:47+00:00",
+            "selection_rank": 7,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters",
+            "title": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "99857b68a09f1840",
+            "published_at": "2026-12-06T22:25:00+00:00",
+            "selection_rank": 8,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "The Pentagon says “incorrect targeting” by another U.S. plane caused the shootdown.",
+            "title": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "5809a58cac7a1aeb",
+            "published_at": "2026-12-06T03:56:37+00:00",
+            "selection_rank": 9,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Projeto de lei em tramitação na Câmara dos Vereadores estabelece que turistas deverão pagar R$ 15 por dia para visitar a cidade. Fernando de Noronha e Jericoacoara têm tributo similar A Câmara Municipal do Rio de Janeiro adiou para terça-feira (8) a votação de um projeto de lei que pretende cobrar uma taxa diária de R$ 15 para turistas da cidade. A sessão que iria analisar o PL nº 1711/2025, de autoria do vereador Márcio Ribeiro (PSD), estava prevista para quinta-feira (3), mas foi suspensa por falta de quórum.  Entidades do setor se posicionaram contrariamente à implementação da taxa turística, sob a justificativa de a medida comprometer a competitividade e o poder de atração do município para brasileiros e estrangeiros. Caso ela seja aprovada, o Rio de Janeiro será a primeira capital brasileira a ter esse tipo de tributo. Cidades como Angra dos Reis (RJ), Campos do Jordão (SP) e Fernando de Noronha (PE) têm taxas semelhantes. ",
+            "title": "Por que o Rio pode virar a 1ª capital com taxa de turismo",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/expresso/2026/12/06/taxa-de-turismo-rio-de-janeiro-capital"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mundo",
+            "feed_url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+            "id": "77587099ce7765b9",
+            "published_at": "2026-12-06T19:29:00+00:00",
+            "selection_rank": 10,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O ex-chefe das Forças Armadas de Israel Gadi Eisenkot disse ao presidente do país, Isaac Herzog, ter conseguido o apoio necessário para formar um novo governo, mais de um mês após a eleição que deixou o primeiro-ministro Binyamin Netanyahu sem maioria parlamentar. O anúncio pode encaminhar a saída do atual premiê que, aos 77 anos, esteve à frente do Estado judeu por quase um quarto de sua história. Leia mais (12/06/2026 - 16h29)",
+            "title": "Gadi Eisenkot anuncia novo governo em Israel e sinaliza fim da era Netanyahu",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-anuncia-novo-governo-em-israel-e-sinaliza-fim-da-era-netanyahu.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "c449317f94f09d60",
+            "published_at": "2026-12-06T23:50:43+00:00",
+            "selection_rank": 11,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso em eleição suplementar Inter TV Eleitores de São Miguel do Gostoso voltaram às urnas neste domingo (6) para eleger um novo prefeito. Jean dos Morros venceu a eleição suplementar com 82,35% dos votos válidos. O pleito ocorreu devido à cassação do prefeito eleito em 2024. O candidato vencedor, da Coligação Gostoso em Primeiro Lugar, recebeu 5.875 votos. Ele concorreu ao lado do candidato a vice-prefeito Tiquinho. A segunda colocada foi Katiana de Lula, da Coligação Gostoso da Esperança, que obteve 1.259 votos, tendo Jubenick como candidato a vice. 📳 Clique aqui para seguir o canal do g1 RN no WhatsApp De acordo com a Justiça Eleitoral, 7.388 eleitores compareceram às urnas, o que representa 76,78% dos 9.622 aptos a votar. O município, que integra a 14ª Zona Eleitoral sediada em Touros, contou com 14 locais de votação. \"Dos 14 locais de votação, três estão no Centro; os outros onze estão nos mais variados distritos\", afirmou o juiz da 14ª Zona Eleitoral, Pablo de Oliveira Santos. A eleição suplementar foi convocada após a cassação de Leonardo Teixeira da Cunha e de seu vice, João Eudes Rodrigues da Silva, eleitos em 2024. O processo teve origem em uma Ação de Investigação Judicial Eleitoral. Os novos gestores governarão até dezembro de 2028. \"O pleito das eleições suplementares se dá quando há a cassação da candidatura eleita, que foi o caso de São Miguel do Gostoso. Com a confirmação dessa cassação, há a determinação, pela Justiça Eleitoral, da realização das eleições suplementares para completar o mandato municipal regular\", explicou o magistrado. As normas da Eleição Municipal Suplementar 2026 foram estabelecidas pela Resolução do Tribunal Regional Eleitoral (TRE-RN) nº 189/2026, aprovada por unanimidade em setembro deste ano. A diplomação dos eleitos ocorrerá até 29 de dezembro, seguida pela posse. Os eleitores que não votaram têm 60 dias para justificar a ausência pelo aplicativo e-Título, pelo sistema Justifica ou em um cartório eleitoral. Neste domingo, outras sete cidades também realizaram eleições suplementares: Conchas, Sarutaiá, Santo Antônio do Rio Abaixo, Buritis, Grupiara, Francisco Sá e Nova Olinda do Maranhão. Eleição suplementar em São Miguel do Gostoso, RN",
+            "title": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso em eleição suplementar",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/06/jean-dos-morros-e-eleito-prefeito-de-sao-miguel-do-gostoso-em-eleicao-suplementar.ghtml"
+          },
+          {
+            "body": "A file image of an F-16 fighter jet A US fighter jet that went down near the Strait of Hormuz on Friday appears to have been targeted by another American aircraft in a so-called friendly fire incident, the US military has said. The pilot conducted an emergency ejection from the F-16 fighter jet \"due to incorrect targeting by another US aircraft\", Central Command (Centcom) said. A drone boat rescued the pilot from the water, and he \"remains in good condition\", according to Centcom. US Defense Department spokesman Sean Parnell later said that the military would now use the term \"incorrect targeting\" instead of \"friendly fire\", which refers to an unintentional strike on one's own forces or allies. \"The incident occurred in a highly dynamic operating environment,\" the Centcom statement continued. It added that it also came after multiple Iranian \"aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz\". A full investigation is ongoing. On Saturday, anonymous defence officials told CBS News, the BBC's US partner, that they were investigating whether the jet was shot down in a friendly fire incident, but had not ruled out a surface-to-air missile. Iran had already said that the downing of the jet came after it had been hit by a missile strike from another US F-16 fighter jet. \"The exhausted and desperate US military mistakenly (targeted) its own fighter jet due to a malfunction in its guidance and control systems,\" the Iranian military's Khatam al-Anbiya Central Headquarters said in a statement. US President Donald Trump, on Friday, praised the rescue of the pilot, telling Fox News: \"They have him 100%. They went out and picked him up.\" This video can not be played Watch: Trump says F-16 pilot in 'great shape' after his jet downed near Strait of Hormuz In a post on X, Parnell explained that the term \"friendly fire\" would no longer be used by the military. \"There is nothing 'friendly' about so-called friendly fire,\" he wrote, adding that the decision came after consultation with Trump. \"The fog of conflict can be chaotic, so we owe our warfighters the most accurate terminology. Going forward, the Department will use 'Incorrect Targeting' to describe the engagement of US or allied forces by friendly units.\" Earlier on Sunday, Centcom said it had \"disabled a commercial tanker in the Gulf of Oman\" that had \"repeatedly disregarded directions from US forces while trying to violate the naval blockade against Iran\". It also shared video of an explosion on the Angola-flagged ship, and said there were \"no reported injuries\" among the civilian crew. The US and Iran reached a preliminary agreement to end the war - which began on 28 February when the US and Israel launched a joint attack on Iran - and reopen the strait in June. But that deal fell apart within weeks after Iranian attacks on shipping resumed and the US reinstated a naval blockade of Iranian ports. During nine months of conflict, more than 80 US aircraft, including drones, have been lost or damaged, but only a few have been fighter jets, according to the Congressional Research Service. Pilot rescued after US fighter jet downed in Strait of Hormuz",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "938430b8b3c05172",
+            "published_at": "2026-12-07T00:45:21+00:00",
+            "selection_rank": 12,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+            "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "O Palmeiras conquistou neste domingo (6.dez.2026) seu 5º título da Copa do Brasil ao vencer o Grêmio por 2 a 1 no Estádio Mané Garrincha, em Brasília. O clube paulista encerrou a competição com R$ 96 milhões em premiações acumuladas. Segundo a tabela de cotas divulgada pela CBF (Confederação Brasileira de Futebol), o Palmeiras receberá R$ 78 milhões pela conquista. O valor será somado aos R$ 18 milhões acumulados nas etapas anteriores. [shortcode-newsletter] O Grêmio receberá R$ 34 milhões pelo vice-campeonato e terminará o torneio com R$ 52 milhões. A diferença entre as premiações dos 2 finalistas é de R$ 44 milhões. Como funciona a distribuição As premiações são acumuladas conforme os clubes avançam na competição. O Palmeiras ingressou na 5ª fase, assim como os demais participantes da Série A do Campeonato Brasileiro. A CBF reservou cerca de R$ 500 milhões para distribuir entre os participantes da edição de 2026. Neste ano, o torneio passou de 92 para 126 clubes e de 7 para 9 fases. A decisão foi realizada em jogo único pela 1ª vez na história da competição. Nas etapas iniciais, as cotas variam conforme a divisão dos participantes. A partir da 5ª fase, os valores são iguais para todos os clubes. Premiação por fase Nas fases com valores diferentes, a CBF separa os participantes da Série B dos clubes das Séries C, D e daqueles classificados por competições estaduais. 1ª fase: R$ 400 mil por participante; 2ª fase: R$ 1,38 milhão para clubes da Série B e R$ 830 mil para os demais; 3ª fase: R$ 1,53 milhão para clubes da Série B e R$ 950 mil para os demais; 4ª fase: R$ 1,68 milhão para clubes da Série B e R$ 1,07 milhão para os demais; 5ª fase: R$ 2 milhões por clube; Oitavas de final: R$ 3 milhões por clube; Quartas de final: R$ 4 milhões por clube; Semifinal: R$ 9 milhões por clube; Vice-campeão: R$ 34 milhões; Campeão: R$ 78 milhões. Comparação com outras edições e torneios Campeão em 2025, o Corinthians registrou aproximadamente R$ 97,8 milhões em receitas com a Copa do Brasil no balanço daquele ano. A equipe havia ingressado na competição na 3ª fase. O Palmeiras também conquistou a Libertadores de 2026. A Conmebol (Confederação Sul-Americana de Futebol) estabeleceu um prêmio de US$ 25 milhões pela conquista do título continental, sem contar as cotas das etapas anteriores e as bonificações por vitórias na fase de grupos. O clube paulista disputará a Supercopa Rei de 2027 contra o Flamengo, campeão do Campeonato Brasileiro de 2026.",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "0dae67174ccfcff7",
+            "published_at": "2026-12-07T01:16:08+00:00",
+            "selection_rank": 13,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Clube paulista venceu o Grêmio por 2 a 1 no Mané Garrincha, em Brasília; só pela conquista do título, receberá R$ 78 milhões",
+            "title": "Palmeiras vence Copa do Brasil e leva R$ 96 mi em premiações acumuladas",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-copa-do-brasil-e-leva-premio-milionario/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "b48f69a0d6ceb783",
+            "published_at": "2026-12-07T00:00:00+00:00",
+            "selection_rank": 14,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "The region is building new security architecture without Washington as conflict simmers with no end in sight.",
+            "title": "A Wartime Middle East Is Learning the Limits of American Power",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "ddef90e6fc2141b2",
+            "published_at": "2026-12-06T02:53:49+00:00",
+            "selection_rank": 15,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "A convite da seção ‘Favoritos’, a escritora Taylane Cruz indica cinco livros de escritoras de Sergipe A literatura produzida em Sergipe, apesar de sua diversidade e força, ainda é pouco difundida pelo Brasil. O Nordeste é imenso, belo e profundo. No entanto, vozes da nossa escrita ainda não conseguem ecoar além. Essa é uma grande falha histórica e de mercado, sabemos.    Sergipe, mesmo sendo o menor estado do país, é o lugar onde grandes nomes da literatura brasileira surgiram. Cito dois exemplos importantes: os escritores Antônio Carlos Viana e Francisco Dantas.    Pensando nisso, com muita alegria falo abaixo sobre livros da literatura sergipana que contribuem com a geografia de linguagem que nós, artistas da palavra, construímos. Livros que instauram uma autoria indelével no mapa da literatura brasileira e são parte da imensa tapeçaria poética que engendramos ao criar.   Poesia completa Iara Vieira (Mondrongo, 2021)   Uma das vozes mais marcantes da literatura sergipana, Iara Vieira foi uma grande militante cultural. Sua poesia é mordaz, precisa, sintética. Sua escrita nos convoca a apalpar o universo irônico das palavras. “Algo de belo acontece quando se retira a graxa dos olhos e se vê apenas”, ela escreveu. Sua obra concentra uma pulsação rara, puro susto e revelação.   Kizila Stella Carvalho (Blague, 2022)   Este livro é uma verdadeira oferenda. Os poemas, muitas vezes escritos em prosa, traçam a jornada de um corpo feito de amor, de ódio, de sangue e de luz. Mistérios, maldições e encantos ecoam nos versos da poeta, que deseja quebrar tudo diante de nós. E, ao quebrar, os versos nos ensinam a refazer os caminhos. Afinal, como escreve ela, “quizila é tudo aquilo que exerce uma força contrária ao movimento do seu axé”.   A intacta natureza dos dias Thainá Carvalho (Macabéa, 2025)   Semifinalista do Prêmio Jabuti 2026, “A intacta natureza dos dias” nos convida a chegar perto das ruínas do cotidiano. A poeta vai entremeando o corpo à matéria dos dias, fazendo evocações líricas e melancólicas. Tudo na poesia de Thainá Carvalho é um chamado à natureza do corpo, seu suor, seus ossos, sua finitude e sua luz. Uma poeta que sabe bem fazer o leitor arfar diante de cada verso.   Mariconas Euler Lopes (Caos e Letras, 2024)   COMPRAR*   “Mariconas” é uma bela e melancólica ode à vida de três amigas, bichas velhas, como elas se dizem, que lutam pela sobrevivência apesar da furiosa violência que enfrentam. A escrita de Euler Lopes, que é também uma das grandes dramaturgas de Sergipe, encena a tragédia mas exalta o afeto e a amizade, utilizando uma linguagem de altíssima voltagem corporal, provocando susto e encantamento.    Voltar para ir Débora Arruda (Impressões de Minas, 2021)   “Voltar para ir” é um livro que nos relembra a força da reconexão com uma ancestralidade que vai além da linhagem familiar. Os versos de Débora Arruda são cortantes, zagaias enviadas ao leitor. Mas são também belos, fortes, descem como as águas das cachoeiras. A obra é uma imensa declaração amorosa ao chão da alma.    Taylane Cruz nasceu em Aracaju e cresceu em Capela, em Sergipe, voltando mais tarde para a capital, onde reside e é integrante da Academia de Letras. Formada em jornalismo pela UFS (Universidade Federal de Sergipe), é autora do romance “Menina de fogo” (Jandaíra, 2023) e do livro de contos “As conchas não falam” (HarperCollins, 2024), entre outros. Seu novo livro, “Abre-caminhos”, fará parte da TAG Livros e será publicado pela Fósforo no início de 2026.  ",
+            "title": "5 livros para conhecer mais a literatura sergipana",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/estante-favoritos/2026/12/05/livro-literatura-sergipe-indicacao-de-leitura-taylane-cruz"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Economist — Finance and Economics",
+            "feed_url": "https://www.economist.com/finance-and-economics/rss.xml",
+            "id": "c76018c01677d189",
+            "published_at": "2026-12-06T18:19:02+00:00",
+            "selection_rank": 16,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Economist",
+            "summary": "Soaring earnings are confounding the usual gauges",
+            "title": "The stock market has become impossible to value",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "a171c019820c724e",
+            "published_at": "2026-12-06T22:23:08+00:00",
+            "selection_rank": 17,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Moises Antunes é eleito prefeito de Sarutaiá (SP) em eleição suplementar TSE/Divulgação Sarutaiá (SP) elegeu um novo prefeito e vice-prefeito neste domingo (6), durante uma eleição suplementar. Moisés Antunes (Podemos) foi eleito com 1.293 votos, o equivalente a 55,07% dos votos válidos. Rodrigo Fuloni (Republicanos) recebeu 1.055 votos (44,93%) e não foi eleito. Moises tem como vice José Wilson Sampaio de Carvalho, também do Podemos. 📲 Participe do canal do g1 Itapetininga e Região no WhatsApp Ao todo, 2.467 eleitores compareceram às urnas. A abstenção foi de 721 eleitores, o que representa cerca de 22,6% do eleitorado apto. Do total de votos registrados, 52 foram em branco (2,11%) e 67 foram nulos (2,72%). A nova votação foi aprovada em outubro, pelo Tribunal Regional Eleitoral de São Paulo (TRE-SP). Moises Antunes é eleito prefeito de Sarutaiá em eleição suplementar Clara Abrami Moisés Antunes foi eleito vereador de Sarutaiá em 2016 pelo PSDB. Ele também concorreu ao cargo de prefeito nas eleições municipais de 2024 e ficou em 2º lugar. Empresário, é proprietário de um supermercado na cidade. De acordo com dados do Tribunal Superior Eleitoral (TSE), Moises tem 44 anos, é casado e possui ensino fundamental completo. Na declaração de bens apresentada à Justiça Eleitoral, ele informou um patrimônio de aproximadamente R$ R$ 163.000,0 mil. Mandato cassado Em junho de 2025, a Justiça Eleitoral determinou a cassação dos mandatos do prefeito e do vice, João Antônio Fuloni e Alessandro José da Lova (Republicanos), por abuso de poder político e compra de votos. Apesar da cassação mantida em maio deste ano, o TRE-SP retirou a pena de inelegibilidade de oito anos. João Antônio foi condenado a pagar uma multa de R$ 45 mil. Na sentença, julgada pela juíza Roberta de Oliveira Ferreira Lima, consta que áudios enviados em aplicativos de mensagens e depoimentos de testemunhas comprovaram que os políticos compraram, pelo menos, dez votos durante a campanha eleitoral. Além disso, o processo alegava que João ofereceu R$ 400 a uma eleitora em troca do voto. O relator considerou que as provas de compra de votos contra o prefeito eram \"robustas\". O TRE-SP determinou a vacância dos cargos depois que João e Alessandro foram definitivamente afastados. João morreu em 16 de agosto deste ano. Initial plugin text Veja mais notícias no g1 Itapetininga e Região VÍDEOS: assista às reportagens da TV TEM",
+            "title": "Moises Antunes é eleito prefeito de Sarutaiá em eleição suplementar",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/moises-antunes-e-eleito-prefeito-de-sarutaia-em-eleicao-suplementar.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "8553bd5116a58c78",
+            "published_at": "2026-12-06T23:34:57+00:00",
+            "selection_rank": 18,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+            "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "4675d0cd2c6b31a9",
+            "published_at": "2026-12-06T14:26:00+00:00",
+            "selection_rank": 19,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O plenário do STF (Supremo Tribunal Federal) formou maioria para validar a Lei da Dosimetria, que permite reduzir a pena de condenados pelos ataques de 8 de Janeiro de 2023 e pela trama golpista e deve beneficiar o ex-presidente Jair Bolsonaro (PL) . Leia mais (12/06/2026 - 11h26)",
+            "title": "STF tem maioria para validar lei de dosimetria que pode reduzir pena de Bolsonaro",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/poder/2026/12/stf-tem-maioria-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "a8072121301235e0",
+            "published_at": "2026-12-06T21:30:14+00:00",
+            "selection_rank": 20,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
+            "title": "Israel’s Eisenkot says he can form government",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "349a4e46a9041fcc",
+            "published_at": "2026-12-06T22:41:10+00:00",
+            "selection_rank": 21,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Órgão defendeu no STF a rejeição de ação do PRD que questiona a política de preços mínimos do tabaco no Brasil",
+            "title": "Aumento de preço do cigarro pode favorecer produto clandestino, diz AGU",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-justica/aumento-de-preco-do-cigarro-pode-favorecer-produto-clandestino-diz-agu/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "67906d350f7715da",
+            "published_at": "2026-12-06T23:09:18+00:00",
+            "selection_rank": 22,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+            "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "103f499977034588",
+            "published_at": "2026-12-06T12:11:57+00:00",
+            "selection_rank": 23,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Livro de João Goulart Filho e do jornalista Alex Solnik reúne indícios de que Jango teria sido envenenado em uma ação da ditadura brasileira com apoio de regimes vizinhos.",
+            "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "66aa3b1b7b3e1f5f",
+            "published_at": "2026-12-06T10:08:00+00:00",
+            "selection_rank": 24,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "Ex-presidente passou 16 dias internado devido a uma obstrução intestinal e a uma pneumonia e ficará sob cuidados médicos em casa.",
+            "title": "Jair Bolsonaro tem alta e regressa à prisão domiciliar",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/jair-bolsonaro-tem-alta-e-regressa-à-prisão-domiciliar/a-80152211?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "5bfcd46916cebea3",
+            "published_at": "2026-12-06T02:49:27+00:00",
+            "selection_rank": 25,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Terra Indígena Utiariti, no oeste do Mato Grosso, registrou 78% dos votos para Flávio Bolsonaro no segundo turno das eleições <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/file-20261113-64-xt2slv.avif\" type=\"image/jpeg\" medium=\"image\"> <media:title> Indígenas apoiadores do candidato à presidência em 2026 Flávio Bolsonaro </media:title> <media:credit> Divulgação / Campanha Flávio Bolsonaro </media:credit> </media:content> Nas últimas eleições gerais de 2026, a seção eleitoral organizada dentro da Terra Indígena Utiariti, no médio Oeste do estado do Mato Grosso (MT), registrou 71% dos votos para Flávio Bolsonaro no primeiro turno e 78% ao mesmo candidato no segundo turno. Esse resultado já era esperado, uma vez que a mesma seção havia registrado um resultado similar em favor de Jair Bolsonaro nos dois turnos das eleições gerais de 2022. Isso acontece ao mesmo tempo em que novas figuras públicas, que se autoidentificam como indígenas, vêm ganhando público nas redes sociais e ocupando espaços institucionais em defesa da agenda política da extrema-direita brasileira. Voltar a atenção a esse cenário é urgente se quisermos compreender como um velho projeto autoritário de poder continua encontrando novas formas de se articular no Brasil contemporâneo. “Indígena produtor” “Não demarcarei um centímetro quadrado a mais de terra indígena”, repetiu Jair Bolsonaro reiteradas vezes durante a campanha eleitoral de 2018, e a promessa foi levada a cabo durante o seu governo, algo de que o ex-presidente se orgulha ao fazer um balanço de seu tempo à frente do poder executivo. Há, no entanto, ao longo do tempo, uma mudança expressiva na abordagem pública do assunto. Uma nova retórica vem se expandindo, comunicando novas práticas na construção da legitimidade política da extrema-direita brasileira, no que se refere às questões indígenas e aos direitos conquistados por grupos sociais historicamente marginalizados no capitalismo. A pesquisadora Rebecca Lemos Igreja analisou deslocamentos nos discursos públicos do então presidente e notou que, onde antes havia um aberto desprezo, passou a haver a promoção de uma agenda focada no suposto desejo pela “evolução” e “desenvolvimento” por parte dos povos indígenas. <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/file-20261113-64-9rr7ki.avif\" type=\"image/jpeg\" medium=\"image\"> <media:title> Cresce o movimento de indígenas favoráveis a projetos agroindustriais e apoiadores declarados do bolsonarismo </media:title> <media:credit> Reprodução / Instagram/@lucianameloreal </media:credit> </media:content> Em minha pesquisa, conduzida desde 2024 junto a sociedades indígenas aderentes a projetos agroindustriais dentro de seus territórios e apoiadores declarados do bolsonarismo, pude observar que esses deslocamentos vêm operando na projeção nacional da imagem idealizada do que vem sendo chamado de “indígena produtor”. Essa imagem se traduziu no discurso de Jair Bolsonaro na abertura da 74ª Assembleia Geral das Nações Unidas. Segundo ele, o indígena não quer “ser um pobre possuidor de terras ricas”, mas sim preservar sua identidade ao passo que almeja o próprio progresso econômico e o desenvolvimento nacional. Essa mesma imagem é construída em oposição ao índio que, influenciado pela esquerda e pelas ONGs, insiste em ser mantido como um “verdadeiro homem das cavernas”. “Independência indígena” O apoio de setores do agronegócio brasileiro foi essencial para a campanha eleitoral de Jair Bolsonaro em 2018 e, apesar do suporte estatal dado ao setor durante o terceiro governo Lula, continua sendo importante nos avanços da extrema-direita brasileira desde então. Em 2019, Bolsonaro soube aproveitar esse cenário e iniciou uma aproximação com os indígenas da região de Primavera do Leste, com o apoio do sindicato rural patronal da região. O intuito era desenvolver um projeto que inicialmente foi chamado de “Despertar Indígena”, e posteriormente consolidado como a iniciativa estatal “Independência Indígena”. Trata-se de um projeto de cooperação técnica, que visava levar “desenvolvimento” e promover a segurança alimentar e qualidade de vida a comunidades Xavante do Mato Grosso. As primeiras parcerias previam, no entanto, que 80% da produção ficasse com os fazendeiros privados e 20% fosse destinado à comunidade indígena possuidora da terra. Naquele período, entraves relacionados a questões ambientais foram levantados repetidas vezes por técnicos do Ibama, que embargavam as áreas devido à falta de licenciamento e adequações ambientais. Essas decisões eram posteriormente revertidas pela presidência do Instituto e passavam a fazer parte do discurso de atores ligados à extrema-direita como prova do que, segundo eles, seriam barreiras impedindo os indígenas de buscarem o próprio desenvolvimento econômico. Na realidade, esse discurso busca eliminar salvaguardas e facilitar a adesão de indígenas ao projeto de expansão da fronteira do agronegócio, sobretudo pela inserção de suas terras demarcadas em cadeias globais de commodities agrícolas. <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/file-20261113-64-qaap5f.avif\" type=\"image/jpeg\" medium=\"image\"> <media:title> Movimento Agroindígena defende expansão dos moldes da produção agroindustrial de mercado em territórios indígenas demarcados </media:title> <media:credit> Reprodução / Instagram/luciene_kayabi </media:credit> </media:content> Com a vitória de Lula nas eleições de 2022, o projeto “Independência Indígena” foi dissolvido, e grupos mobilizados na sua articulação passaram a se organizar no que se apresenta como um novo movimento nacional chamado de AgroIndígena. O direito ao desenvolvimento nos moldes da produção agroindustrial de mercado vem pautando marcadamente os posicionamentos das pessoas indígenas alinhadas politicamente à direita brasileira desde então. Projetos coletivos X Lógica de mercado Além da construção d",
+            "title": "Como o bolsonarismo criou as bases do ‘agroindígena’",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/externo/2026/12/05/agronegocio-bolsonaro-bolsonarismo-comunidades-indigenas"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "c31cd27e5329f7bc",
+            "published_at": "2026-12-06T21:28:58+00:00",
+            "selection_rank": 26,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
+            "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "66a40d83f5bb32dc",
+            "published_at": "2026-12-06T22:18:13+00:00",
+            "selection_rank": 27,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Zinho Miranda é eleito prefeito de Conchas (SP) em eleição suplementar TSE/Divulgação Conchas (SP) elegeu um novo prefeito e vice-prefeito neste domingo (6), durante uma eleição suplementar. Zinho Miranda (MDB) foi eleito com 3.713 votos, o equivalente a 56,39% dos votos válidos. Felipe Silveira (PSD) recebeu 2.680 votos (40,70%), enquanto Daniel Neres (PT) teve 192 votos (2,92%). 📲 Participe do canal do g1 Itapetininga e Região no WhatsApp Zinho tem como vice José Antonio Filho, conhecido como Balu, ANTONIO FILHOWilson Sampaio de Carvalho, do partido Progressistas. Ao todo, 7.184 eleitores compareceram às urnas. A abstenção foi de 5.440 eleitores. Do total de votos registrados, 296 foram em branco (4,12%) e 303 foram nulos (4,22%). A nova votação foi aprovada em outubro, pelo Tribunal Regional Eleitoral de São Paulo (TRE-SP). Votação na Escola Estadual João Batista de Camargo Barros, em Conchas (SP), neste domingo (6) Luiz Gustavo/TV TEM José Luiz Miranda, conhecido como Zinho Miranda, já foi eleito prefeito de Conchas nas eleições de 2000. Em 2024, ele voltou a concorrer ao cargo pelo MDB, mas terminou em segundo lugar, com 2.090 votos (23,3% dos votos válidos). De acordo com dados do Tribunal Superior Eleitoral (TSE), Zinho tem 79 anos, é casado e possui ensino superior completo. Na declaração de bens apresentada à Justiça Eleitoral, ele informou um patrimônio de aproximadamente R$ 122 mil. Mandato cassado O ex-prefeito do município, Paulo Nunes de Almeida (PDT), teve o mandato cassado em julho deste ano, após uma comissão apontar infrações político-administrativas durante o mandato. A Câmara Municipal concluiu, à época, que o prefeito cometeu infrações relacionadas à responsabilidade de prefeitos e vereadores. No entanto, o decreto publicado não explica quais foram as condutas atribuídas a Paulo. O cargo foi brevemente ocupado pelo vice-prefeito eleito, Sandro Roberto Del Ben (PDT), que renunciou à prefeitura. A dupla vacância dos cargos foi confirmada pelo TRE-SP e, caso isso ocorra na primeira metade do mandato, uma lei orgânica determina novas eleições na cidade. Initial plugin text Veja mais notícias no g1 Itapetininga e Região VÍDEOS: assista às reportagens da TV TEM",
+            "title": "Zinho Miranda é eleito prefeito de Conchas em eleição suplementar",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/zinho-miranda-e-eleito-prefeito-de-conchas-em-eleicao-suplementar.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "857129ddf3b3d63a",
+            "published_at": "2026-12-06T20:13:00+00:00",
+            "selection_rank": 28,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Ratcliffe also discussed Iran and the Nvidia scandal in an appearance at the Reagan Defense Forum.",
+            "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "b2d14fb80c83a58e",
+            "published_at": "2026-12-06T12:52:00+00:00",
+            "selection_rank": 29,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais ministros impedidos de participar dos julgamentos. Leia mais (12/06/2026 - 09h52)",
+            "title": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "456d0199a2a8b670",
+            "published_at": "2026-12-06T22:51:59+00:00",
+            "selection_rank": 30,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+            "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "a98a9f459ace07a6",
+            "published_at": "2026-12-06T22:38:16+00:00",
+            "selection_rank": 31,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Mais velho a ocupar o Planalto, petista retirou lesão no braço e fez cirurgia nas pálpebras; histórico inclui câncer e covid-19",
+            "title": "Conheça os problemas de saúde enfrentados por Lula, de 81 anos",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-governo/conheca-os-problemas-de-saude-enfrentados-por-lula-de-81-anos/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "39c14bf1ed08bb14",
+            "published_at": "2026-12-06T23:01:32+00:00",
+            "selection_rank": 32,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+            "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "39e699f2966fd21e",
+            "published_at": "2026-12-06T15:32:38+00:00",
+            "selection_rank": 33,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que intensificará nesta semana conversas com partidos aliados para avançar na formação da Esplanada dos Ministérios de seu quarto mandato. A fala aconteceu em live realizada ao lado do deputado reeleito André Janones (Rede-MG) em São Paulo. ➡️ O presidente Lula apareceu na transmissão usando o tradicional chapéu branco e um par de óculos escuros. No sábado (5), Lula passou por procedimentos médicos em São Paulo, incluindo a retirada de excesso de pele nas duas pálpebras (blefaroplastia) e de uma lesão de pele no braço. \"A partir da semana que vem, eu vou começar a montar o governo, porque tenho que conversar com os partidos que vão ser aliados nossos, e com o nosso partido. Vou começar a anunciar mais gente, porque eu quero que todo mundo saiba quem vai entrar e quem vai sair. Porque quando chegar o dia 5 de janeiro, na posse, a gente vai começar a trabalhar\", afirmou Lula. O presidente destacou o objetivo de, neste quarto mandato, atingir 21% do PIB em investimentos. Hoje, segundo o IBGE, é 16,8%. Deputado reeleito André Janones (Rede-MG) e Lula, em live neste domingo Youtube/Reprodução Até o momento, Lula anunciou apenas Luiz Carlos Trabuco no Ministério da Fazenda e seu vice, Geraldo Alckmin no recém criado Ministério da Segurança Pública. Elogios a Alckmin no comando da Segurança Pública Lula elogiou a escolha de Alckmin para comandar o novo ministério da Segurança Pública, destacou a capacidade de diálogo do vice e disse que a pasta precisará de recursos. \"A criação do ministério, é a criação de um ministério que vai trabalhar em cooperação com Estados e prefeituras. Vai ter que lidar com secretário de estado e secretário de prefeitura. Tem que ser um cara de diálogo, tem que ser um cara que tenha capacidade de dialogar. É um ministério que está para ser construído, inclusive do ponto de vista de fundo. A Fazenda que vá se preparando porque nós vamos precisar de um dinheirinho\", declarou. Lula criou o ministério durante a sessão do Congresso Nacional em que o Parlamento promulgou a PEC da Segurança Pública, que aumenta a participação da União nas políticas de segurança e era considerada uma condição para Lula criar a nova pasta.",
+            "title": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-diz-que-conversara-com-partidos-aliados-nesta-semana-para-formar-governo.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "1d3a4b1f3632925f",
+            "published_at": "2026-12-06T19:58:00+00:00",
+            "selection_rank": 34,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Poland pleads for help in stopping Russian drone attacks, and Berlin only shrugs.",
+            "title": "Opinion | Germany Reverts to Appeasing Moscow",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/opinion/germany-reverts-to-appeasing-moscow-0abe74c8?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "675bcc635964daad",
+            "published_at": "2026-12-06T09:00:00+00:00",
+            "selection_rank": 35,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "Reeleito, o governador de São Paulo, Tarcísio de Freitas (Republicanos), terá dez nomes com passagem pelo governo de Jair Bolsonaro (2019?2022) em seu secretariado no segundo mandato. Ao longo do primeiro governo, foram nove. Leia mais (12/06/2026 - 06h00)",
+            "title": "Tarcísio terá dez ex-integrantes do governo Bolsonaro no secretariado",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-tera-dez-ex-integrantes-do-governo-bolsonaro-no-secretariado.shtml"
+          }
+        ],
+        "lookback_hours": 24
+      },
+      "id": "5a87cda184c0658187c85283",
+      "key": "2026-12-06",
+      "manifest_hash": "344d72df4ad6b6bab2dd7d618736a53cc5cc02d161c2f4c36213292e32d1aa0e",
+      "parts": [
+        {
+          "article_ids": [
+            "a171c019820c724e",
+            "c449317f94f09d60",
+            "f14a9f703dfd342e"
+          ],
+          "id": "5a87cda184c0658187c85283:1",
+          "status": "pending",
+          "text": "<i>[Parte 1/3]</i>\n📰 <b>Boletim de notícias — 06/12/2026</b>\n<i>Cobertura: últimas 24 horas.</i>\n\n<b>Panorama:</b>\nO Supremo Tribunal Federal formou maioria para validar a Lei da Dosimetria, norma que pode reduzir penas de condenados pelos atos de 8 de janeiro, incluindo o ex-presidente Jair Bolsonaro. Paralelamente, o cenário político nacional registrou a realização de eleições suplementares para prefeituras em diversos municípios brasileiros.\n\n<b>1. STF forma maioria para validar Lei da Dosimetria</b>\n<i>Brasil • Política</i>\nO Supremo Tribunal Federal formou maioria para declarar constitucional a Lei da Dosimetria (Lei 15.402/2026). A norma, que altera critérios de cálculo de penas e progressão de regime, pode beneficiar centenas de condenados pelos atos de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. O julgamento, realizado em plenário virtual, conta com votos favoráveis dos ministros Alexandre de Moraes, Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Nunes Marques e Flávio Dino. A aplicação da lei não é automática e dependerá de solicitações individuais de revisão de cálculos pelos condenados.\n\n<b>Contexto:</b> A lei foi vetada pelo presidente Lula em janeiro, mas o Congresso derrubou o veto em abril. O ministro Alexandre de Moraes suspendeu sua aplicação em maio, liberando o caso para julgamento apenas em novembro.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n<b>Divergências nas fontes:</b> Partidos políticos e a ABI contestam a constitucionalidade da lei, alegando violação aos princípios de individualização da pena, isonomia e separação de Poderes.\n\n🔗 <a href=\"https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-br-1031-rdf\">Deutsche Welle — DW</a>\n\n<b>2. Jean dos Morros é eleito prefeito de São Miguel do Gostoso</b>\n<i>Brasil • Política</i>\nO candidato Jean dos Morros foi eleito prefeito de São Miguel do Gostoso (RN) neste domingo (6) em eleição suplementar, obtendo 82,35% dos votos válidos. O pleito foi convocado pela Justiça Eleitoral após a cassação do mandato do prefeito eleito em 2024, Leonardo Teixeira da Cunha. O novo gestor governará até dezembro de 2028. A eleição ocorreu em 14 locais de votação, com comparecimento de 76,78% do eleitorado apto.\n\n<b>Contexto:</b> A eleição suplementar foi regida pela Resolução nº 189/2026 do TRE-RN, após o processo de cassação originado por uma Ação de Investigação Judicial Eleitoral.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/06/jean-dos-morros-e-eleito-prefeito-de-sao-miguel-do-gostoso-em-eleicao-suplementar.ghtml\">G1</a>\n\n<b>3. Moisés Antunes vence eleição suplementar em Sarutaiá</b>\n<i>Brasil • Política</i>\nMoisés Antunes (Podemos) foi eleito prefeito de Sarutaiá (SP) com 55,07% dos votos válidos em eleição suplementar realizada neste domingo (6). O pleito foi necessário após a cassação, em 2025, do mandato do ex-prefeito João Antônio Fuloni por abuso de poder político e compra de votos. O novo prefeito, que já havia concorrido ao cargo em 2024, terá mandato até o final de 2028.\n\n<b>Contexto:</b> A cassação original foi confirmada pelo TRE-SP, que também afastou a inelegibilidade de oito anos aplicada inicialmente aos envolvidos.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/moises-antunes-e-eleito-prefeito-de-sarutaia-em-eleicao-suplementar.ghtml\">G1</a>"
+        },
+        {
+          "article_ids": [
+            "626e37ce78e94bb9",
+            "938430b8b3c05172",
+            "be63e61007fe5066",
+            "d48e286f37b73b30"
+          ],
+          "id": "5a87cda184c0658187c85283:2",
+          "status": "pending",
+          "text": "<i>[Parte 2/3]</i>\n\n\n<b>4. EUA investigam queda de F-16 como &#x27;alvo incorreto&#x27;</b>\n<i>Internacional • Segurança</i>\nO Comando Central dos EUA (Centcom) informou que um caça F-16 caiu próximo ao Estreito de Hormuz após ser atingido por outra aeronave americana em um incidente classificado como &quot;alvo incorreto&quot;. O piloto ejetou-se com sucesso e foi resgatado por um barco drone, permanecendo em boas condições. O Pentágono determinou a substituição do termo &quot;fogo amigo&quot; por &quot;alvo incorreto&quot; para descrever engajamentos acidentais entre forças aliadas. O Irã alegou que a queda ocorreu devido a falhas nos sistemas de controle dos EUA.\n\n<b>Contexto:</b> O incidente ocorreu em um ambiente operacional dinâmico, marcado por ameaças aéreas iranianas contra o transporte comercial na região.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n<b>Divergências nas fontes:</b> O Irã afirmou que o caça foi atingido por um míssil disparado por outro F-16 americano devido a falhas técnicas.\n\n🔗 <a href=\"https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss\">BBC News</a>\n\n<b>5. Eisenkot anuncia prontidão para formar novo governo em Israel</b>\n<i>Internacional • Política</i>\nGadi Eisenkot, ex-chefe das Forças Armadas de Israel, comunicou ao presidente Isaac Herzog que obteve apoio para formar um novo governo, sinalizando o possível fim da gestão de Binyamin Netanyahu. O anúncio ocorreu próximo ao encerramento do prazo de 28 dias para a formação de uma coalizão. A viabilidade do novo governo ainda depende de uma votação no Parlamento (Knesset).\n\n<b>Contexto:</b> Netanyahu enfrentava dificuldades para manter a maioria parlamentar após as eleições recentes.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&amp;at_campaign=rss\">BBC News Brasil</a>\n\n<b>6. Pan Am planeja retomar operações em 2027</b>\n<i>Internacional • Economia</i>\nInvestidores americanos planejam relançar a marca Pan Am em 2027, utilizando inicialmente um único Airbus A320-200 para voos fretados. A empresa solicitou autorização ao Departamento de Transportes dos EUA para operar voos domésticos e internacionais sob demanda. O projeto, liderado por Ed Wegel, prevê despesas iniciais de US$ 5,35 milhões. A operação depende de certificações da FAA e autorizações econômicas governamentais.\n\n<b>Contexto:</b> A Pan Am original encerrou atividades em 1991. Desde então, diversas tentativas de retomar a marca foram realizadas sem sucesso duradouro.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-infra/pan-am-planeja-voltar-a-operar-em-2027-com-so-um-aviao-e-voos-fretados/\">Poder360</a>\n\n<b>7. Uruguaio procurado pela Interpol é preso em Búzios</b>\n<i>Brasil • Segurança</i>\nUm cidadão uruguaio, alvo de uma Difusão Vermelha da Interpol, foi preso na madrugada deste domingo (6) em Armação dos Búzios, no Rio de Janeiro. A operação foi conduzida pelo Núcleo de Cooperação Internacional da Polícia Federal com apoio da Guarda Civil Municipal. O homem, foragido da Justiça do Uruguai há quatro meses, teve a prisão preventiva decretada pelo Supremo Tribunal Federal para fins de extradição. Ele permanece à disposição da Justiça fluminense enquanto aguarda os trâmites legais do processo.\n\n<b>Contexto:</b> A prisão atende a uma solicitação cautelar das autoridades uruguaias enviada ao Brasil.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/uruguaio-procurado-pela-interpol-e-preso-em-acao-da-policia-federal-em-buzios-no-rj.ghtml\">G1</a>"
+        },
+        {
+          "article_ids": [],
+          "id": "5a87cda184c0658187c85283:3",
+          "status": "pending",
+          "text": "<i>[Parte 3/3]</i>\n\n\n─────────────────────\n<i>Observações por feed nesta coleta: https://www.agencialupa.org/feed/: 0 candidatos na janela; https://www.economist.com/international/rss.xml: 0 candidatos na janela.</i>\n<i>Revisão de fidelidade às evidências concluída em 06/12/2026 às 22:45:58 (Brasília).</i>"
+        }
+      ],
+      "status": "pending"
     }
   ],
   "schema_version": 1
