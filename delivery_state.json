@@ -2786,6 +2786,923 @@
         }
       ],
       "status": "complete"
+    },
+    {
+      "created_at": "2026-12-12T10:27:22.777353+00:00",
+      "destination": "8377161362",
+      "editorial": {
+        "bulletin": {
+          "approval": {
+            "conjunto": "28f4fcfb710a3ad51bdf35c3b526fcefc4f2f5173ea1f10d1ce5a2200e44f005",
+            "events": {
+              "3e56259381bc708c": "dario-amodei-pessoa-ano-2026",
+              "50366b7f7c561a56": "cessar-fogo-ucrania-russia-2026",
+              "50f0d955cd8cdbf1": "OAB-rediscutir-doacoes-eleitorais-2026",
+              "630febac671f321c": "saida-netanyahu-israel-2026",
+              "7dce70435a0dfe3f": "MDB-articulacao-politica-brasilia-2026",
+              "ac2727452a9ea0b7": "policial-impede-golpe-estrela-do-sul-2026",
+              "b518acd0885c80b6": "Congresso-aprovacao-PEC-ajuste-fiscal-brasilia-2026"
+            },
+            "items": {
+              "3e56259381bc708c": "3b93266435cae5b7b1930f292973678a2629911b66241aaf46dc591959508dc3",
+              "50366b7f7c561a56": "5581f23b13f2ee3eab8453b1fdbd92c156429a09103b90c0c79ee23b8d3ad9e6",
+              "50f0d955cd8cdbf1": "555dabfe9adfc2b86be49f3181731ce2ef01d9e4442fa8acf255aa311d644754",
+              "630febac671f321c": "a955db8522ecc1d5aa23921f78ab4ab71d210b3731cf5d67793b8c55ffb3b6c5",
+              "7dce70435a0dfe3f": "daf884c39452ffd5472c4c441b59f4ac5f4696eebed28eb6567b705185bee1e4",
+              "ac2727452a9ea0b7": "0feaa1174b24d932c8023748f80b4cf479bb9624f68b2a47758aea7705404389",
+              "b518acd0885c80b6": "b72946429b15a8bfabdbe2a686bcf219931ef0209899cd71f22ea9018c60d251"
+            },
+            "panorama": "1672f1a91171a9e2d318b9f96f2c59c98c6a86f5ffab495b2044358f9ede83d5",
+            "reviewed_at": "2026-12-12T10:27:22.773098+00:00"
+          },
+          "noticias": [
+            {
+              "article_id": "7dce70435a0dfe3f",
+              "consequencias": null,
+              "contexto": "O governo busca consolidar apoio no Congresso para o próximo mandato, equilibrando a influência do Centrão com as demandas do PT.",
+              "divergencias": null,
+              "evidence_ids": [
+                "7dce70435a0dfe3f"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/12/alem-de-ministerio-de-articulacao-politica-mdb-pode-ficar-com-a-lideranca-de-governo-no-congresso.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O MDB está cotado para assumir a Secretaria de Relações Institucionais, com o deputado Isnaldo Bulhões como principal nome, e a liderança do governo no Congresso, possivelmente com o senador Marcelo Castro. A movimentação visa fortalecer a base aliada diante de um Legislativo com maior composição à direita a partir de 2027. A possível mudança gera desconforto em alas do PT, que temem a perda de espaço na articulação política e na gestão de emendas parlamentares.",
+              "tema": "Política",
+              "titulo": "MDB ganha protagonismo na articulação política do governo Lula"
+            },
+            {
+              "article_id": "b518acd0885c80b6",
+              "consequencias": null,
+              "contexto": "A PEC é parte de um pacote de medidas para conter despesas e aumentar a arrecadação no quarto mandato de Lula.",
+              "divergencias": null,
+              "evidence_ids": [
+                "b518acd0885c80b6",
+                "87a54e738f581c25"
+              ],
+              "fonte_nome": "Deutsche Welle — DW",
+              "fonte_url": "https://www.dw.com/pt-br/os-principais-pontos-da-pec-do-ajuste-fiscal-aprovada-no-congresso/a-80199771?maca=bra-rss-br-br-1031-rdf",
+              "limitacao": null,
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Congresso Nacional aprovou a PEC do ajuste fiscal, que impõe limites ao crescimento dos gastos públicos quando a dívida em relação ao PIB subir. O texto estabelece trava de 1,8% acima da inflação para os três poderes e prevê cortes de 30% em despesas administrativas e no fundo eleitoral. A medida também autoriza a retomada de doações empresariais em campanhas eleitorais, prática proibida desde 2015. O governo estima que a proposta ajude a equilibrar as contas, embora a economia prevista tenha sido reduzida em R$ 8 bilhões após negociações parlamentares.",
+              "tema": "Economia",
+              "titulo": "Congresso aprova PEC de ajuste fiscal com travas de gastos"
+            },
+            {
+              "article_id": "ac2727452a9ea0b7",
+              "consequencias": null,
+              "contexto": "O caso ilustra o modus operandi de quadrilhas que utilizam falsas promessas de benefícios para fraudar idosos.",
+              "divergencias": null,
+              "evidence_ids": [
+                "ac2727452a9ea0b7"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/mulher-e-presa-apos-tentar-aplicar-golpe-do-falso-beneficio-social-em-mae-de-policial-em-mg.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Uma mulher de 25 anos foi presa em flagrante em Estrela do Sul (MG) ao tentar aplicar o golpe do falso benefício social na mãe de um policial militar. A suspeita se passava por agente do Governo Federal para obter documentos e dados bancários de idosos. O filho da vítima, que é policial, percebeu a fraude e impediu a fuga da mulher, enquanto o comparsa conseguiu escapar. A detida confessou integrar uma quadrilha especializada em estelionato contra idosos. O Ministério do Desenvolvimento Social reforçou que o cadastro em programas sociais é gratuito e não autoriza agentes a solicitar senhas ou cartões bancários.",
+              "tema": "Segurança",
+              "titulo": "Policial militar impede golpe contra a própria mãe em MG"
+            },
+            {
+              "article_id": "50366b7f7c561a56",
+              "consequencias": null,
+              "contexto": "A intervenção diplomática de Trump busca uma pausa nos conflitos ativos entre as duas nações.",
+              "divergencias": null,
+              "evidence_ids": [
+                "50366b7f7c561a56",
+                "ebc7534417a4f2a7"
+              ],
+              "fonte_nome": "BBC News",
+              "fonte_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+              "limitacao": null,
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "Líderes da Rússia e Ucrânia sinalizaram apoio a propostas de cessar-fogo durante o período de fim de ano e Natal ortodoxo, após conversas separadas com o presidente dos EUA, Donald Trump. O acordo também incluiria uma troca de 3.404 prisioneiros. Embora o Kremlin tenha indicado que Putin sugeriu a proposta ao longo da linha de frente, Zelensky confirmou o apoio ucraniano, aguardando o detalhamento das equipes técnicas. O anúncio ocorre em um momento de escalada de ataques, incluindo um atentado em Kiev que vitimou autoridades militares e bombardeios russos contra civis em Zaporizhzhia.",
+              "tema": "Segurança",
+              "titulo": "Ucrânia e Rússia sinalizam apoio a cessar-fogo proposto por Trump"
+            },
+            {
+              "article_id": "630febac671f321c",
+              "consequencias": null,
+              "contexto": "A alternância de poder em Israel é vista como um reflexo de um descontentamento popular com a gestão anterior.",
+              "divergencias": null,
+              "evidence_ids": [
+                "630febac671f321c",
+                "7f2ec38699d0db73"
+              ],
+              "fonte_nome": "Folha de S.Paulo",
+              "fonte_url": "https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/12/o-perverso-governo-de-netanyahu-enfim-acabou.shtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "A saída de Benjamin Netanyahu do poder em Israel, após uma alternância política, expõe divisões profundas na sociedade israelense. O ex-primeiro-ministro, conhecido por sua capacidade de sobrevivência política, enfrenta agora o desafio de uma nova gestão liderada por Gadi Eisenkot. Analistas apontam que a mudança pode abrir espaço para uma reaproximação diplomática com o Brasil, embora o cenário interno israelense permaneça complexo e polarizado após o fim do governo de Netanyahu.",
+              "tema": "Política",
+              "titulo": "Queda de Netanyahu marca mudança política em Israel"
+            },
+            {
+              "article_id": "3e56259381bc708c",
+              "consequencias": null,
+              "contexto": "A ascensão da Anthropic reflete a intensa disputa no setor de inteligência artificial global.",
+              "divergencias": null,
+              "evidence_ids": [
+                "3e56259381bc708c"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista Time. O executivo, que lidera a startup responsável pelo chatbot Claude, ganhou destaque pela rápida valorização da empresa, que superou a OpenAI e atingiu avaliação superior a US$ 1 trilhão após IPO na Nasdaq. Amodei é conhecido por seus alertas sobre os riscos da inteligência artificial para a humanidade e por hábitos excêntricos, como conversar com seu cavalo para auxiliar na tomada de decisões estratégicas.",
+              "tema": "Tecnologia",
+              "titulo": "CEO da Anthropic, Dario Amodei, é eleito Pessoa do Ano pela Time"
+            },
+            {
+              "article_id": "50f0d955cd8cdbf1",
+              "consequencias": null,
+              "contexto": "A decisão do Congresso faz parte de um pacote de ajuste fiscal que altera regras eleitorais.",
+              "divergencias": null,
+              "evidence_ids": [
+                "50f0d955cd8cdbf1"
+              ],
+              "fonte_nome": "Folha de S.Paulo",
+              "fonte_url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/autora-de-acao-no-stf-que-levou-ao-veto-a-doacoes-oab-rediscutira-o-tema-apos-decisao-do-congresso.shtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "A OAB (Ordem dos Advogados do Brasil), autora da ação no STF que proibiu doações empresariais em 2015, anunciou que rediscutirá o tema. A medida ocorre após o Congresso Nacional reverter a proibição nesta sexta-feira (11).",
+              "tema": "Política",
+              "titulo": "OAB rediscutirá veto a doações após decisão do Congresso"
+            }
+          ],
+          "panorama": "O governo Lula articula o fortalecimento de sua base aliada com a possível entrada do MDB em cargos estratégicos, enquanto o Congresso aprovou uma PEC de ajuste fiscal que impõe limites aos gastos públicos. Paralelamente, o cenário internacional registra sinais de cessar-fogo entre Rússia e Ucrânia sob mediação diplomática e a transição de poder em Israel após a saída de Netanyahu.",
+          "shortages": {
+            "BR": 0,
+            "MUNDO": 0
+          }
+        },
+        "catalog": [
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "50f0d955cd8cdbf1",
+            "published_at": "2026-12-11T20:49:00+00:00",
+            "selection_rank": 1,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "Autora da ação no STF que levou ao veto às doações empresariais em campanhas eleitorais há 11 anos, a OAB (Ordem dos Advogados do Brasil) vai rediscutir o tema, após a decisão ter sido revertida pelo Congresso Nacional nesta sexta-feira (11). Leia mais (12/11/2026 - 17h49)",
+            "title": "Autora de ação no STF que levou ao veto a doações, OAB rediscutirá o tema após decisão do Congresso",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/autora-de-acao-no-stf-que-levou-ao-veto-a-doacoes-oab-rediscutira-o-tema-apos-decisao-do-congresso.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "592d28675e7454ee",
+            "published_at": "2026-12-12T05:01:17+00:00",
+            "selection_rank": 2,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+            "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "7dce70435a0dfe3f",
+            "published_at": "2026-12-12T03:00:00+00:00",
+            "selection_rank": 3,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "O líder do MDB na Câmara, Isnaldo Bulhões (MDB-AL), é cotado para a Secretaria de Relações Institucionais da Presidência da República Kayo Magalhães/Câmara dos Deputados Com Isnaldo Bulhões (MDB-AL) cotado para assumir a Secretaria de Relações Institucionais (SRI), o MDB também pode ficar com a liderança do governo no Congresso. A escolha do senador Marcelo Castro (MDB-PI), aliado histórico de Lula no Piauí, para o posto consolidaria uma dobradinha do partido na articulação política. Outro nome lembrado, também do MDB, é o do senador Renan Filho (AL). Seu nome é tido como uma \"aposta\" por algumas lideranças, mas ele é cotado para reassumir o Ministério dos Transportes. Tanto Renan quanto Castro são próximos do presidente do Senado, Davi Alcolumbre (União-AP), e têm bom trânsito com outros partidos do Centrão. A ala mais pragmática do PT admite que ambos poderiam ajudar a formar uma base no Congresso - especialmente no Senado, que ampliará sua composição à direita a partir de 2027. \"Esses cargos são escolha do presidente. Eu lembro que quando Randolfe [Rodrigues] assumiu ele não era do PT\", diz um senador do PT, que lembra que o atual líder do governo no Congresso era filiado à Rede quando assumiu o cargo e, posteriormente, ficou sem partido. Somente em 2024 se filiou ao PT. LEIA TAMBÉM: Lula diz que conversará com partidos aliados nesta semana para formar governo Desconforto no partido do presidente A decisão, porém, desagrada alguns petistas, especialmente da Câmara dos Deputados, que defendiam que o partido mantivesse o posto. Atualmente, Randolfe Rodrigues (PT-AP) está no cargo. \"A esquerda está perdendo espaço para o Centrão\", diz um parlamentar do PT, sob reserva. 🎯A liderança de governo no Congresso pode ser ocupada por um deputado ou um senador, já que a função é responsável pela articulação entre Câmara e Senado e de todas as pautas relacionadas às duas Casas - como medidas provisórias e derrubadas de vetos. Caso Castro se confirme na liderança do governo no Congresso, petistas já falam que, ao menos, a liderança de governo na Câmara e no Senado precisam ser mantidas com o PT. Segundo eles, seria uma forma de não retirar tanto poder do partido na articulação, na possibilidade de Isnaldo ser confirmado na SRI. O nome de Isnaldo dentro do Palácio do Planalto tem gerado incômodo dentro do PT. A SRI é o ministério responsável, por exemplo, pela liberação de emendas parlamentares e pelas negociações diretas com deputados e senadores a cada votação. Próximo da cúpula do Congresso, Isnaldo foi defendido diretamente pelo presidente da Câmara, Hugo Motta (Republicanos-PB), para assumir o posto e teve, também, aval do presidente de Alcolumbre.",
+            "title": "Além de ministério de articulação política, MDB pode ficar com a liderança de governo no Congresso",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/12/alem-de-ministerio-de-articulacao-politica-mdb-pode-ficar-com-a-lideranca-de-governo-no-congresso.ghtml"
+          },
+          {
+            "body": "US President Donald Trump held phone calls with the leaders of Russia and Ukraine Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump. Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal. Volodymyr Zelensky also spoke to Trump, writing on social media that Ukraine supported the US proposal for ceasefires - but he stopped short of confirming it was agreed. He said he expected that \"all the details, all the aspects, all the proposals that were made today will be worked out by our teams as quickly as possible\". Trump also discussed a prisoner exchange with both leaders, which he said would see 3,404 prisoners return home, 1,702 from each country. Zelensky described it as \"the largest exchange in this war\", and said he expected it to happen in the near future. The ceasefires proposal came on the same day that 29 people were killed in separate attacks across Ukraine, according to local officials. That figure included Russian strikes on two passenger buses in the southern city of Zaporizhzhia, and a car bomb in Kyiv that killed three senior military figures and another person . This video can not be played At scene of Kyiv car bomb attack that killed Ukrainian military chiefs Trump wrote on Truth Social that during a \"very productive conversation\" Putin had agreed to two ceasefire periods from 31 December to 2 January and again from 6-8 January - the Orthodox Christmas period in Russia. He added: \"My hope is that the people of Russia and Ukraine will be able to welcome the new year and celebrate Orthodox Christmas in peace\", saying additional ceasefire dates of 24-26 December were also under discussion. Zelensky later said that Ukraine supported the ceasefires \"proposed by the American president\". \"The dates are being discussed from 24 to 26 December, from 31 December to 2 January 2, and from 6 to 8 January,\" he wrote in a post on social media. The Orthodox Church of Ukraine - the largest in the country - three years ago changed its Christmas celebration date from 7 January to 25 December. Still, many Ukrainians continue celebrating as before, or quite often twice. Russian presidential foreign policy adviser Yuri Ushakov said Putin had suggested to Trump that the ceasefires be \"along the entire line of contact\", referring to the vast frontline. Zelensky said Ukraine \"would really like not to have to return to war from this ceasefire\". He continued: \"Moments like these are a good opportunity to stop the war and negotiate a lasting peace.\" Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine On Friday, Ukraine's capital Kyiv saw the deadliest incident involving senior military figures in the country for years - Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were among four killed in a car bombing. The fourth victim of the attack was identified as former National Guard member Serhii Ohii, sources said. Brig Gen Serhiy Sirchenko was awarded Ukraine's highest honour by President Volodymyr Zelensky in 2023 Zelensky said the person suspected of organising the attack was a \"retired military service member who has no connection to this war and has numerous ties to Russia, as well as property in the temporarily occupied territory of Ukraine.\" \"At the time of the terrorist attack, this individual had crossed the Ukrainian border into Poland and, according to operational information, was taken from Poland through the territory of Belarus,\" the Ukrainian president said. Zaporizhzhia regional head Mykhailo Semikin called the Russian strikes on the two buses terror attacks on civilians, adding that the city would observe a day of mourning on Saturday. The number 18 municipal bus was crossing the Balkovyi bridge over the Dnipro river when it was hit. In a video address posted on social media, Zelensky said \"there were double tap strikes precisely when efforts were made to save the injured\". He branded the bus strike - which killed 20 people and injured 11 more - \"absolutely insane, savage\". Just hours earlier, Semikin reported that five people had been killed and seven injured in a separate Russian strike on a public minibus. Russia's military has not publicly commented. What Russians wanted to know from Putin at his press conference Ukrainian strike on Russian city of Taganrog kills 14, authorities say Highest civilian deaths in Ukraine since 2022, UN says",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "50366b7f7c561a56",
+            "published_at": "2026-12-12T06:02:14+00:00",
+            "selection_rank": 4,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+            "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "A Biblioteca Nacional de Brasília completa 18 anos neste sábado (12.dez.2026), com uma programação que inclui feira de troca de livros, contação de histórias, apresentação cultural e bingo literário. As atividades serão realizadas das 9h às 13h, em espaços da biblioteca. A programação também terá um encontro de agentes do programa Mala do Livro, das 9h às 11h, no auditório, no segundo andar. Para o secretário de Cultura e Economia Criativa do Distrito Federal, Fernando Modesto, a data é uma oportunidade de reunir diferentes atividades em torno dos livros e da cultura. “A Biblioteca Nacional de Brasília completa 18 anos com uma programação que aproxima a leitura de outras formas de expressão. É um momento para celebrar esse espaço e sua importância para a população”, afirmou. [shortcode-newsletter] A subsecretária do Patrimônio Cultural, Marmenha Rosário, citou a variedade das atividades previstas. “A troca de livros, as histórias e o repente criam oportunidades de encontro entre pessoas, saberes e experiências. Celebrar a biblioteca também é valorizar esses momentos de convivência”, disse. A feira de troca de livros será realizada no Corredor Cultural, no térreo, das 9h às 13h. No Espaço Infantil, também no térreo, a escritora e arte-educadora Carla Nery apresentará a contação Azul e as histórias do Dinossauro de Baunilha, das 10h às 12h. O Espaço Clic, no térreo, receberá a apresentação cultural Arte do Repente, com Messias de Oliveira, das 11h às 12h. Em seguida, das 12h às 13h, o local será ocupado pelo bingo literário. Programação feira de troca de livros - Corredor Cultural/térreo – 9h às 13h; encontro de agentes do programa Mala do Livro - Auditório/2º andar – 9h às 11h; contação de histórias: Azul e as histórias do Dinossauro de Baunilha, com a escritora e arte-educadora Carla Nery - Espaço Infantil/térreo – 10h às 12h; apresentação Arte do Repente: apresentação cultural com Messias de Oliveira - Espaço Clic/ térreo – 11h às 12h; bingo literário - Espaço Clic / térreo – 12h às 13h. Este texto foi publicado originalmente pela Agência Brasília, em 7 de dezembro de 2026. O conteúdo é livre para republicação, citada a fonte, e foi adaptado para o padrão do Poder360.",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "cc64bed68952f048",
+            "published_at": "2026-12-12T10:18:45+00:00",
+            "selection_rank": 5,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Feira de troca de livros, contação de histórias, repente e bingo literário integram as atividades",
+            "title": "Biblioteca Nacional de Brasília faz 18 anos com programação especial",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-cultura/biblioteca-nacional-de-brasilia-faz-18-anos-com-programacao-especial/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "a6846d00641bdaea",
+            "published_at": "2026-12-12T05:00:37+00:00",
+            "selection_rank": 6,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Election that ousted Benjamin Netanyahu exposed deep rifts in Israeli society",
+            "title": "The divisions laid bare on Israel’s streets",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "8834a862c48b5d84",
+            "published_at": "2026-12-12T04:35:03+00:00",
+            "selection_rank": 7,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Veja quem já foi escolhido, quem é apontado como provável integrante do governo e qual o peso de cada pasta",
+            "title": "Quem serão os ministros de Lula em 2027",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/especial/2026/12/12/ministros-lula-2027-anunciados-provaveis"
+          },
+          {
+            "body": "O Congresso Nacional aprovou na quinta-feira (10/12) o texto-base da Proposta de Emenda Constitucional (PEC) do ajuste fiscal, cujo objetivo é impor travas sobre os gastos públicos quando houver aumento da dívida, equilibrando as contas no quarto mandato do presidente Luiz Inácio Lula da Silva. O texto primeiro passou pelo Senado e, depois, pela Câmara dos Deputados. Mas poderá ainda sofrer mudanças, uma vez que serão analisados destaques apresentados pelos partidos a partir desta sexta-feira. No início da semana, o governo federal apresentara um novo pacote de medidas mais amplo, com potencial de incrementar R$100 bilhões ao Orçamento por meio da contenção de despesas e do aumento da arrecadação. A PEC aprovada na quinta-feira faz parte desta segunda fase do ajuste fiscal, que sucede o chamado \"plano Moretti\", já avalizado pelo Congresso em novembro. Teto de gastos O texto limita a 1,8% acima da inflação o crescimento dos gastos públicos quando a dívida pública subir em relação ao Produto Interno Bruto (PIB). A trava vale para os três poderes: Executivo, Legislativo e Judiciário. Em novembro, os legisladores haviam aprovado uma trava um pouco mais folgada (2% acima da inflação). Parte da base governista critica a volta de um teto de gastos à Constituição, prevendo riscos a programas sociais. O governo, por sua vez, vem negando que serão afetadas estas políticas, incluindo as promessas de campanha feitas por Lula antes da eleição deste ano. \"Dizer que as ações sociais estão sendo afetadas? Absolutamente não estão, não é o ponto dessa matéria\", disse o deputado Mauro Benevides Filho, relator da proposta na Câmara. Cortes de repasses Estão também previstos cortes de 30% em despesas administrativas, com exceção daquelas que impactam serviços de saúde e educação, e no fundo eleitoral. Pelo texto, as doações de empresas para campanhas, proibidas pelo Supremo Tribunal Federal (STF) desde 2015, serão retomadas. Mas só nos anos em que aumentar a relação entre a dívida pública e o PIB e sem exceder o valor cortado. Já as emendas parlamentares terão redução de 10%, enquanto o fundo partidário foi poupado. A proposta original era de cortes de 30% para cada um. No caso das emendas, o valor economizado no ano que vem será de R$ 5,7 bilhões, em comparação aos R$ 17,2 bilhões propostos inicialmente pelo governo. Outra trava prevista recai sobre o funcionalismo público, cujos salários não poderão crescer acima da inflação. Polêmicas excluídas Não ficaram no texto alguns pontos polêmicos. Dentre eles, a antecipação pela União das receitas da venda de petróleo e gás, a fim de incrementar os recursos para um fundo de investimentos estruturantes. O fundo, entretanto, será criado. Além disso, saiu um trecho que propunha que o dia adicional de descanso resultante do fim da escala 6x1 não fosse mais remunerado. Santana sofreu pressão de organizações sindicais para retirar a previsão, cujo objetivo declarado era dar mais segurança jurídica às empresas, embora a PEC não trate de questões trabalhistas. Houve, ainda, a exclusão de um trecho que previa incluir o financiamento da alimentação e do transporte escolares nos recursos repassados pela União ao Fundeb, o principal mecanismo permanente de financiamento da educação básica pública no Brasil. No fim das contas, a medida reduziria os recursos federais destinados à educação, uma vez que estes programas de políticas públicas já são financiados por verbas da União fora do Fundeb. Orçamento apertado O governo estimou que a proposta inicial resultaria numa melhora do resultado primário (diferença entre receitas e despesas do governo, sem contar juros da dívida), com redução anual de despesas estimada em pelo menos R$ 78,4 bilhões. Com as mudanças no texto, ainda não há nova estimativa oficial. O Orçamento Federal opera hoje com pouca folga, enquanto o governo se vê sob pressão do mercado financeiro por sinais de responsabilidade fiscal. Grande parte dos gastos vem sendo comprometida com Previdência, programas sociais, salários e outras despesas obrigatórias, inclusive emendas parlamentares. A dívida bruta do governo geral chegou a 83,7% do PIB em outubro, segundo dados do Banco Central. O indicador representa uma elevação de aproximadamente 12,5 pontos percentuais em relação a janeiro de 2023, quando Lula iniciou o atual mandato. Outras estratégias do governo federal, que são negociadas fora da PEC, incluem a taxação das Big Techs — isto é, as gigantes da tecnologia que dominam as plataformas digitais — e o aumento de impostos para bancos e produtores rurais. ht (Agência Câmara de Notícias, Agência Brasil, ots)",
+            "content_access": "corpo público extraído",
+            "country": "MISTO",
+            "evidence_level": "body",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "b518acd0885c80b6",
+            "published_at": "2026-12-11T14:05:00+00:00",
+            "selection_rank": 8,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "Texto estabelece trava para gastos públicos, a fim de equilibrar as contas, quando subir a dívida pública. Cortes afetam administração, emendas parlamentares, e fundo eleitoral, mas não o fundo partidário.",
+            "title": "Os principais pontos da PEC do ajuste fiscal aprovada no Congresso",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/os-principais-pontos-da-pec-do-ajuste-fiscal-aprovada-no-congresso/a-80199771?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "Circula no TikTok, X e Instagram uma imagem que supostamente mostra o presidente Luiz Inácio Lula da Silva (PT) esmurrando uma mesa durante uma reunião do Mercosul, enquanto o presidente argentino, Javier Milei, ri. A publicação atribui ainda a Milei um comentário irônico sobre o comportamento do brasileiro. É falso. A imagem foi gerada com inteligência artificial (IA). Por meio do projeto de verificação de notícias, usuários do Facebook solicitaram que esse material fosse analisado. Confira a seguir o trabalho de verificação da Lupa: “No Mercosul, Milei rir da da cara do Lula esmurrando a mesa. ‘Ele acha que está em algum boteco’, disso Milei” - Legenda em imagem compartilhada no TikTok. Uma análise realizada com o SynthID, ferramenta do Google que identifica marcas d’água digitais em conteúdos produzidos com IA, indicou que a imagem foi gerada ou manipulada com ferramentas de inteligência artificial da empresa, como o Gemini. Outra ferramenta de detecção de conteúdos sintéticos, a Hive Moderation, apontou uma probabilidade de 95,5% de que a imagem tenha sido gerada por IA. Em fotografias oficiais publicadas no perfil do Mercosul no Flickr, também é possível verificar que Lula e Milei estavam sentados em lados opostos da mesa durante a última reunião do Mercosul,&nbsp; no dia 4. Os dois aparecem em posições diferentes das retratadas na imagem que circula nas redes sociais.&nbsp; Veja a comparação abaixo: Imagem oficial mostra Lula e Milei em lados opostos em fotografia oficial da reunião do Mercosul. Imagem: Flickr/Mercosul. Lula chegou a bater na mesa durante a reunião enquanto discursava em prol da integração regional, mas a cena é diferente da que aparece na foto de IA.&nbsp; Este conteúdo também foi verificado pelo Estadão Verifica e Reuters. Todos os conteúdos da Lupa são gratuitos, mas precisamos da sua ajuda para seguir dessa forma. Clique aqui para fazer parte do Contexto e apoiar o nosso trabalho contra a desinformação. Leia mais:",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Agência Lupa",
+            "feed_url": "https://www.agencialupa.org/feed/",
+            "id": "aad6cfef22f51faa",
+            "published_at": "2026-12-11T20:22:11+00:00",
+            "selection_rank": 9,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Agência Lupa",
+            "summary": "Foto foi gerada por inteligência artificial da Google; presidentes estavam sentados em lados opostos da mesa durante o encontro",
+            "title": "É falsa imagem de Milei rindo de Lula durante reunião do Mercosul",
+            "topics": [
+              "política",
+              "segurança"
+            ],
+            "url": "https://www.agencialupa.org/verificacao/2026/12/11/e-falsa-imagem-de-milei-rindo-de-lula-durante-reuniao-do-mercosul/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "bb24dce3af26df5a",
+            "published_at": "2026-12-12T03:00:00+00:00",
+            "selection_rank": 10,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Russia is escalating a shadow conflict, raising fears that a mass casualty event could happen soon.",
+            "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Cotidiano",
+            "feed_url": "https://feeds.folha.uol.com.br/cotidiano/rss091.xml",
+            "id": "eba86b9551bbd07e",
+            "published_at": "2026-12-11T18:27:00+00:00",
+            "selection_rank": 11,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "A diretora do DHPP (Departamento de Homicídios e de Proteção à Pessoa) do estado de São Paulo, Ivalda Aleixo, deve deixar o cargo nos próximos dias. Leia mais (12/11/2026 - 15h27)",
+            "title": "Governo Tarcísio troca comando de delegacia que investiga policiais e corpos espalhados por SP",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/governo-tarcisio-troca-comando-de-delegacia-que-investiga-policiais-e-corpos-espalhados-por-sp.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "53b39b8a05234e37",
+            "published_at": "2026-12-12T10:01:37+00:00",
+            "selection_rank": 12,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+            "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "ac2727452a9ea0b7",
+            "published_at": "2026-12-12T09:00:00+00:00",
+            "selection_rank": 13,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Suspeita foi presa em Estrela do Sul, no Triângulo Mineiro Reprodução/ Polícia Civil Um policial militar descobriu que a própria mãe, de 66 anos, estava sendo alvo de uma tentativa de fraude e conseguiu impedir a fuga de uma mulher de 25 anos, suspeita de aplicar o chamado \"golpe do falso cadastro para benefício social\". Ela foi presa em flagrante na quinta-feira (10), em Estrela do Sul, no Triângulo Mineiro. Segundo a Polícia Civil, a suspeita se passava por agente do Governo Federal e ia até a casa das vítimas, dizendo que faria o cadastro para liberar um benefício social e pedia documentos pessoais e cartões bancários. Com esses dados, a golpista conseguia, por exemplo, movimentar a conta da vítima ou fazer compras em seu nome. ✅ Clique aqui para seguir o canal do g1 Triângulo no WhatsApp De acordo com o boletim de ocorrência, a suspeita foi até a casa da vítima, no Bairro Mato Grosso, em Estrela do Sul, acompanhada de outro homem, ainda não identificado, que dirigia um carro. Enquanto o comparsa permanecia no veículo, a suspeita conversava com a moradora e solicitava a documentação. O filho da idosa, que é policial militar, estava em casa e percebeu a situação. Ele interrompeu a conversa e pediu que a mulher apresentasse a identificação funcional que comprovasse o vínculo com o Governo Federal. Diante da abordagem, a suspeita tentou entrar no carro para fugir, mas foi impedida pelo filho da vítima. O motorista, por outro lado, conseguiu escapar em alta velocidade, deixando a mulher para trás. A Polícia Militar foi chamada e prendeu a suspeita em flagrante. Ela foi encaminhada à Delegacia de Polícia Civil e, em depoimento, confessou fazer parte da quadrilha. Disse ainda que é natural de São Gonçalo, no estado do Rio de Janeiro e confirmou que havia viajado com o motorista do carro para aplicar golpes em idosos, mas não deu informações para identificá-lo. Agora no g1 Como funciona o esquema da organização criminosa O delegado responsável pelo caso, Eduardo Placheski Trepiche, disse ao g1 que ainda não se sabe quantas vítimas a suspeita fez, porém, a investigação já aponta o \"modus operandi\" do grupo. As vítimas, preferencialmente idosas, recebiam ligações informando que haviam sido contempladas com programas como \"auxílio gás\" e \"auxílio remédio\". Depois do primeiro contato, a mulher ficava responsável por visitar as pessoas selecionadas pelos criminosos e solicitar documentos pessoais, comprovantes de endereço e números de cartões bancários. As informações eram repassadas aos demais integrantes, que as utilizavam para obter vantagens financeiras de forma fraudulenta, causando prejuízos às vítimas. Segundo a Polícia Civil, a suspeita detalhou a divisão de tarefas dentro do grupo. A função dela era recolher os documentos e dados bancários das vítimas e repassá-los aos demais integrantes, responsáveis por utilizar as informações nas fraudes. Também declarou que recebia 15% do lucro obtido com os golpes. As investigações continuam para identificar os demais envolvidos no esquema criminoso. A mulher foi presa em flagrante por suspeita de estelionato e encaminhada à Penitenciária João Pimenta da Veiga, em Uberlândia. Durante a ação, os policiais apreenderam celulares que estavam com ela e que poderão auxiliar no andamento das investigações. 📄 Estelionato é o crime de enganar alguém para obter vantagem financeira. Nesse caso, a promessa falsa de um benefício social serviria para convencer a vítima a entregar documentos e cartões. O g1 solicitou uma nota com o posicionamento do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS). Em nota, a pasta informou que a inscrição no Cadastro Único (CadÚnico), que dá acesso aos programas sociais do Governo Federal, é gratuita e realizada pelas equipes municipais. Em situações previstas na regulamentação, as equipes municipais podem realizar entrevistas em domicílio. No entanto, nenhum agente está autorizado a solicitar senhas bancárias, cartões, transferências ou qualquer tipo de pagamento. Em caso de dúvida, a orientação é confirmar a identidade do profissional junto à gestão municipal. Também em nota, o Instituto Nacional do Seguro Social (INSS) informou que não faz visitas para solicitar dados pessoais, senhas, documentos ou informações bancárias; e nem enviam links externos ou pedem esses dados por WhatsApp, SMS, e-mail ou ligação. Veja as notas completas abaixo. Dicas para não cair nesse tipo de golpe Desconfie de abordagens: não acredite em visitas, ligações ou mensagens que prometam cadastro ou liberação de benefícios, principalmente quando pedirem documentos pessoais ou cartões; Proteja seus dados: não entregue documentos, cartões, senhas ou dados bancários a desconhecidos. Confirme qualquer informação diretamente nos canais oficiais; Ligue em caso de emergência: diante de uma abordagem suspeita ou de um crime em andamento, ligue para a Polícia Militar pelo 190; Use os canais oficiais: para registrar ocorrência, fazer denúncia ou tirar dúvidas, procure a Polícia Civil ou a Polícia Militar. O que disse o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) esclarece que a inscrição no Cadastro Único (CadÚnico) é gratuita e realizada pelas equipes municipais. As famílias interessadas devem procurar um Centro de Referência de Assistência Social (CRAS) ou um posto de atendimento do Cadastro Único no município onde residem. Em situações previstas na regulamentação, as equipes municipais podem realizar entrevistas em domicílio. No entanto, nenhum agente está autorizado a solicitar senhas bancárias, cartões, transferências ou qualquer tipo de pagamento. Em caso de dúvida, a orientação é confirmar a identidade do profissional junto à gestão municipal. O MDS orienta que as vítimas de golpes registrem boletim de ocorrência e comuniquem imediatamente o caso à instituição bancária. Informações sobre o Cadastro Ún",
+            "title": "Mulher é presa após tentar aplicar golpe do falso benefício social em mãe de policial em MG",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/mulher-e-presa-apos-tentar-aplicar-golpe-do-falso-beneficio-social-em-mae-de-policial-em-mg.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "55b2be563743876b",
+            "published_at": "2026-12-12T05:00:28+00:00",
+            "selection_rank": 14,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Iran-backed militant group sets up barricades of burning tyres in days-long stand-off over disarmament plan",
+            "title": "Hizbollah confronts Lebanon’s government in the streets of Beirut",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/6c1f0bef-53fa-4193-9b29-06bb7b6ef760?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "corpo não identificado ou ambíguo",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "af73d4c114ddbc91",
+            "published_at": "2026-12-11T20:14:04+00:00",
+            "selection_rank": 15,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Pacote aprovado no Congresso também autorizou volta do financiamento de campanhas eleitorias por empresas para compensar corte em verbas públicas",
+            "title": "Congresso barra mais imposto para produtores rurais ricos e veta cortes em emendas parlamentares: como fica pacote fiscal de Lula",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/ckqx51xllq2po?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "Por Ambuj Tewari O ano de 2026 marca o 70º aniversário do famoso workshop do Dartmouth College que deu origem à expressão “inteligência artificial” (IA). O nome não era inevitável: pesquisadores propuseram e utilizaram outros termos para descrever este tipo de tecnologia. Mas, ao longo de 7 décadas, a IA se tornou o nome consagrado de um vasto campo científico. Tem suas próprias associações profissionais, revistas especializadas e conferências. Este ano também trouxe um novo desafio ao nome da IA. Em 29 de setembro de 2026, o presidente dos EUA, Donald Trump, emitiu uma ordem executiva determinando que as agências federais substituíssem o uso da expressão “inteligência artificial” por “superinteligência”. [shortcode-newsletter] Sou professor de ciência da computação e estudo IA e aprendizado de máquina. Acho que a história do nome da IA ajuda a explicar por que ele perdurou e por que “superinteligência” não é um bom substituto. Como a IA ganhou esse nome John McCarthy, um dos fundadores da IA, introduziu a expressão “inteligência artificial” em uma proposta de 1955 para o workshop de Dartmouth que seria realizado no ano seguinte. Na época, o matemático Norbert Wiener, do MIT, já havia estabelecido uma área de pesquisa chamada cibernética, o estudo do controle e da comunicação entre animais e máquinas. McCarthy queria um nome distinto para uma nova linha de pesquisa. Enquanto a cibernética enfatizava o feedback analógico, McCarthy estava interessado no raciocínio e na dedução lógica. Sua escolha pela expressão “inteligência artificial” ajudou a distingui-la do campo emergente da cibernética. Alan Turing, cujo trabalho lançou as bases da ciência da computação e da IA, estudou o que veio a ser chamado de inteligência artificial. Ele acreditava que o cérebro humano, assim como uma máquina, funcionava por meio de computação, levantando a possibilidade da existência de máquinas inteligentes. Pesquisadores britânicos, notadamente Donald Michie, continuaram usando esse termo muito tempo depois do workshop de Dartmouth. McCarthy afirmou posteriormente que considerava “inteligência de máquina” uma escolha melhor. Na Universidade de Edimburgo, em 1966 foi criado um Departamento de Inteligência de Máquina e Percepção. Mas a expressão “inteligência artificial” estava ganhando espaço na Grã-Bretanha. O influente Relatório Lighthill de 1973 foi intitulado “Inteligência Artificial: Uma Visão Geral”. Em 1974, o departamento da Universidade de Edimburgo passou a se chamar Departamento de Inteligência Artificial. A terminologia mais antiga, no entanto, sobrevive até hoje no nome de uma revista de referência, a IEEE Transactions on Pattern Analysis and Machine Intelligence. A palavra “artificial” pode significar “criado pelo homem”, como na luz artificial, ou “falso”, como em um sorriso artificial. O pioneiro da IA Arthur Samuel estava preocupado que o nome sugerisse que havia algo de falso na pesquisa em IA. Dois outros pioneiros da IA, Herbert Simon e Allen Newell, preferiam o termo “processamento complexo de informações”. Em um artigo de 1956, eles o utilizaram para descrever a aprendizagem, a resolução de problemas e o reconhecimento de padrões. Eles enfatizaram os processos complexos subjacentes ao comportamento inteligente. Simon posteriormente reconheceu que o nome por eles preferido não conseguia competir com a expressão mais vívida de “inteligência artificial” cunhada por McCarthy. A terminologia envolvendo processamento de informação, porém, também perdura até hoje. NeurIPS, uma das principais conferências de IA, significa “Sistemas Neurais de Processamento de Informação” em inglês. Newell acabou adotando o termo inteligência artificial: “Como todos os nomes de campos científicos, ele evoluirá para se tornar exatamente o que esse campo vier a significar”. As origens da superinteligência Enquanto os pesquisadores de IA debatiam como chamar seu campo, outros estudiosos começaram a especular sobre máquinas que poderiam superar a inteligência humana. Na década de 1960, o matemático britânico I. J. Good, um ex-colega de Turing, introduziu o termo máquina ultrainteligente para descrever uma máquina capaz de superar enormemente os seres humanos em todas as atividades intelectuais. Good também sugeriu que tal máquina poderia projetar máquinas ainda mais inteligentes. Isso poderia desencadear o que ele chamou de “explosão de inteligência”. Em 2014, o filósofo sueco Nick Bostrom publicou seu livro best-seller, “Superinteligência: Caminhos, Perigos, Estratégias”. O livro levou o termo “superinteligência”, em uma única palavra, a um público mais amplo. Com base nas ideias de Good, Bostrom explorou como as máquinas poderiam se tornar muito mais inteligentes do que os humanos. Ele também discutiu os desafios de controlar tais sistemas. Aqui, “superinteligência” tem um significado específico: um nível hipotético de inteligência muito além das capacidades humanas. Não é um nome genérico para o campo da IA. Uma tentativa de renomear a IA Em seu discurso de 22 de setembro de 2026 na Assembleia Geral das Nações Unidas, Trump argumentou que o termo “inteligência artificial” fazia a IA parecer falsa, ecoando a objeção de Samuel. Sua ordem executiva afirma que os sistemas de IA atuais avançaram muito além do que os fundadores da área imaginaram. Ela diz que “superinteligência”, duas palavras, captura melhor as capacidades crescentes e o potencial futuro da tecnologia. Mas acredito que “superinteligência” não seja um bom rótulo para toda a área de IA. Stuart Russell, um proeminente pesquisador de IA e coautor de um importante livro didático sobre IA, foi entrevistado para um artigo da revista científica Nature de 7 de outubro de 2026, no qual descreveu a superinteligência como uma categoria aspiracional, e não como uma realidade. Russell comparou renomear a IA como superinteligência a renomear a biologia como “tecnologias de vida eterna” ou a física como “tecnologias de viagem mais rápidas que a luz”. Russell também exp",
+            "content_access": "corpo público extraído",
+            "country": "MISTO",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "9deb5d2df5001281",
+            "published_at": "2026-12-12T09:40:54+00:00",
+            "selection_rank": 16,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "John McCarthy, um dos fundadores da IA, introduziu a expressão “inteligência artificial” em uma proposta de 1955",
+            "title": "Saiba de onde veio o termo “inteligência artificial”",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-tech/saiba-de-onde-veio-o-termo-inteligencia-artificial/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "9f1e469c333304f5",
+            "published_at": "2026-12-12T00:06:30+00:00",
+            "selection_rank": 17,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "O capital privado brasileiro precisa olhar para o combate à doença cada vez mais como uma agenda estratégica de ação social O Brasil aprendeu a tratar o câncer como um desafio médico, científico e de política pública. Mas ainda precisa aprender a tratá-lo como uma agenda estratégica de investimento social privado. Falamos de uma zona concreta, na qual empresas, famílias empresárias e grandes doadores podem melhorar a vida de quem atravessa o tratamento oncológico, vinculando seu investimento social a uma instituição pública de referência nacional, com lastro técnico e impacto direto na vida dos pacientes. Segundo a publicação “Estimativa 2026: incidência de câncer no Brasil”, do Inca (Instituto Nacional de Câncer), o país deve registrar cerca de 781 mil novos casos de câncer por ano no triênio 2026-2028. É uma realidade que abala famílias, pressiona orçamentos domésticos e cria necessidades que ultrapassam as impostas pelo tratamento cirúrgico, radioterápico ou clínico. O processo muitas vezes exige internações e consultas ambulatoriais múltiplas, e a aderência ao tratamento depende de apoio social. O Inca tem lugar singular nessa agenda. É órgão auxiliar do Ministério da Saúde na coordenação das ações integradas para a prevenção e o controle do câncer no Brasil e atua em assistência, ensino, pesquisa, prevenção, vigilância e produção de conhecimento. Dentro dessa estrutura existe uma frente menos conhecida, mas decisiva: o INCAvoluntário, área de ações sociais do instituto. Tem orçamento próprio, formado integralmente por doações, e atua nas quatro unidades hospitalares do Inca, no Rio de Janeiro. O INCAvoluntário não é uma ONG (organização não governamental). A gestão administrativa, jurídica, contábil e financeira dos seus recursos, produtos e serviços doados é feita pela Fundação do Câncer, criada em 1991. Para quem decide investimento social com critérios de governança, essa arquitetura importa: há separação do orçamento público, prestação transparente de contas e auditorias anuais. Segundo a pesquisa “Benchmarking do investimento social corporativo”, divulgada pela organização Comunitas em outubro de 2026, as entidades monitoradas pelo levantamento destinaram R$ 5,76 bilhões a iniciativas sociais em 2025. Embora esse volume permaneça acima dos patamares anteriores à pandemia, houve uma retração de 17% em relação a 2024. Em um cenário de oscilação dos recursos disponíveis, as escolhas sobre onde e como investi-los ganham ainda mais relevância. Se o capital privado busca causas com relevância nacional, governança, reputação institucional e impacto direto, o câncer deveria ocupar um lugar mais alto nessa agenda Uma das alternativas de aplicação desses recursos ganha expressão no financiamento às organizações da sociedade civil. Segundo o Censo Gife 2024-2025 (produzido pelo Grupo de Institutos, Fundações e Empresas), cujo sumário executivo foi publicado em abril de 2026, o volume de recursos repassados pelas organizações pesquisadas a entidades da sociedade civil passou de R$ 350 milhões, em 2016, para R$ 1,3 bilhão, em 2024. Esse crescimento revela o potencial de uma modalidade de atuação que merece atenção: em vez de criar e manter estruturas próprias para desenvolver projetos sociais, empresas e grandes doadores podem direcionar seus recursos a instituições que já detêm conhecimento especializado, infraestrutura e experiência na causa que desejam apoiar. Essa lógica de investimento pode ser estendida ao apoio a instituições públicas que disponham de mecanismos de gestão de recursos privados. Na saúde, particularmente, há um patrimônio de conhecimento científico, experiência assistencial e compreensão das necessidades da população sobre o qual é possível construir novas formas de atuação filantrópica. Uma das vantagens do capital privado está justamente na possibilidade de experimentar soluções, assumir os riscos inerentes à inovação e financiar iniciativas cujos resultados possam inspirar novas práticas nas instituições públicas. Na oncologia, por exemplo, quanto do investimento público em diagnóstico e tratamento pode ter sua efetividade comprometida pelas condições socioeconômicas do paciente? E quanto o investimento social privado pode contribuir para preservar os resultados desse esforço? Empresas e famílias empresárias podem estabelecer compromissos plurianuais com programas de apoio socioassistencial, financiar projetos de humanização hospitalar e investir no desenvolvimento e na avaliação de novas metodologias de cuidado. A reforma completa do ambulatório pediátrico do Inca, que contou com o apoio de integrantes da família Klabin, do investidor Ronaldo Cezar Coelho e do Fundo RJZ – Rogério Jonas Zylberstajn, exemplifica o potencial de aproximação entre grandes patrimônios privados e causas públicas urgentes. A contribuição do setor privado não se limita ao aporte de recursos financeiros. Há espaço para mobilizar competências empresariais, como tecnologia, logística e inteligência de dados, e para envolver colaboradores em ações de impacto social. A farmacêutica Bristol Myers Squibb, por exemplo, aliou o engajamento de seus funcionários à captação de recursos numa jornada solidária de ciclismo, destinando mais de R$ 80 mil ao INCAvoluntário. Tão importante quanto mobilizar competências e recursos é identificar com precisão as necessidades às quais serão destinados. O SUS (Sistema Único de Saúde) garante o cuidado em saúde, mas muitas vezes o paciente e sua família não têm recursos para o transporte, para alimentação ou para itens de higiene pessoal. As crianças, especialmente, precisam de um ambiente menos hostil para atravessar procedimentos difíceis. Um exemplo de forma de direcionar recursos privados a necessidades identificadas pelos próprios profissionais de saúde é o projeto Banco do Bem, criado em 2017 pelo INCAvoluntário. Por meio dele, os setores do Instituto apresentam anualmente projetos de humanização hospitalar, executados, após aprovação, com recursos previament",
+            "title": "O investimento social privado ainda subestima o câncer",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/ensaio/2026/12/11/sintomas-de-cancer-investimento-saude-prevencao-tratamento"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "ebc7534417a4f2a7",
+            "published_at": "2026-12-11T21:56:00+00:00",
+            "selection_rank": 18,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "The president also said that Russia and Ukraine agreed to a prisoner swap.",
+            "title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "b8a5c4840fb65feb",
+            "published_at": "2026-12-11T19:10:00+00:00",
+            "selection_rank": 19,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "Apesar do avanço da reciclagem de eletroeletrônicos, país recupera apenas 3% dos resíduos. Falta de fiscalização, infraestrutura e tecnologia limita o aproveitamento de metais valiosos.",
+            "title": "Mineração urbana: a riqueza do lixo que o Brasil deixa escapar",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/mineração-urbana-a-riqueza-do-lixo-que-o-brasil-deixa-escapar/a-80197575?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mundo",
+            "feed_url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+            "id": "630febac671f321c",
+            "published_at": "2026-12-12T09:00:00+00:00",
+            "selection_rank": 20,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "E assim, como fizeram os húngaros neste ano , como fizeram os americanos no mês passado , um número suficiente de israelenses entendeu que a maior ameaça ao país não vinha de fora. Vinha do próprio governo -e eles fizeram o que era necessário para tirá-lo do poder. Que Deus os abençoe. Só espero que Israel , como país, consiga sobreviver a essa alternância de poder. Leia mais (12/12/2026 - 06h00)",
+            "title": "O 'perverso governo' de Netanyahu enfim acabou",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/12/o-perverso-governo-de-netanyahu-enfim-acabou.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Agência Lupa",
+            "feed_url": "https://www.agencialupa.org/feed/",
+            "id": "deb04aaf169642d3",
+            "published_at": "2026-12-11T16:55:33+00:00",
+            "selection_rank": 21,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Agência Lupa",
+            "summary": "Vídeo resgata teorias falsas sobre os imunizantes em meio à alta de casos da doença no Brasil",
+            "title": "É falso que população esteja sendo coagida a tomar vacina contra Covid-19",
+            "topics": [
+              "política",
+              "segurança"
+            ],
+            "url": "https://www.agencialupa.org/jornalismo/2026/12/11/e-falso-que-populacao-esteja-sendo-coagida-a-tomar-vacinar-contra-covid-19/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "5f7eb2a624e61509",
+            "published_at": "2026-12-12T09:00:00+00:00",
+            "selection_rank": 22,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Tutor leva cachorro de 14 anos à praia e encontra outro cão que estava desaparecido Um passeio na praia que seria uma despedida terminou em um reencontro inesperado na Argentina. Gabriel Perera, de 28 anos, decidiu levar Sam, seu cachorro da raça golden retriever, de 14 anos, para conhecer o mar. O animal enfrenta problemas de saúde, sente dores e tem dificuldades para andar. Na volta para casa, Gabriel encontrou Choco, outro cachorro da família, que estava desaparecido havia mais de um mês. O caso aconteceu na última quarta-feira (9) e foi compartilhado por Gabriel nas redes sociais. Em entrevista ao g1, ele contou detalhes do passeio, do reencontro inesperado e da reação da família ao encontrar o animal. A história também repercutiu em jornais argentinos. Passeio à praia foi pensado como uma despedida A ideia de levar Sam à praia surgiu na quarta-feira, 9 de dezembro. \"Ele já está sofrendo por não conseguir andar, tem artrose no quadril, sente muita dor e tem alguns tumores\", contou. O tutor decidiu aproveitar a oportunidade de fazer o passeio de carro. Ele mora a cerca de 30 minutos do litoral, na província de Buenos Aires, e explicou que não costumava conseguir levar o animal por causa das dificuldades de transporte com animais em táxis. \"Então, surgiu agora a oportunidade de levá-lo à praia de carro\", explicou. Sam, cachorro de 14 anos, vai conhecer a praia Arquivo Pessoal/ Gabriel Perera Na praia, Gabriel ajudou Sam a caminhar até onde ele conseguia. Depois, o cachorro ficou deitado ao lado da família, aproveitando o sol por cerca de uma hora e meia. \"Ficamos lá, ele aproveitou. Acompanhamos até onde ele conseguiu ir e, depois, ficou deitado conosco na própria praia\", relatou. Gabriel Perera com seu cachorro Sam, de 14 anos, durante passeio na praia Arquivo Pessoal/Gabriel Perera Reencontro na volta A surpresa aconteceu quando Gabriel e a mãe voltavam para casa. Pela janela do carro, ela avistou um cachorro de pelagem marrom que chamou sua atenção. A família decidiu fazer um retorno para verificar se poderia ser Choco, que havia desaparecido em 6 de novembro. Na ocasião, o portão da casa foi aberto e, sem que os moradores percebessem, o cachorro passou entre as pernas deles e fugiu. A família só notou o desaparecimento naquela tarde e, apesar das tentativas, não havia conseguido achá-lo. \"Já fazia um mês e uma semana que não conseguíamos encontrá-lo\", disse Gabriel. Ao se aproximarem do animal, Gabriel percebeu que era mesmo Choco. Cachorro que fugiu de casa é encontrado mais de um mês depois, na Argentina Arquivo Pessoal/ Gabriel Perera 'Percebemos que éramos a família dele' Segundo o tutor, o cachorro inicialmente pareceu não reconhecer os familiares. A reação mudou quando viu o carro e percebeu que estava diante de pessoas conhecidas. \"No começo, ele não nos reconheceu muito. Pelo que parecia, estava em estado de alerta, na defensiva. Mas, quando viu o carro, percebeu quem éramos: sua família\", contou. Choco entrou no veículo sem hesitar e foi levado de volta para casa. O reencontro foi marcado pela emoção. Gabriel contou que ficou em choque e demorou a assimilar o que estava acontecendo. \"Minha mãe começou a chorar muito, porque se sentia responsável. Achava que tinha sido irresponsável por deixar o portão aberto e permitir que ele fugisse\", relatou. \"Eu não caí na real. Ficava pensando: 'Nossa, encontramos!'. Foi algo muito louco\", acrescentou. Família fez publicação sobre desaparecimento de Choco em novembro nas redes sociais Arquivo Pessoal/Gabriel Perera Cachorros passam bem após reencontro Gabriel contou que Choco voltou para casa sem ferimentos graves. O cachorro tinha apenas uma lesão em uma das patas, que já estava cicatrizada, e não aparentava ter passado fome durante o período em que ficou desaparecido. \"Continua tão gordinho quanto antes. Pelo visto, não passou fome, graças a Deus\", disse. Registro de Choco de volta para o lar da família após reencontro inesperado Arquivo Pessoal/ Gabriel Perera Sam, por sua vez, continuava bastante debilitado. Segundo o tutor, o golden retriever ainda conseguia se levantar aos poucos e mantinha o apetite, mas sentia muita dor quando precisava ficar de pé e se movimentava apenas para fazer as necessidades. Initial plugin text Gabriel descreveu o dia como um turbilhão de emoções, marcado pela tristeza diante da condição de saúde de Sam e pela felicidade de encontrar Choco depois de semanas de procura. \"Foi um mar de emoções. Por um lado, estávamos vivendo uma despedida; em outro momento, houve felicidade\", afirmou. Para ele, o reencontro dos dois cachorros no mesmo dia teve um significado especial. \"Acho que ele precisava se despedir do amigo.\" Tutor leva cachorro doente para passeio de despedida e reencontra outro cão da família que estava desaparecido Arquivo Pessoal/ Gabriel Perera LEIA TAMBÉM: Desenhos de crianças viram decorações de Natal e viralizam; veja projeto de Praga, na República Tcheca",
+            "title": "Tutor leva cachorro doente a passeio de adeus e acha outro cão da família que tinha sumido: 'Mar de emoções'",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/12/tutor-leva-cachorro-doente-a-passeio-de-adeus-e-acha-outro-cao-da-familia-que-tinha-sumido-mar-de-emocoes.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "219fb30c52477efa",
+            "published_at": "2026-12-11T16:36:39+00:00",
+            "selection_rank": 23,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Saída de Benjamin Netanyahu e chegada ao poder de Gadi Eisenkot abrem possibilidade de reaproximação, segundo diplomatas.",
+            "title": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "title",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "e3dfa4008d1fe33b",
+            "published_at": "2026-12-12T10:25:34+00:00",
+            "selection_rank": 24,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "",
+            "title": "Here’s the latest.",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "999898c3089bdc86",
+            "published_at": "2026-12-12T09:52:31+00:00",
+            "selection_rank": 25,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Presidente realiza live ao lado de Janones; chefe do Executivo já anunciou Trabuco e Alckmin para seu próximo governo",
+            "title": "Lula deve anunciar 10 ministros em live com Janones",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-governo/lula-deve-anunciar-10-ministros-em-live-com-janones/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "0b959e0d4a5d31f2",
+            "published_at": "2026-12-12T05:00:08+00:00",
+            "selection_rank": 26,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "The artist and activist offers an aural history of the capital",
+            "title": "Lawrence Abu Hamdan, the ‘detective of sound’, leads a listening tour of London",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/d54b3636-d94d-497c-b748-77877b943adf"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "500afe4be9a499c9",
+            "published_at": "2026-12-11T22:41:36+00:00",
+            "selection_rank": 27,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Lula tem mais de 30 pastas para definir na nova Esplanada, que pode ser a maior dentre os últimos governos. Nomes femininos são os menos cotados. Cientistas políticas analisam o cenário ao ‘Nexo’ Luiz Inácio Lula da Silva (PT) deve oficializar nos próximos dias ao menos 36 nomes para o primeiro escalão de seu quarto mandato. A nova composição da Esplanada pode ser uma das maiores dentre os últimos governos, mas ficar aquém das expectativas por mais equidade de gênero. Apenas três mulheres figuram entre os nomes cotados, como apurou o site Poder360. A definição ainda depende de negociações com aliados.",
+            "title": "O que o Brasil perde com um ministeriado sem mulheres",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/expresso/2026/12/11/lula-ministra-stf-indicacao-lula-ministros-homens-e-mulheres"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "7800d727e997022d",
+            "published_at": "2026-12-11T20:49:00+00:00",
+            "selection_rank": 28,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "The U.S. won’t finalize the multibillion-dollar agreement for civil nuclear technology unless Riyadh joins the Abraham Accords, according to a senior U.S. official.",
+            "title": "Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mercado",
+            "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+            "id": "87a54e738f581c25",
+            "published_at": "2026-12-11T13:43:00+00:00",
+            "selection_rank": 29,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O presidente do Congresso Nacional , Davi Alcolumbre ( União Brasil -AP), promulgou nesta sexta-feira (11) a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva ( PT ), com uma desidratação de R$ 8 bilhões na economia inicialmente prevista com o projeto. Leia mais (12/11/2026 - 10h43)",
+            "title": "Congresso aprova PEC de ajuste fiscal para Lula 4 e reduz economia prevista",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Tecnologia",
+            "feed_url": "https://pox.globo.com/rss/g1/tecnologia/",
+            "id": "3e56259381bc708c",
+            "published_at": "2026-12-12T08:00:00+00:00",
+            "selection_rank": 30,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Dario Amodei é a Pessoa do Ano da revista Time Dario Amodei, CEO da Anthropic, empresa que desenvolveu o chatbot Claude, costuma conversar com seu cavalo, Calypso, quando precisa tomar decisões importantes. O executivo contou o hábito em uma entrevista à revista americana \"Time\", publicada em um perfil sobre sua trajetória, após ser eleito Pessoa do Ano de 2026 pela publicação. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 Segundo Amodei, as conversas acontecem em sua casa de férias na Itália. Ele diz que os cavalos têm a capacidade de ajudar a diminuir os batimentos cardíacos das pessoas e que o animal sincroniza seu ritmo com o de quem está ao seu lado, o que o ajuda a ficar mais calmo. \"Você pode simplesmente descrever a decisão para ele, perguntar o que ele pensa e observar a expressão no rosto dele. Parece loucura, mas é surpreendentemente eficaz\", afirmou à revista. O executivo também contou que adota outros hábitos para lidar com a pressão do trabalho. Entre eles estão alimentar suas quatro galinhas pela manhã, nadar diariamente e evitar o uso de telas antes de dormir. A revista o descreveu como um empresário relutante, que lidera uma das empresas de crescimento mais rápido do mundo, mas não gosta de magnatas da tecnologia. Também destacou o contraste entre seu trabalho no desenvolvimento de sistemas avançados de inteligência artificial e os alertas frequentes que faz sobre os riscos que a tecnologia pode representar para a humanidade. Dario Amodei, criador do Claude, é eleito a pessoa do ano pela revista 'Time' Divulgação/Time Da OpenAI à Anthropic Os principais executivos da Anthropic construíram parte de suas carreiras na OpenAI. Dario Amodei ingressou na companhia em 2016, quando ela ainda era uma organização sem fins lucrativos. Na época, passou a liderar a equipe de segurança e outra dedicada às chamadas \"leis de escala\" (scaling laws), que estudam como os modelos de IA desenvolvem novas capacidades à medida que aumenta a quantidade de dados utilizada em seu treinamento. Sua irmã, Daniela Amodei, entrou na OpenAI em 2018, como vice-presidente de Segurança e Políticas Públicas. Em dezembro de 2020, os dois irmãos e vários colegas deixaram a empresa. O grupo estava preocupado com o que considerava uma perda de prioridade da segurança no desenvolvimento da IA. Um mês depois, fundaram a Anthropic. Hoje, as duas empresas, ambas de São Francisco (EUA), disputam espaço no setor de IA. A relação entre Dario Amodei e Sam Altman, diretor-executivo da OpenAI, também é marcada por conflitos. O Claude chegou ao público em março de 2023, cerca de cinco meses depois do ChatGPT. O chatbot ainda é menos conhecido pelo público em geral, mas ajudou a impulsionar o crescimento da Anthropic. Em agosto deste ano, a empresa superou a OpenAI e se tornou a startup de IA mais valiosa do mundo, avaliada em cerca de US$ 965 bilhões (R$ 5,6 trilhões). Em novembro, a Anthropic abriu capital na Nasdaq, bolsa americana que reúne algumas das maiores empresas de tecnologia do mundo. Com a oferta pública inicial de ações (IPO, na sigla em inglês), a criadora do Claude estreou na bolsa avaliada em mais de US$ 1 trilhão (R$ 5,8 trilhões), entre as companhias mais valiosas do mundo.",
+            "title": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
+            "topics": [
+              "tecnologia"
+            ],
+            "url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "9b01598f70b33b89",
+            "published_at": "2026-12-11T10:53:38+00:00",
+            "selection_rank": 31,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Com a possível coalizão do PP e do Vox para governar o país, especialistas analisam o que pode acontecer com pedidos em andamento e nacionalidades já concedidas.",
+            "title": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/cq80894gvkyko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "Agência Lupa",
+            "feed_url": "https://www.agencialupa.org/feed/",
+            "id": "f7c455b5b2c04ce5",
+            "published_at": "2026-12-11T18:30:37+00:00",
+            "selection_rank": 32,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Agência Lupa",
+            "summary": "Reportagem da TV Jornal mostra caos em filas por fichas do Cadastro Único em Jaboatão dos Guararapes (PE)",
+            "title": "É de 2023 vídeo que mostra fila e relatos de bloqueio do Bolsa Família",
+            "topics": [
+              "política",
+              "segurança"
+            ],
+            "url": "https://www.agencialupa.org/verificacao/2026/12/11/e-de-2023-video-que-mostra-fila-e-relatos-de-bloqueio-do-bolsa-familia/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "c641cce494f39fe1",
+            "published_at": "2026-12-12T09:00:14+00:00",
+            "selection_rank": 33,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Banco do Brasil e PagBrasil avaliam expansão para novos mercados em 2027; BC estuda integração com sistema europeu de pagamentos",
+            "title": "Pix já é aceito em ao menos 6 países; saiba como pagar no exterior",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-economia/pix-e-aceito-em-ao-menos-6-paises-saiba-como-pagar-no-exterior/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "7f2ec38699d0db73",
+            "published_at": "2026-12-12T05:55:30+00:00",
+            "selection_rank": 34,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+            "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "fccd18063e661e40",
+            "published_at": "2026-12-12T05:00:27+00:00",
+            "selection_rank": 35,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Political influence of Brazil’s most powerful rightwing family is fading after their defeated presidential candidate fled to the US",
+            "title": "The unbearable loneliness of Flávio Bolsonaro",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/fdca10e2-dbdf-48c7-9e8e-96987a232d7f?syn-25a6b1a6=1"
+          }
+        ],
+        "lookback_hours": 24
+      },
+      "id": "76ebdd5671f36aa8cf9354df",
+      "key": "2026-12-12",
+      "manifest_hash": "b7a56b9c0d22c420d70f5afdc3ac300fe037cfa7518956a5b46b6f7e1b86da6a",
+      "parts": [
+        {
+          "article_ids": [
+            "7dce70435a0dfe3f",
+            "ac2727452a9ea0b7",
+            "b518acd0885c80b6"
+          ],
+          "id": "76ebdd5671f36aa8cf9354df:1",
+          "status": "pending",
+          "text": "<i>[Parte 1/2]</i>\n📰 <b>Boletim de notícias — 12/12/2026</b>\n<i>Cobertura: últimas 24 horas.</i>\n\n<b>Panorama:</b>\nO governo Lula articula o fortalecimento de sua base aliada com a possível entrada do MDB em cargos estratégicos, enquanto o Congresso aprovou uma PEC de ajuste fiscal que impõe limites aos gastos públicos. Paralelamente, o cenário internacional registra sinais de cessar-fogo entre Rússia e Ucrânia sob mediação diplomática e a transição de poder em Israel após a saída de Netanyahu.\n\n<b>1. MDB ganha protagonismo na articulação política do governo Lula</b>\n<i>Brasil • Política</i>\nO MDB está cotado para assumir a Secretaria de Relações Institucionais, com o deputado Isnaldo Bulhões como principal nome, e a liderança do governo no Congresso, possivelmente com o senador Marcelo Castro. A movimentação visa fortalecer a base aliada diante de um Legislativo com maior composição à direita a partir de 2027. A possível mudança gera desconforto em alas do PT, que temem a perda de espaço na articulação política e na gestão de emendas parlamentares.\n\n<b>Contexto:</b> O governo busca consolidar apoio no Congresso para o próximo mandato, equilibrando a influência do Centrão com as demandas do PT.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/12/alem-de-ministerio-de-articulacao-politica-mdb-pode-ficar-com-a-lideranca-de-governo-no-congresso.ghtml\">G1</a>\n\n<b>2. Congresso aprova PEC de ajuste fiscal com travas de gastos</b>\n<i>Brasil • Economia</i>\nO Congresso Nacional aprovou a PEC do ajuste fiscal, que impõe limites ao crescimento dos gastos públicos quando a dívida em relação ao PIB subir. O texto estabelece trava de 1,8% acima da inflação para os três poderes e prevê cortes de 30% em despesas administrativas e no fundo eleitoral. A medida também autoriza a retomada de doações empresariais em campanhas eleitorais, prática proibida desde 2015. O governo estima que a proposta ajude a equilibrar as contas, embora a economia prevista tenha sido reduzida em R$ 8 bilhões após negociações parlamentares.\n\n<b>Contexto:</b> A PEC é parte de um pacote de medidas para conter despesas e aumentar a arrecadação no quarto mandato de Lula.\n\n🔗 <a href=\"https://www.dw.com/pt-br/os-principais-pontos-da-pec-do-ajuste-fiscal-aprovada-no-congresso/a-80199771?maca=bra-rss-br-br-1031-rdf\">Deutsche Welle — DW</a>\n\n<b>3. Policial militar impede golpe contra a própria mãe em MG</b>\n<i>Brasil • Segurança</i>\nUma mulher de 25 anos foi presa em flagrante em Estrela do Sul (MG) ao tentar aplicar o golpe do falso benefício social na mãe de um policial militar. A suspeita se passava por agente do Governo Federal para obter documentos e dados bancários de idosos. O filho da vítima, que é policial, percebeu a fraude e impediu a fuga da mulher, enquanto o comparsa conseguiu escapar. A detida confessou integrar uma quadrilha especializada em estelionato contra idosos. O Ministério do Desenvolvimento Social reforçou que o cadastro em programas sociais é gratuito e não autoriza agentes a solicitar senhas ou cartões bancários.\n\n<b>Contexto:</b> O caso ilustra o modus operandi de quadrilhas que utilizam falsas promessas de benefícios para fraudar idosos.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/mulher-e-presa-apos-tentar-aplicar-golpe-do-falso-beneficio-social-em-mae-de-policial-em-mg.ghtml\">G1</a>"
+        },
+        {
+          "article_ids": [
+            "3e56259381bc708c",
+            "50366b7f7c561a56",
+            "50f0d955cd8cdbf1",
+            "630febac671f321c"
+          ],
+          "id": "76ebdd5671f36aa8cf9354df:2",
+          "status": "pending",
+          "text": "<i>[Parte 2/2]</i>\n\n\n<b>4. Ucrânia e Rússia sinalizam apoio a cessar-fogo proposto por Trump</b>\n<i>Internacional • Segurança</i>\nLíderes da Rússia e Ucrânia sinalizaram apoio a propostas de cessar-fogo durante o período de fim de ano e Natal ortodoxo, após conversas separadas com o presidente dos EUA, Donald Trump. O acordo também incluiria uma troca de 3.404 prisioneiros. Embora o Kremlin tenha indicado que Putin sugeriu a proposta ao longo da linha de frente, Zelensky confirmou o apoio ucraniano, aguardando o detalhamento das equipes técnicas. O anúncio ocorre em um momento de escalada de ataques, incluindo um atentado em Kiev que vitimou autoridades militares e bombardeios russos contra civis em Zaporizhzhia.\n\n<b>Contexto:</b> A intervenção diplomática de Trump busca uma pausa nos conflitos ativos entre as duas nações.\n\n🔗 <a href=\"https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss\">BBC News</a>\n\n<b>5. Queda de Netanyahu marca mudança política em Israel</b>\n<i>Internacional • Política</i>\nA saída de Benjamin Netanyahu do poder em Israel, após uma alternância política, expõe divisões profundas na sociedade israelense. O ex-primeiro-ministro, conhecido por sua capacidade de sobrevivência política, enfrenta agora o desafio de uma nova gestão liderada por Gadi Eisenkot. Analistas apontam que a mudança pode abrir espaço para uma reaproximação diplomática com o Brasil, embora o cenário interno israelense permaneça complexo e polarizado após o fim do governo de Netanyahu.\n\n<b>Contexto:</b> A alternância de poder em Israel é vista como um reflexo de um descontentamento popular com a gestão anterior.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/12/o-perverso-governo-de-netanyahu-enfim-acabou.shtml\">Folha de S.Paulo</a>\n\n<b>6. CEO da Anthropic, Dario Amodei, é eleito Pessoa do Ano pela Time</b>\n<i>Internacional • Tecnologia</i>\nDario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista Time. O executivo, que lidera a startup responsável pelo chatbot Claude, ganhou destaque pela rápida valorização da empresa, que superou a OpenAI e atingiu avaliação superior a US$ 1 trilhão após IPO na Nasdaq. Amodei é conhecido por seus alertas sobre os riscos da inteligência artificial para a humanidade e por hábitos excêntricos, como conversar com seu cavalo para auxiliar na tomada de decisões estratégicas.\n\n<b>Contexto:</b> A ascensão da Anthropic reflete a intensa disputa no setor de inteligência artificial global.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml\">G1</a>\n\n<b>7. OAB rediscutirá veto a doações após decisão do Congresso</b>\n<i>Brasil • Política</i>\nA OAB (Ordem dos Advogados do Brasil), autora da ação no STF que proibiu doações empresariais em 2015, anunciou que rediscutirá o tema. A medida ocorre após o Congresso Nacional reverter a proibição nesta sexta-feira (11).\n\n<b>Contexto:</b> A decisão do Congresso faz parte de um pacote de ajuste fiscal que altera regras eleitorais.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www1.folha.uol.com.br/colunas/painel/2026/12/autora-de-acao-no-stf-que-levou-ao-veto-a-doacoes-oab-rediscutira-o-tema-apos-decisao-do-congresso.shtml\">Folha de S.Paulo</a>\n\n─────────────────────\n<i>Observações por feed nesta coleta: https://www.economist.com/international/rss.xml: 0 candidatos na janela; https://www.economist.com/finance-and-economics/rss.xml: 0 candidatos na janela.</i>\n<i>Revisão de fidelidade às evidências concluída em 12/12/2026 às 07:27:22 (Brasília).</i>"
+        }
+      ],
+      "status": "pending"
     }
   ],
   "schema_version": 1
