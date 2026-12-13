@@ -3711,6 +3711,910 @@
         }
       ],
       "status": "complete"
+    },
+    {
+      "created_at": "2026-12-13T08:24:25.480665+00:00",
+      "destination": "8377161362",
+      "editorial": {
+        "bulletin": {
+          "approval": {
+            "conjunto": "cf9fed896f1a1c8208feb95e6a31482196de7dd18e69caa2ce0281507da7df3e",
+            "events": {
+              "0febc68663523d56": "stf-crise-interna-caso-master-brasilia-2026-12-13",
+              "558b459b0582f216": "congresso-eua-aprovacao-financiamento-washington-2026-12-11",
+              "6c0c3bf527b1d3c8": "stf-eua-audiencia-deportacoes-washington-2026-12-09",
+              "a4f385859301f9f2": "lula-anuncio-coalizao-brasilia-2026-12-12",
+              "ad671e0ff7fe3c13": "protestos-governo-eisenkot-tel-aviv-2026-12-12",
+              "b67ab4c339d2f451": "governo-federal-defesa-escala-5x2-brasilia-2026-12-12",
+              "bdf64e05fa77569d": "oab-acao-stf-ajuste-fiscal-brasilia-2026-12-12"
+            },
+            "items": {
+              "0febc68663523d56": "e15edc6d58367a2d8917586aed11c3b5a2b77526ef5014eed06b9a0836147c01",
+              "558b459b0582f216": "385548c83dcb66b1631854f2d21429d9cd1636b27e08d503fd2cdfacf5c1fd39",
+              "6c0c3bf527b1d3c8": "406de982c14dfded61b391755666e1a81bd6bcd59b500659301bf7fc70778e78",
+              "a4f385859301f9f2": "4a92472bde69efbaa88c8513a752ff95739e2a744d92ade86477ed9391dfc230",
+              "ad671e0ff7fe3c13": "3e5e488a125fa8ce8f1f79021faea5cb41cd55e405c71a9dcfd9dd98f3eb973d",
+              "b67ab4c339d2f451": "31ebcece1a44f60df168b915118dbf6a276bfdd79991a49ccbc4fd4d194a65f1",
+              "bdf64e05fa77569d": "c56e143ccae765e5d6c0b3ee8ef62f2314d4f1a92c0d364ee27ca44398faaa97"
+            },
+            "panorama": "f2412f8e0db2ec541ec66ffb7a478013c724982cd2cf84333464c0df7e0316d5",
+            "reviewed_at": "2026-12-13T08:24:25.477664+00:00"
+          },
+          "noticias": [
+            {
+              "article_id": "b67ab4c339d2f451",
+              "consequencias": null,
+              "contexto": "A emenda constitucional estabeleceu novas regras trabalhistas, gerando embates jurídicos sobre o prazo de implementação e a competência regulatória do Executivo.",
+              "divergencias": null,
+              "evidence_ids": [
+                "b67ab4c339d2f451"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "A Advocacia-Geral da União (AGU) manifestou-se a favor da manutenção da data de entrada em vigor da escala de trabalho 5x2, prevista para quarta-feira (16). O governo federal, por meio do presidente Lula, afirmou não ver necessidade de adiamento, rebatendo pedidos de entidades que questionam o período de transição. O STF deve retomar o julgamento sobre o tema na segunda-feira (14).",
+              "tema": "Política",
+              "titulo": "AGU defende manutenção da escala 5x2"
+            },
+            {
+              "article_id": "a4f385859301f9f2",
+              "consequencias": null,
+              "contexto": "Lula inicia seu quarto mandato enfrentando um Congresso com maioria de oposição, o que exige articulação institucional com diversas legendas.",
+              "divergencias": null,
+              "evidence_ids": [
+                "a4f385859301f9f2"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/",
+              "limitacao": null,
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Em evento no Palácio da Alvorada, o presidente Lula declarou que a eleição terminou e que pretende construir um governo de coalizão, incluindo partidos que se opuseram à sua reeleição. O petista admitiu que o grupo político cometeu erros de soberba no primeiro turno e enfatizou a necessidade de harmonia política e social no país.",
+              "tema": "Política",
+              "titulo": "Lula busca coalizão para novo mandato"
+            },
+            {
+              "article_id": "0febc68663523d56",
+              "consequencias": null,
+              "contexto": "As investigações da Polícia Federal sobre ministros da Corte intensificaram o clima de guerra nos bastidores do tribunal ao longo de 2026.",
+              "divergencias": null,
+              "evidence_ids": [
+                "0febc68663523d56"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/13/stf-entra-na-reta-final-do-ano-dividido-pressionado-pelo-caso-master-e-na-expectativa-de-codigo-de-etica.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O STF encerra o ano sob forte pressão devido aos desdobramentos do caso Master, que envolve relações de ministros com o ex-banqueiro Daniel Vorcaro. A Corte vive um racha interno, com articulações para alterar a relatoria de processos e divergências sobre a implementação de um novo Código de Ética, defendido pelo presidente Edson Fachin.",
+              "tema": "Política",
+              "titulo": "STF enfrenta crise e racha interno"
+            },
+            {
+              "article_id": "bdf64e05fa77569d",
+              "consequencias": null,
+              "contexto": "O pacote de ajuste fiscal, aprovado pelo Congresso, visa reduzir despesas públicas, mas enfrenta resistência de entidades jurídicas quanto à constitucionalidade de suas normas.",
+              "divergencias": null,
+              "evidence_ids": [
+                "bdf64e05fa77569d"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "A OAB protocolou ação no STF contra trechos da emenda constitucional do ajuste fiscal. A entidade contesta as novas regras para precatórios e para a concessão de benefícios previdenciários e assistenciais, como o BPC, alegando que as medidas dificultam o acesso à justiça e prejudicam segurados ao impor exigências administrativas excessivas.",
+              "tema": "Economia",
+              "titulo": "OAB questiona ajuste fiscal no STF"
+            },
+            {
+              "article_id": "558b459b0582f216",
+              "consequencias": null,
+              "contexto": "O impasse orçamentário ameaçava interromper serviços governamentais, exigindo ação rápida do Legislativo americano.",
+              "divergencias": null,
+              "evidence_ids": [
+                "558b459b0582f216"
+              ],
+              "fonte_nome": "Folha de S.Paulo",
+              "fonte_url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.shtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Senado dos Estados Unidos aprovou uma lei de financiamento emergencial na sexta-feira (11), evitando a paralisação do governo federal durante as festas de fim de ano. A medida foi tomada poucas horas antes do prazo limite.",
+              "tema": "Economia",
+              "titulo": "Congresso dos EUA evita paralisação"
+            },
+            {
+              "article_id": "ad671e0ff7fe3c13",
+              "consequencias": null,
+              "contexto": "A posse de Eisenkot gerou reações polarizadas na sociedade israelense, refletindo as tensões políticas internas do país.",
+              "divergencias": null,
+              "evidence_ids": [
+                "ad671e0ff7fe3c13"
+              ],
+              "fonte_nome": "Folha de S.Paulo",
+              "fonte_url": "https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "Manifestantes foram às ruas de Tel Aviv neste sábado (12) em atos de apoio e oposição ao governo do novo primeiro-ministro Gadi Eisenkot, eleito pelo Parlamento israelense na última quinta-feira (10).",
+              "tema": "Política",
+              "titulo": "Protestos em Israel sobre novo governo"
+            },
+            {
+              "article_id": "6c0c3bf527b1d3c8",
+              "consequencias": null,
+              "contexto": "O caso ganhou destaque após relatos de migrantes, como um cubano deportado para a República Centro-Africana, enfrentarem situações de vulnerabilidade extrema.",
+              "divergencias": null,
+              "evidence_ids": [
+                "6c0c3bf527b1d3c8"
+              ],
+              "fonte_nome": "BBC News",
+              "fonte_url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+              "limitacao": null,
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Supremo Tribunal dos Estados Unidos ouviu argumentos sobre o programa de deportação para terceiros países da administração Trump. A política, que envia migrantes para nações com as quais não possuem vínculos, tem sido alvo de questionamentos por parte dos magistrados sobre sua execução.",
+              "tema": "Segurança",
+              "titulo": "STF dos EUA analisa deportações"
+            }
+          ],
+          "panorama": "O governo federal articula a formação de uma coalizão política para o novo mandato enquanto defende a implementação da escala de trabalho 5x2. Paralelamente, o STF enfrenta uma crise interna e pressões jurídicas sobre o ajuste fiscal e a constitucionalidade de novas regras previdenciárias.",
+          "shortages": {
+            "BR": 0,
+            "MUNDO": 0
+          }
+        },
+        "catalog": [
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "b67ab4c339d2f451",
+            "published_at": "2026-12-12T22:00:48+00:00",
+            "selection_rank": 1,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Lula diz que não há necessidade nenhuma de adiar início da escala 5x2 A Advocacia-Geral da União (AGU) defendeu neste sábado (12) que o Supremo Tribunal Federal (STF) mantenha a data de entrada em vigor da emenda constitucional que estabeleceu a escala de trabalho 5x2 e preserve os atos já editados para regulamentar o assunto A manifestação foi feita em uma das ações que tramita no STF pedindo que o prazo para adequação às novas regras trabalhistas seja ampliado e a entrada em vigor da nova escala, adiado. (veja mais abaixo) Segundo a emenda aprovada, as novas regras devem começar a ser implementadas no dia quarta (16). O julgamento das ações que questionam o período de transição de dois meses fixados pelo Congresso Nacional será retomado no plenário virtual na próxima segunda-feira (14). Na sexta-feira (11), a Procuradoria-Geral da República (PGR) se manifestou a favor do adiamento em uma das ações. PGR pede mais tempo para a implementação da escala 5x2 Na manifestação, a PGR defende que o prazo dado inicialmente para as mudanças seja reconhecido como insuficiente e seja escolhida uma nova data comum para: a exigibilidade do teto de 42 horas semanais; a exigibilidade do segundo repouso semanal remunerado, a perda de eficácia das cláusulas coletivas incompatíveis com os limites da primeira etapa da reforma. Competência do Executivo A manifestação da AGU foi feita em ação apresentada pela Confederação Nacional dos Estabelecimentos de Ensino (CONFENEN). AGU se manifestou em ação que questiona a emenda e regulamentação da escala 5x2 Jornal Nacional/ Reprodução Nela, a entidade faz questionamentos não só à emenda constitucional que estabeleceu a escala como ao decreto editado pelo presidente da República regulamentando o tema e a uma das portarias publicadas pelo Ministério do Trabalho com as normas para cumprimento das novas regras. A AGU enfatizou que o decreto e a portaria apenas regulamentam o novo texto constitucional, sem significar novos direitos. E destacou que esta é uma competência do Poder Executivo. Presidente fez críticas Neste sábado, o presidente Luiz Inácio Lula da Silva (PT) utilizou uma transmissão ao vivo para fazer críticas às ações que pedem o adiamento da entrada em vigor da nova escala. Presidente Lula e o deputado André Janones durante Live no Palácio da Alvorada. Ricardo Stuckert / PR \"O ministro do Trabalho já fez todas as portarias regulamentando, sabe? Não tem necessidade nenhuma de atrasar. Necessidade nenhuma de atrasar. Sabe, se tiver algum problema, se resolve numa mesa de conversação\", disse o presidente. Na mesma transmissão, Lula anunciou que enviaria um projeto de lei para acabar com os mecanismos — conhecidos como penduricalhos — que permitem ao servidores públicos terem vencimentos acima do teto constitucional, os chamados supersalários. Ele também defendeu uma reforma política e do Poder Judiciário.",
+            "title": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mercado",
+            "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+            "id": "558b459b0582f216",
+            "published_at": "2026-12-12T13:36:00+00:00",
+            "selection_rank": 2,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Senado dos Estados Unidos aprovou na noite desta sexta-feira (11) uma lei de financiamento para evitar a paralisação do governo federal durante as festas de fim de ano, poucas horas antes do fim do prazo. Leia mais (12/12/2026 - 10h36)",
+            "title": "Congresso dos EUA aprova lei de financiamento para evitar paralisação do governo",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.shtml"
+          },
+          {
+            "body": "Em cerimônia de abertura do projeto Natal Alvorada, no Palácio da Alvorada, em Brasília, o presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (12.dez.2026) que “a eleição acabou” e declarou que vai construir um governo de coalizão. A proposta inclui articulação com partidos e líderes que se opuseram à sua reeleição. Lula disse que a retórica de campanha ficou para trás e que a prioridade agora é cumprir as promessas feitas aos eleitores e superar as divisões políticas no país. O evento marca também a abertura da decoração natalina da casa oficial da Presidência ao público. [shortcode-newsletter] “Vou tentar fazer um governo o mais democrático possível, vou tentar estabelecer uma política de coalizão presidencial. Estamos tentando trabalhar com vários partidos políticos, com pessoas que trabalharam contra a minha eleição, tentando convencer de que a eleição acabou. O discurso das eleições ficou para trás”, afirmou o presidente. Apesar de reeleito no 2º turno para seu 4º mandato à frente do Executivo, Lula terá de lidar com um Congresso majoritariamente de direita, e, para isso, terá de trabalhar em frequente acordo com a oposição para emplacar suas propostas. Ao Poder360, o deputado federal eleito João Paulo Cunha (PT-SP), 1º petista a presidir a Câmara (2003-2005), afirmou em 7 de dezembro que a aproximação envolve União Brasil, PP, MDB, PSD, Republicanos e Podemos. A intenção é estabelecer um compromisso institucional com essas legendas, de modo que suas direções também se responsabilizem pela agenda geral do Executivo, incluindo votações, projetos e programas. Assista ao discurso completo (6min19s): https://www.youtube.com/watch?v=7XAXE-_u48w Apelo à reconciliação Lula também pediu que os brasileiros deixem de discordar por divergências partidárias no ambiente familiar e condenou atos de violência motivados por derrotas nas urnas. “Precisamos fazer um esforço extraordinário para convencer a sociedade brasileira de que a gente pode conviver nesse país de forma muito harmoniosa, onde pai não precisa discordar com filho por causa de política, onde filha não precisa discordar com a mãe, onde irmão não tem que discordar com irmão por causa da política e onde as pessoas não sejam violentas porque perderam uma eleição”, afirmou. Ao avaliar a disputa eleitoral de 2026, o presidente atribuiu a dificuldade no 1º turno a uma possível “soberba” de seu grupo político, que teria acreditado na vitória antes do 2º turno. O petista classificou a mobilização de jovens, mulheres e idosos na reta final da campanha como decisiva para o resultado e chamou esse engajamento de “lição de civilidade” democrática: “Quando terminou o 1º turno, eu até disse: quem sabe a gente não tinha ganho porque quem sabe a gente tinha sido soberbo achando que ia ganhar no 1º turno. Mas houve uma coisa inusitada na política. Os brasileiros se reuniram e falaram: ‘Lula, não é mais com você. Agora é nós’”. Ao encerrar o discurso, antes de acionar o botão que acendeu as luzes da árvore de Natal, Lula finalizou com bom humor: “Quero dizer para vocês que esse seja o 1º Natal do meu penúltimo mandato, porque o Natal do último mandato será muito maior”. Natal no Alvorada Esta é a 1ª vez que o Palácio da Alvorada recebe programação especial de Natal gratuita e aberta à população. O projeto é realizado por meio da Lei Rouanet, com patrocínio da Petrobras e da BB Seguros. O evento transforma a área de visitação da casa oficial do presidente, às margens do lago Paranoá, em espaço de cultura e convivência para visitantes. A entrada é gratuita, e o local ficará aberto ao público até 5 de janeiro de 2027. A presença de Lula não foi confirmada para os outros dias. As apresentações serão realizadas aos fins de semana e feriados, com artistas da região, corais e pequenas orquestras. Nas noites de evento, haverá transporte gratuito para o público com saída da Rodoviária do Plano Piloto a partir das 17h30. Leia a programação musical do festival: 12 de dezembro: Banda Pé do Cerrado e Orquestra Ouro Preto; 13 de dezembro: Coral de Natal com Grupo de Câmara (12 vozes, quarteto de cordas e piano elétrico); 19 de dezembro: Barroco Natalino (orquestra de câmara com repertório de compositores do período); 20 de dezembro: Orquestra de Câmara de Metais; 23 de dezembro: Quinteto de Jazz – Natal Louisiana; 25 de dezembro: espetáculo “Broadway Show”; 26 de dezembro: Orquestra de Bandolins de Brasília, com o espetáculo “200 anos do Bandolim no Brasil”, em formação reduzida; 27 de dezembro: grupo feminino de chorinho Regional Segura Elas; 30 de dezembro: espetáculo “Ópera!”, com solistas de ópera de Brasília, coro e 2 pianos elétricos; 1º de janeiro: grupo Samba Melhor Idade (encerramento).",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "a4f385859301f9f2",
+            "published_at": "2026-12-12T23:31:02+00:00",
+            "selection_rank": 3,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Na abertura do Natal Alvorada, presidente pede fim de brigas familiares por política e diz que houve “soberba” no 1º turno da campanha petista",
+            "title": "Em clima de Natal, Lula diz que “eleição acabou” e agora quer “coalizão”",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "1e75fa02ed4c8178",
+            "published_at": "2026-12-13T05:00:17+00:00",
+            "selection_rank": 4,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability",
+            "title": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "77e6b9496e4600dd",
+            "published_at": "2026-12-13T00:26:42+00:00",
+            "selection_rank": 5,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "A convite da seção ‘Favoritos’, o escritor e ex-coveiro Osmair Camargo Cândido indica cinco livros para quem quer se aprofundar no movimento do concretismo na poesia brasileira Conheci a poesia concreta durante a adolescência e logo me encantei com a proposta de inovação: racionalismo, exaltação da forma em detrimento do conteúdo. O poema passa a ser escrito pelos signos, sonoridades e simbologias, criando algo para a reflexão, e não mais um lirismo a ser apreciado pela expressão por meio de rimas ou fórmulas fixas.    Eu estudei letras para tentar carreira como tradutor de língua alemã, e comecei a me interessar pelas obras de Haroldo de Campos, Augusto de Campos e Décio Pignatari. Aqui vai uma seleção de livros para quem quer se aprofundar no tema.    Alguns aspectos da poesia concreta  Paulo Franchetti (Unicamp, 2012)   COMPRAR*   Uma obra que esmiúça as bases para a construção da poesia concreta e proporciona a escolha de diversos ângulos de apreciação. Texto direto, que facilita o pleno entendimento da criação. O autor é crítico literário e na obra faz uma avaliação muito bem estruturada por meio de análises e ilustrações. Cuidadosamente são observados o desenvolvimento, repercussão e influências da poesia concreta nas artes e nas comunicações.    Poesia, pois é, poesia  Décio Pignatari e Augusto de Campos (Companhia das Letras, 2025)   COMPRAR*   Boa parte da obra de Pignatari foi reunida neste livro, no qual pode-se apreciar toda a sua simbologia, com poemas concretos amplamente conhecidos. Traduções também cintilam pelas páginas, em meio a uma obra imensa e de valor inestimável, na qual Pignatari deixa saber sua versatilidade. Alguns destaques são os textos que fizeram parte das atividades no grupo “Noigandres”, do qual o autor fez parte ao lado dos irmãos Campos, e a correspondência do coletivo com o poeta norte-americano Ezra Pound.   Teoria da poesia concreta  Décio Pignatari, Augusto de Campos e Haroldo de CAMPOS (ATELIÊ EDITORIAL, 2014)   COMPRAR*   Uma exposição, uma janela de onde se pode melhor conhecer os métodos e as ferramentas mais usadas para a inovação da poesia. O poder da síntese e a revolução que ela provoca na literatura, a justaposição, a forma como conteúdo, a melopeia usada como encaixe sonoro que substitui as rimas. Aspectos visuais passam a ser muito usados, destacando contornos e sugerindo novos significados. Percebe-se a sintetização, já alcançada por Pound por meio dos ideogramas, buscada a todo tempo.    O rosto da memória  Décio Pignatari (Ateliê Editorial, 2014)   COMPRAR*   Esta obra explicita a relação entre a poesia concreta e o modernismo de 1922, além do uso da linguagem sintética da poesia concreta no cotidiano, como na publicidade e propaganda, na qual a poesia é meio preciso para a comunicação a que se destina (mesmo que a ideia de comunicação seja irônica quando se trata de comércio). Às vezes a poesia se torna expressão de insatisfação social, ou mesmo uma espécie de revelação de engodos, um ato social.   Poesia Antipoesia Antropofagia e Cia.  Augusto de Campos (Companhia das Letras, 2015)   COMPRAR*   Uma antologia composta por diversos autores brasileiros que deixa saber de suas convergências artísticas e culturais. Uma seleção muito bem apurada quanto à qualidade de composição e  importância literária. A conversão de todos os poemas que o autor propõe é algo de difícil percepção, e a sua ideia de antipoesia está plenamente dentro de toda proposta de inovação da poesia. Renovar, renascer, mas com novas ferramentas: signos, formas, como vias de promover um novo processo de reflexão.   Osmair Camargo Cândido nasceu no Rio de Janeiro e, desde 1963, vive em São Paulo. Foi office boy, gráfico, cartorário, boxeador e aposentou-se como coveiro. É graduado e licenciado em filosofia pela Universidade Presbiteriana Mackenzie, onde trabalhou como faxineiro. Foi professor de ética e cidadania. Lança em 2026 “Memórias de um coveiro”, pela Fósforo.",
+            "title": "5 livros para explorar os caminhos da poesia concreta",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/estante-favoritos/2026/12/12/o-que-e-um-poema-concreto-livros-poesia-concreta-brasileira"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "50f14314eeaed36d",
+            "published_at": "2026-12-13T04:28:18+00:00",
+            "selection_rank": 6,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.",
+            "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
+          },
+          {
+            "body": "",
+            "content_access": "corpo não identificado ou ambíguo",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "a5cd95acd73593af",
+            "published_at": "2026-12-12T21:27:27+00:00",
+            "selection_rank": 7,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "O custo da moradia pesa cada vez mais no orçamento das famílias; veja o que explica a crise e compare, em calculadora interativa, quanto é preciso trabalhar para comprar uma casa.",
+            "title": "Quantos anos é preciso trabalhar para comprar uma casa no Brasil e em outros países? Compare na calculadora da BBC",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/cwdd15pl5np0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "995435a8f6d70f9c",
+            "published_at": "2026-12-13T03:00:00+00:00",
+            "selection_rank": 8,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Investigators looking into the city’s former party chief have questioned AI company executives.",
+            "title": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "0febc68663523d56",
+            "published_at": "2026-12-13T05:00:00+00:00",
+            "selection_rank": 9,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Plenário do Supremo Tribunal Federal em 10/12/2026 Luiz Silveira/STF O Supremo Tribunal Federal (STF) entra na reta final dos trabalhos do ano com a Corte dividida, pressionada pelos desdobramentos do caso Master e à espera de uma proposta de Código de Ética. Ao longo de 2026, o Supremo enfrentou a sua maior crise institucional. Depois que as investigações revelaram relações do ex-banqueiro Daniel Vorcaro com ministros, a Corte expôs um racha publicamente e vive, nos bastidores, um clima de guerra deflagrada. O mais recente desdobramento é a articulação da ala do ministro Alexandre de Moraes para tentar tirar o ministro André Mendonça da relatoria do caso Master. O grupo também insiste que o ministro Nunes Marques deve declarar seu impedimento para julgar o caso de forma permanente. Mendonça retomou a condução das investigações da Operação Compliance Zero depois que o presidente do STF, Edson Fachin, assumiu a relatoria temporária por 90 dias diante do embate entre as duas alas da Corte. Gerson Camarotti comenta próximos passos do caso Master no STF Ministros alinhados a Moraes criticaram a devolução no mesmo dia em que foi revelado que a Procuradoria-Geral da República (PGR) pediu para investigar o Instituto Iter, que teve Mendonça como sócio, numa investigação por suposta exploração de prestígio em tribunais superiores. Esses ministros entendem que há elementos para investigar Mendonça e as relações com o deputado Cezinha de Madureira (PL-SP) diante de decisões do ministro que teriam beneficiado aliados do parlamentar. O presidente do STF tem indicado que, apesar da investida, não há elementos para deslocar a relatoria neste momento, o que pode ser reavaliado a parir do avanço das apurações. O ministro do STF, André Mendonça Antonio Augusto/STF Mendonça afirmou em nota que vê o pedido de investigação como \"mais uma tentativa de intimidação\", ressaltou que nunca recebeu valores a título de lucros e dividendos do instituto e que sempre atuou combatendo corrupção. \"Não tenho preocupação com minha conduta. Sempre atuei com correção, independência e imparcialidade. Nesse país, fazer o certo já não é simples; fazer o certo e lutar contra o que é errado, exige um ato de fé. Assim, seguirei firme nesse momento e nos futuros\", disse. Relatórios da PF Na quinta-feira (10), Fachin enviou à PGR os relatórios da Polícia Federal (PF) sobre as relações dos ministros André Mendonça, Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli com Daniel Vorcaro. A PGR não tem prazo para concluir a análise sobre os dados. Sede da PGR Divulgação/Leobark Rodrigues Os delegados apontaram indícios sobre os ministros Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli. Em relação a Mendonça, a PF diz que não localizou elementos com relevância penal. A PGR vai avaliar se há elementos para abertura de uma investigação contra os quatro ministros ou se os elementos reunidos pela PF devem ser aprofundados ou até mesmo arquivados. Todos os ministros negam terem beneficiado Vorcaro ou irregularidades na atuação. Código de Ética Outro tema que provoca divergências internas é o Código de Ética, considerado uma das grandes bandeiras de Fachin. O presidente do STF espera que a ministra Cármen Lúcia entregue uma proposta ainda neste mês, mesmo com o recesso. A eventual discussão e análise só em 2027. Cármen Lúcia é a relatora do Código de Ética do STF Rosinei Coutinho/STF Cármen foi definida como relatora da proposta no dia 2 de fevereiro. A ministra tem feito consultas aos colegas sobre os principais temas para tentar um texto com possíveis consensos. Há expectativa de que o código trate de questões como a divulgação de todas as agendas, critério ou restrição sobre a atuação de parentes que advogam, divulgação de dados sobre palestras e viagens, como custeio do deslocamento e responsável pelos convites dos eventos, além de regras sobre presentes. Fachin tem dito que Código de Ética é uma necessidade e que \"quem sabe que terá de justificar um ato tende a medi-lo antes\". Já integrantes do STF que resistem ao avanço do código apontam que já existem legislações, como a Lei Orgânica da Magistratura Nacional (Loman), que disciplinam e resolvem essas condutas. Reforma do Judiciário O tema, que ganhou tração após vir à tona o envolvimento de ministros da Corte com o Master, só deve ter uma conclusão em 2027. Fachin esperava fechar o ano com uma proposta para modernizar o sistema de justiça, mas o grupo de trabalho que discute o tema pretende apresentar o relatório final em abril do ano que vem. Duas novas reuniões estão previstas para fevereiro de 2027. O presidente do Supremo tem declarado que a reforma não pode ser feita \"contra\" o Judiciário.",
+            "title": "STF entra na reta final do ano dividido, pressionado pelo caso Master e na expectativa de Código de Ética",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/13/stf-entra-na-reta-final-do-ano-dividido-pressionado-pelo-caso-master-e-na-expectativa-de-codigo-de-etica.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mundo",
+            "feed_url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+            "id": "ad671e0ff7fe3c13",
+            "published_at": "2026-12-12T23:01:00+00:00",
+            "selection_rank": 10,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "Israelenses foram às ruas de Tel Aviv neste sábado (12) em manifestações de apoio e de oposição ao governo do novo primeiro-ministro Gadi Eisenkot , eleito na quinta-feira (10) pelo Knesset, o Parlamento de Israel. Leia mais (12/12/2026 - 20h01)",
+            "title": "Israelenses protestam a favor e contra governo do premiê Gadi Eisenkot",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml"
+          },
+          {
+            "body": "O envelhecimento da população brasileira traz desafios crescentes para a identificação e o acompanhamento de doenças que afetam as funções cognitivas. Entre elas está a demência, condição caracterizada pelo comprometimento de capacidades como memória, linguagem, raciocínio e autonomia. Apesar dos impactos na rotina dos pacientes e de seus familiares, uma parcela expressiva dos casos ainda não é reconhecida pelos serviços de saúde, o que dificulta o acesso ao tratamento adequado. [shortcode-newsletter] Um estudo publicado em 2026, chamado “Bridging the gap: estimates of undetected dementia in Brazil”, estimou que 84,3% dos casos de demência entre brasileiros com 60 anos ou mais permaneciam sem diagnóstico em 2024. O porcentual foi ainda maior entre pessoas de 60 a 64 anos, faixa etária em que a proporção chegou a 93,2%. Para André Junqueira, médico especialista em Geriatria e Cuidados Paliativos pela Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo, o diagnóstico tardio impede que pacientes e familiares compreendam as alterações provocadas pela doença e recebam orientações sobre os cuidados necessários. “A falta de informação e o acesso limitado contribuem para o atraso no diagnóstico da demência. Famílias com pouca informação tendem a atribuir os sintomas ao envelhecimento e demoram para procurar ajuda. Outro fator é a baixa escolaridade, o que prejudica a identificação porque, às vezes, a pessoa já não realizava determinadas tarefas previamente e não percebe os sintomas”, diz Primeiros sinais A dificuldade para identificar a demência está na confusão entre os primeiros sintomas e manifestações consideradas comuns ao envelhecimento. Esquecimentos ocasionais podem ser verificados com o avanço da idade, mas alterações frequentes que interferem nas atividades cotidianas merecem atenção. A diferença está na intensidade, na recorrência e no impacto dessas mudanças sobre a independência do indivíduo. De acordo com o especialista, a atenção deve estar voltada para mudanças na rotina. “Os primeiros sinais aos quais as pessoas precisam prestar atenção são as alterações discretas de memória, linguagem e, muitas vezes, um esquecimento que não conseguem recuperar. Não conseguir realizar tarefas do dia a dia, como fazer compras em um supermercado, esquecer senhas e repetir as mesmas perguntas são situações que ajudam a entender o início gradual da doença”, declara. Essas manifestações nem sempre são percebidas inicialmente como sinais clínicos. Em muitos casos, familiares entendem as mudanças de comportamento como consequências naturais da idade. Diagnóstico e cuidados Segundo o geriatra, a identificação da demência depende de uma investigação clínica detalhada. “O diagnóstico deve ser feito inicialmente em uma consulta médica, levando em consideração a escolaridade e o estilo de vida do paciente, além de avaliar quando começaram os sintomas. Em seguida, aplicamos testes de rastreio, que são perguntas padronizadas para medir o grau de dificuldade da pessoa”, declara. O processo também pode envolver exames laboratoriais e de imagem para descartar outras possíveis causas reversíveis e auxiliar na definição do quadro. Para Junqueira, reconhecer a condição permite estabelecer estratégias de acompanhamento e controle. “Existem medicamentos já padronizados no SUS que têm o impacto de controlar os sintomas ao longo do tempo e trazem um benefício modesto na qualidade de vida”, afirma. Apesar do tratamento com os fármacos, o médico diz que não é possível uma cura ou o retardamento da progressão da doença, mas que um estilo de vida saudável, com atividade física regular e estímulos cognitivos de leitura, ajudam a diminuir o impacto da condição. Além do manejo clínico, a identificação precoce favorece a participação do próprio paciente nas decisões sobre seu futuro enquanto ainda consegue expressar suas preferências. “O problema do diagnóstico ser feito em fase avançada está relacionado à perda de oportunidade em fazer tratamentos o quanto antes para diminuir os impactos da doença. Problemas de relacionamento, riscos de queda, dificuldades de relacionamento familiar também fazem a gente perder uma janela de autonomia do paciente”, afirma. O especialista diz que, quando a família recebe orientação adequada logo nos estágios iniciais, o ambiente doméstico pode ser adaptado para preservar o bem-estar de quem vive com a patologia. “É importante a família entender como funciona a evolução da doença para realizar adaptações na rotina dessa pessoa, principalmente para estimular a autonomia e garantir a segurança dentro de casa”, declara. Este texto foi publicado originalmente pelo Jornal da USP em 8 de dezembro de 2026. O conteúdo é livre para republicação, citada a fonte, e foi adaptado para o padrão do Poder360.",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "abc8cfad807bbca8",
+            "published_at": "2026-12-13T08:16:48+00:00",
+            "selection_rank": 11,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Dificuldade em reconhecer os primeiros sintomas pode atrasar o acompanhamento da doença e comprometer a autonomia do paciente",
+            "title": "Maioria dos casos de demência no Brasil não possui diagnóstico",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-saude/maioria-dos-casos-de-demencia-no-brasil-nao-possui-diagnostico/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "a63418ce4363a05e",
+            "published_at": "2026-12-13T05:00:17+00:00",
+            "selection_rank": 12,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Millennials could well leapfrog their immediate elders for the presidency in 2028, just as baby boomers leapfrogged the ‘silent generation’ before them",
+            "title": "Is Gen X the forgotten middle child of US politics?",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/c56c6460-17d8-45c9-a390-a3afa9c7a34d?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "4d23fae3eafe540f",
+            "published_at": "2026-12-13T00:25:49+00:00",
+            "selection_rank": 13,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Pesquisa identificou variedades de técnicas e ingredientes, confrontando a ideia de que a floresta sempre foi um ambiente hostil <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/Amazonie.webp\" type=\"image/webp\" medium=\"image\"> <media:title> Floresta Amazônica </media:title> <media:credit> LecomteB / Wikimedia Commons </media:credit> </media:content> Muito antes de inventarmos a agricultura, já fazíamos pão. Quando caçadores-coletores da atual Jordânia se tornaram padeiros há cerca de 14 mil anos, eles abriram caminho para a humanidade domesticar o trigo, fundar assentamentos permanentes e, consequentemente, criar as primeiras cidades. O foco dos cientistas tem sido, de maneira geral, a saga do pão na Ásia Ocidental e na região do Mediterrâneo, deixando as regiões tropicais em segundo plano. Agora, um novo estudo ajuda a diminuir essa lacuna. A pesquisa revela que povos indígenas da Amazônia já produziam pão há pelo menos 800 anos. “Ficamos felizes de conseguir fazer as datações, mas já imaginávamos que fossem antigas. O que nos surpreendeu mais foi a diversidade de técnicas e ingredientes. Nenhum pão era igual a outro”, diz Laura Furquim, líder do estudo e pós-doutoranda no Museu de Arqueologia e Etnologia da Universidade de São Paulo (USP). Os cientistas identificaram vestígios de alimentos preparados com raízes, tubérculos, frutos e grãos, submetidos a técnicas de processamento como moagem, aquecimento e fermentação. Além disso, os indígenas dominavam uma técnica de conservação que consistia em enterrar a massa no solo, permitindo armazená-la por longos períodos. O clima, a vegetação e a história da Amazônia nos últimos 500 anos dificultam pesquisas do tipo. Encontrar vestígios de alimentos perecíveis na floresta tropical e interpretar antigos hábitos alimentares indígenas por meio de documentos com conceitos europeus contribuíram para esse desconhecimento. A pesquisa se concentrou nos chamados pães-de-índio, alimentos encontrados por moradores locais em áreas de floresta e jardins. A equipe analisou 44 exemplares — 13 recuperados em escavações arqueológicas e outros 31 encontrados por indígenas e ribeirinhos e preservados em coleções particulares ou museus. Esses pães, que ficavam, em geral, enterrados a cerca de 20 cm de profundidade, apresentam uma crosta fina e escura, envolvendo uma massa interna mais clara. Depois de retirados do solo, desidratam-se e endurecem. A datação por radiocarbono confirmou que esses alimentos foram produzidos no período pré-colonial e durante a colonização. Um dos exemplares mais antigos data de algum momento entre 1215 e 1435, enquanto outros foram produzidos a partir do século 17. Ou seja, houve uma continuidade da prática, mesmo diante das transformações provocadas pela chegada dos europeus. As análises de grãos de amido identificaram uma miríade de ingredientes, como mandioca, milho e pimenta, além de possíveis vestígios de batata-doce e cará. As combinações variavam. Alguns pães continham apenas mandioca, enquanto outros tinham receitas mais elaboradas, misturando raízes, tubérculos, frutos de palmeiras e grãos. Ingredientes que exigem processamento cuidadoso, como o remolho (imergir grãos, sementes e cereais em água) para eliminar substâncias tóxicas, revelam o domínio de técnicas complexas. Os diferentes modos de preparo também dão mostra da criatividade desses padeiros indígenas. Em alguns casos, a presença da enzima amilase confirmou o uso de inoculação pela saliva, uma conhecida técnica de fermentação em preparações tradicionais. Já a crosta escura dos pães pode ter sido resultado de cozimento lento ou de exposição à fumaça. Aquecer e enterrar o alimento em estruturas subterrâneas provavelmente ajudava a impedir que ele estragasse rápido. A técnica poderia atender tanto à necessidade de manter excedentes da produção quanto à de garantir o abastecimento de comida. A importância desse achado pode ser maior do que parece. “Estamos falando de uma tecnologia complexa: o armazenamento de alimentos orgânicos no solo por, talvez, séculos”, diz Furquim. “Além disso, por muitos anos se falou da Amazônia como um ‘inferno verde’, um lugar onde não havia recursos suficientes, que impediu a evolução a estágios de maior complexidade social.” A arqueóloga lembra que a história da Amazônia foi construída como uma “sombra do avesso dos Andes”. Os incas tinham milho — domesticado, armazenado em silos — e formaram um dos maiores impérios da história. “O fato de a Amazônia não ter esses depósitos de alimentos era um argumento contra a complexidade social. É importante repensarmos isso”, acredita. O estudo também amplia o entendimento sobre a relação dos povos amazônicos com a biodiversidade. Os ingredientes identificados combinam espécies domesticadas e plantas silvestres, revelando conhecimentos acumulados sobre o aproveitamento e o processamento de diferentes recursos. Os pesquisadores também chamam a atenção para o desaparecimento de receitas tradicionais e a perda de conhecimentos associados ao manejo da biodiversidade. Enquanto a mandioca foi incorporada aos mercados coloniais, a batata-mairá, uma espécie silvestre que pode chegar a 200 quilos, caiu em desuso, em parte por ter sido estigmatizada como alimento indígena. Recuperar a história dos pães-de-índio pode ajudar a compreender os sistemas alimentares indígenas e a diversidade de caminhos que a panificação percorreu ao longo da história humana. Este texto foi originalmente publicado por Pesquisa FAPESP de acordo com a licença Creative Commons CC-BY-NC-ND. Leia o original aqui.",
+            "title": "Pão quentinho já estava na dieta amazônica desde antes da colonização, revela estudo",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/externo/2026/12/12/pao-como-se-fazia-pao-na-amazonia-epoca-de-colonizacao"
+          },
+          {
+            "body": "This video can not be played Under the Trump administration's so-called third country deportations programme, migrants have been deported from the US to African countries where they have no previous ties. On Wednesday, the Supreme Court heard oral arguments from both sides concerning this programme, with some justices questioning how the policy was being carried out. The BBC's Tom Bateman spoke to a Cuban migrant who was deported to Central African Republic. Read more on Cuban migrants deported by US to Africa.",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "6c0c3bf527b1d3c8",
+            "published_at": "2026-12-13T04:13:21+00:00",
+            "selection_rank": 14,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+            "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "a0dec57cd8547e78",
+            "published_at": "2026-12-13T05:00:00+00:00",
+            "selection_rank": 15,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Ministros do Supremo Tribunal Federal (STF) avaliam que a eventual aprovação da redução da maioridade penal pelo Congresso deve levar a Corte a ser provocada para um debate sobre a constitucionalidade da medida. Segundo ministros ouvidos de forma reservada, a questão é polêmica e não haveria um consenso fechado no tribunal sobre o tema e nem a indicação de uma maioria. A eventual discussão no Supremo deve envolver se a Constituição permite ou não a mudança a partir de emendas. Isso porque o artigo 228 da Constituição Federal prevê que são penalmente inimputáveis os menores de dezoito anos. Especialistas, entidades e parte dos juristas apontam que a proposta é inconstitucional porque atinge direitos e garantias individuais, cláusulas pétreas expressas (leia mais abaixo). Mudança na maioridade penal avança na Câmara Por outro lado, especialistas, entidades e juristas que defendem a modificação alegam que a proposta não é inconstitucional porque ela não altera e nem acaba com a inimputabilidade dos mais jovens, mas impõe novas regras de responsabilização. Em 2015, o Supremo chegou a ser provocado sobre a discussão de uma Proposta de Emenda à Constituição que tratava da redução da maioridade penal. Na época, um então deputado tentou impedir a tramitação do texto sob alegação de que a inconstitucionalidade existi antes de a proposta se transformar em emenda, porque o próprio processamento já desrespeita, frontalmente, a Constituição. O pedido de liminar (decisão provisória) acabou negado e a proposta acabou arquivada em 2022. Plenário da Câmara dos Deputados Bruno Spada / Câmara dos Deputados Votação Agora, a expectativa é que a nova PEC da Maioridade penal seja votada pelo plenário da Câmara, antes do recesso parlamentar. Nesta terça (8), o texto foi aprovado pela comissão especial que discutiu a redução da maioridade penal. A proposta permite responsabilizar e prender adolescentes de 16 anos que cometerem qualquer crime. Atualmente, adolescentes que cometem crimes graves já são sancionados por lei com internações involuntárias. Nesse mecanismo, previsto no Estatuto da Criança e do Adolescente (ECA), a internação pode ser feita por até 3 anos em ambientes exclusivos para adolescentes, com separação deles por idade. A ideia é proteger adolescentes de interação sem supervisão com adultos ou ainda com adolescentes mais velhos mesmo durante a medida de privação de liberdade. É uma forma de manter a integridade dos jovens, além de evitar a cooptação deles pelo crime. Depois de serem liberados, adolescentes ainda podem ser colocados em regime de semi-liberdade ou liberdade assistida. Com isso, são obrigados a participar de medidas socioeducativas, além de manterem suas atividades pedagógicas, inclusive durante a internação. Além de reduzir a maioridade penal para 16 anos, o relator alterou o texto para prever que os adolescentes entre 16 e 18 anos sejam presos em estabelecimentos penais separados dos de adultos.",
+            "title": "Ministros avaliam que debate sobre maioridade penal deve chegar ao STF",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/13/ministros-avaliam-que-debate-sobre-maioridade-penal-deve-chegar-ao-stf.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "entidade da matéria solicitada não identificada",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "948599ff6bc20d3e",
+            "published_at": "2026-12-12T13:23:00+00:00",
+            "selection_rank": 16,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "Curiosidade que surge em publicações pode incomodar parentes de falecidos. Especialistas orientam sobre como se comparar diante de posts sobre falecimento.",
+            "title": "\"Morreu de quê?\": por que a morte desperta curiosidade nas redes",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/morreu-de-quê-por-que-a-morte-desperta-curiosidade-nas-redes/a-80159910?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "133a7ce77c683635",
+            "published_at": "2026-12-13T02:00:00+00:00",
+            "selection_rank": 17,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Congresso Nacional aprovou na sexta-feira (11) a PEC do ajuste fiscal do governo Lula (PT) com o corte nas emendas parlamentares reduzido a um terço, o fundo partidário fora dos cortes e a volta das doações de empresas a campanhas, proibidas desde 2015. Leia mais (12/12/2026 - 23h00)",
+            "title": "Congresso negocia pautas de interesse próprio no fim da legislatura",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/poder/2026/12/congresso-negocia-pautas-de-interesse-proprio-no-fim-da-legislatura.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "f0f1a46e44ab1e21",
+            "published_at": "2026-12-13T00:00:00+00:00",
+            "selection_rank": 18,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Giorgia Meloni and Marine Le Pen have long had a tense relationship. A rapprochement between the two could shape Europe’s political future.",
+            "title": "These Two Women Are Driving Europe’s Rightward Shift",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5?mod=rss_worldnews"
+          },
+          {
+            "body": "O Palácio da Alvorada, residência oficial da Presidência da República, recebe a partir deste sábado (12.dez.2026) a 1ª edição do projeto Natal Alvorada. O presidente Luiz Inácio Lula da Silva (PT) e a primeira-dama Janja Lula da Silva participaram da cerimônia de abertura, em Brasília, ao lado de ministros e aliados. Durante o discurso, Lula afirmou que buscará formar uma coalizão política para governar no 4º mandato. [shortcode-newsletter] Veja as fotos do evento: [caption id=\"attachment_2667552\" align=\"aligncenter\" width=\"1920\"] Lula e Janja | Sérgio Lima/Poder360 - 12.dez.2026[/caption] [caption id=\"attachment_2667547\" align=\"aligncenter\" width=\"1920\"] Lula e Janja com crianças; segundo a assessoria da Presidência, são filhos de ministros e convidados | Sérgio Lima/Poder360 - 12.dez.2026[/caption] [caption id=\"attachment_2667548\" align=\"aligncenter\" width=\"1920\"] Janja e Lula com crianças no Natal Alvorada | Sérgio Lima/Poder360 - 12.dez.2026[/caption] [caption id=\"attachment_2667549\" align=\"aligncenter\" width=\"1920\"] Lula ainda está com a região em volta dos olhos um pouco inchada | Sérgio Lima/Poder360 - 12.dez.2026[/caption] [caption id=\"attachment_2667551\" align=\"aligncenter\" width=\"1920\"] Lula tem usado óculos escuros em público depois de ser submetido a um procedimento estético no rosto | Sérgio Lima/Poder360 - 12.dez.2026[/caption] Natal no Alvorada É a 1ª vez que o Palácio da Alvorada recebe programação especial de Natal gratuita e aberta à população. O projeto é realizado por meio da Lei Rouanet, com patrocínio da Petrobras e da BB Seguros. O evento transforma a área de visitação da residência oficial do presidente, às margens do lago Paranoá, em espaço de cultura e convivência para visitantes. A entrada é gratuita, e o local ficará aberto ao público até 5 de janeiro de 2027. A presenca de Lula nao foi confirmada para os outros dias. As apresentações serão realizadas aos fins de semana e feriados, com artistas da região, corais e pequenas orquestras. Nas noites de evento, haverá transporte gratuito para o público com saída da Rodoviária do Plano Piloto a partir das 17h30. Leia abaixo a programação musical do festival: 12 de dezembro: Banda Pé do Cerrado e Orquestra Ouro Preto; 13 de dezembro: Coral de Natal com Grupo de Câmara (12 vozes, quarteto de cordas e piano elétrico); 19 de dezembro: Barroco Natalino (orquestra de câmara com repertório de compositores do período); 20 de dezembro: Orquestra de Câmara de Metais; 23 de dezembro: Quinteto de Jazz – Natal Louisiana; 25 de dezembro: espetáculo \"Broadway Show\"; 26 de dezembro: Orquestra de Bandolins de Brasília, com o espetáculo \"200 anos do Bandolim no Brasil\", em formação reduzida; 27 de dezembro: grupo feminino de chorinho Regional Segura Elas; 30 de dezembro: espetáculo \"Ópera!\", com solistas de ópera de Brasília, coro e 2 pianos elétricos; 1º de janeiro: grupo Samba Melhor Idade (encerramento).",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "c9c5417e74242247",
+            "published_at": "2026-12-13T00:49:15+00:00",
+            "selection_rank": 19,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "O presidente Lula e a primeira-dama Janja participaram da abertura na noite de 12 de dezembro",
+            "title": "Veja fotos do Natal no Palácio da Alvorada",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-governo/veja-fotos-do-natal-no-palacio-da-alvorada/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "cb4f562a584d93a3",
+            "published_at": "2026-12-12T18:38:47+00:00",
+            "selection_rank": 20,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+            "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "aee01fa555c671d5",
+            "published_at": "2026-12-13T03:00:00+00:00",
+            "selection_rank": 21,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Fachada do prédio do INSS, em Brasília INSS/Divulgação Mais de um em cada cinco novos Benefícios de Prestação Continuada (BPC) concedidos em 2026 resultou de decisão judicial. Em 2025, as concessões do benefício por determinação da Justiça representaram 35,5% do total. Nos 11 primeiros meses deste ano, o percentual caiu para 22,6%, segundo dados do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS). Apesar da redução, o governo ainda considera elevado o volume de benefícios concedidos pela via judicial. Na última segunda-feira (7), a equipe econômica propôs mudanças para reduzir a judicialização da concessão de benefícios sociais e previdenciários. E, depois de passar pela análise do Congresso Nacional, as alterações estão agora previstas na Emenda Constitucional do ajuste fiscal. Representante do Instituto Brasileiro de Direito Previdenciário (IBDP) e o Conselho Federal da Ordem dos Advogados do Brasil fizeram críticas ao texto (detalhes abaixo). ⏩ O BPC, no valor de um salário mínimo por mês, é pago a pessoas com 65 anos ou mais ou com algum tipo de deficiência. Além disso, o benefício é destinado a quem vive em situação de vulnerabilidade social e não tem meios de prover a própria manutenção, nem sua família (veja aqui). ⏩ Em 2025, os pagamentos do BPC totalizaram R$ 120,6 bilhões. Em 2026, a previsão de despesas com o benefício é de R$ 133,7 bilhões, um crescimento de 10,8%. Até novembro, foram concedidos 1,09 milhão de novos benefícios, dos quais 246,9 mil por decisão judicial. Segundo as novas regras: a concessão de benefícios assistenciais e previdenciários começará a partir da data do \"requerimento administrativo\". Isso significa que não haverá concessão retroativa do benefício e o segurado só poderá procurar a Justiça após passar pelo processo administrativo do INSS; as avaliações periciais, médicas ou biopsicossociais feitas pela Justiça terão que adotar os mesmos critérios de análise do INSS; quando a decisão judicial refutar as conclusões do laudo do INSS, ela precisará estar fundamentada com \"razões técnicas ou científicas que justifiquem a divergência\"; se, durante o processo na Justiça, um documento novo, que não constava da análise do INSS, for apresentado, a ação ficará suspensa por até 60 dias. E o INSS terá que reanalisar o caso. LEIA TAMBÉM: Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso Critérios de elegibilidade Segundo técnicos do governo ouvidos pelo g1, a judicialização do BPC é elevada e a razão para isso é a diferença entre os critérios utilizados pelo Executivo e pelo Poder Judiciário para conceder o benefício. Uma das divergências está na avaliação da deficiência. Enquanto o Executivo utiliza um modelo biopsicossocial, que considera tanto as condições de saúde quanto as barreiras enfrentadas pela pessoa, o Judiciário costuma recorrer a perícias baseadas no modelo biomédico, centrado nas condições clínicas do solicitante. Outro ponto de divergência é o critério de renda, utilizado para verificar se o solicitante está em situação de vulnerabilidade social. De acordo com esses mesmos técnicos, o Judiciário tende a fazer uma análise mais individualizada das condições socioeconômicas de cada pessoa. Já na esfera administrativa, o reconhecimento de determinadas despesas depende da comprovação de gastos que não são cobertos pelo Sistema Único de Saúde (SUS) ou pelo Sistema Único de Assistência Social (Suas). Acesso à Justiça e a autonomia dos juízes Alexandre Triches, do Instituto Brasileiro de Direito Previdenciário (IBDP), aponta o risco de restrição à Justiça e questiona a unificação das regras para perícias médicas e biopsicossociais. Para ele, a medida pode limitar a autonomia dos juízes para avaliar as provas e considerar as particularidades de cada segurado. \"A independência judicial e a possibilidade de formação do convencimento a partir do conjunto probatório são pressupostos inafastáveis do acesso à justiça\", disse. \"A proposta corre o risco de produzir justamente o efeito contrário ao pretendido: em vez de conferir maior eficiência ao sistema, poderá aprofundar seus problemas estruturais, ampliar a demora na prestação jurisdicional e comprometer ainda mais a efetividade dos direitos previdenciários\", complementou. PEC das contas públicas é promulgada No sábado (12), o Conselho Federal da Ordem dos Advogados do Brasil entrou com uma ação no Supremo Tribunal Federal (STF) contra a emenda constitucional do ajuste fiscal. O conselho defende que as famílias possam comprovar sua situação de vulnerabilidade por outros meios de prova, com amplo acesso à Justiça, para ter acesso ao BPC. A ação pede também que se preserve \"a autonomia das perícias judiciais e que a reanálise administrativa de novos documentos não impeça o juiz de decidir pedidos urgentes\".",
+            "title": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "afa4078d146961d1",
+            "published_at": "2026-12-13T05:00:17+00:00",
+            "selection_rank": 22,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Cannes mayor David Lisnard’s rapid rise in the polls faces a test at a rally in Lyon on Sunday as he seeks to win over a country wedded to the state",
+            "title": "France’s free-market radical taking on Marine Le Pen",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mercado",
+            "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+            "id": "6b0df24abb1a9231",
+            "published_at": "2026-12-13T00:32:00+00:00",
+            "selection_rank": 23,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Ministério da Justiça e Segurança Pública bloqueou mais de 126 mil sites irregulares de bets e retirou do ar 383 aplicativos ao longo de 2026, em operações de combate ao mercado ilegal. Os dados foram divulgados pela pasta na sexta-feira (11). Leia mais (12/12/2026 - 21h32)",
+            "title": "Governo Lula afima ter bloqueado mais de 126 mil sites irregulares de bets em 2026",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://c-level.folha.uol.com.br/negocios/2026/12/governo-lula-afima-ter-bloqueado-mais-de-126-mil-sites-irregulares-de-bets-em-2026.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "e51366ad9ad2aab2",
+            "published_at": "2026-12-12T18:37:42+00:00",
+            "selection_rank": 24,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "As autoridades venezuelanas apresentaram, pela primeira vez em quase uma década, um relatório sobre o estado das contas públicas do país. Os números revelam que a Venezuela detém a maior dívida externa do mundo, em relação ao PIB do país.",
+            "title": "Como dívida de 242% do PIB afeta a recuperação econômica da Venezuela",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "c672ebfe7c4f2027",
+            "published_at": "2026-12-12T23:55:10+00:00",
+            "selection_rank": 25,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Evento patrocinado por Petrobras e BB Seguros foi idealizado por Janja e fica aberto ao público até 5 de janeiro",
+            "title": "Lula recebe ministros e visitantes para Natal no Alvorada",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-governo/lula-recebe-ministros-e-visitantes-para-natal-no-alvorada/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "b28ae4ca9f0500b9",
+            "published_at": "2026-12-13T00:25:30+00:00",
+            "selection_rank": 26,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Continente branco abriga a maior parte da água doce do planeta, além de hidrocarbonetos, metais, lítio e terras raras Na Argentina, a palavra que tem estado na boca de todos nos últimos meses é “Patagônia”. Grande parte do mérito, ou da culpa, cabe à Lei de Terras Rurais, aprovada em 2011, que limitou a 15% a propriedade estrangeira de terras rurais e, desde então, tem tido uma trajetória agitada. Ela foi revogada pelo Decreto nº 70/2023, suspensa pela Justiça, retomada no Senado e depois retirada diante dos protestos, até que uma decisão da Suprema Corte, no fim de setembro, voltou a colocá-la em jogo. No entanto, se a gente se distanciar e olhar para o mapa, a Patagônia parece apenas o prelúdio de uma partida muito maior. A 1.000 km de Ushuaia encontra-se um continente que abriga a maior parte da água doce do planeta — além de hidrocarbonetos, metais, lítio e terras raras — e há mais de 60 anos é regido por um experimento de cooperação internacional sem precedentes. É a Antártida, o continente branco. Para a Argentina, que reivindica uma parte do continente, a Antártida sempre foi uma questão de Estado. O que mudou, explica Jorge F. Berredo — autor, juntamente com Edgar F. Calandín, do livro “Pensamento polar argentino. Estratégia e geopolítica Antártida” —, é o contexto. As tensões do Hemisfério Norte e do Oriente Médio, que por muito tempo ficaram à margem, chegaram aos fóruns antárticos. O autor vê um sinal revelador na última reunião da Comissão para a Conservação dos Recursos Vivos Marinhos Antárticos, que foi encerrada há algumas semanas sem um acordo sobre novas áreas marinhas protegidas e após uma acirrada disputa pelas cotas de pesca de krill. Em sua opinião, a disposição para conservar e cooperar varia de um país para outro. Em segundo plano estão os recursos. Já nas décadas de 1970 e 1980, antes que o Protocolo de Madri fechasse as portas à mineração, as prospecções haviam indicado a existência de grandes jazidas de hidrocarbonetos, chumbo, ouro e prata, além dos minerais hoje mais cobiçados: o lítio e as terras raras. Para Berredo, no entanto, a verdadeira riqueza da Antártida, aquela que será disputada com maior intensidade antes do fim do século, é a água. Seus gelos contêm cerca de 70% da água doce do mundo. A isso somam-se os efeitos das mudanças climáticas, que se manifestam na Antártida antes do que em outros lugares, com o derretimento das geleiras, a elevação do nível do mar e a acidificação do Oceano Austral, onde também aumenta a presença de microplásticos. É aí que fica visível o ponto fraco do sistema. O Tratado da Antártida carece de poderes efetivos de fiscalização e de instrumentos para punir ou coibir aqueles que contrariam seu espírito. Está em jogo se a Antártida continuará sendo um laboratório de cooperação num mundo multipolar ou se se tornará mais um palco de disputa entre as grandes potências Sete países mantêm reivindicações territoriais no continente: além da Argentina, o Chile, o Reino Unido, a Austrália, a Nova Zelândia, a França e a Noruega. Segundo Berredo, a principal linha divisória passa hoje pelas prioridades de dois blocos. Os países ocidentais enfatizam a proteção ambiental e a luta contra as mudanças climáticas, enquanto o bloco liderado pela Rússia e pela China se inclina mais para a exploração dos recursos. Pequim, que chegou ao continente apenas na década de 1980, já opera cinco bases e anunciou planos para abrir uma sexta. O panorama se complica com os países emergentes que buscam transformar o continente em patrimônio comum da humanidade, uma ideia difícil de conciliar com as reivindicações da Argentina e do Chile. Sobre tudo isso paira uma data. Em 2048, o Protocolo de Madri, que proíbe a mineração sem exceções, poderá ser revisado. E, embora o protocolo continue em vigor, se abrirá a possibilidade de os Estados autorizarem a mineração por consenso. Será o momento de redistribuir as cartas, com o risco de desfazer o que foi construído em nome da cooperação nas últimas décadas. Nesse ponto, a conversa volta para a Patagônia. Segundo Berredo, para argentinos e chilenos, a América do Sul e a Antártida estão unidas por uma continuidade geológica e biológica. A partir da Terra do Fogo, os Andes se estendem sob o gelo na cordilheira dos Antartandes. O Estreito de Drake, as ilhas subantárticas e o Estreito de Magalhães adquirem, assim, uma importância que vai muito além do continente branco, pois controlam o ponto de encontro entre o Atlântico, o Pacífico e o Oceano Austral. No livro, esboça-se um cenário em que, se os efeitos climáticos do El Niño restringissem ainda mais a navegação pelo Canal do Panamá, uma proporção crescente do tráfego interoceânico poderia se deslocar para o sul, entre o Estreito de Drake e o Estreito de Magalhães. A proximidade da Argentina com a Antártida, tendo Ushuaia como porta de entrada, se tornaria então uma de suas maiores vantagens. A partir dessa análise, os autores formulam uma proposta que atua em dois planos. No âmbito externo, a Argentina deveria aderir plenamente ao sistema do Tratado da Antártida, opor-se à ideia de que a Antártida é um território que pertence a todos, aproveitar suas 13 bases para ampliar a cooperação científica e transformar a Terra do Fogo num centro logístico para os países do Hemisfério Norte que desejem realizar pesquisas no continente. No âmbito interno, o país precisa de um órgão único capaz de coordenar o Programa Antártico Argentino e a participação do país em fóruns internacionais, a começar pelos dedicados ao clima. Para Berredo, até agora o sistema tem cumprido sua missão. Ele evitou conflitos abertos e as decisões sempre foram tomadas por consenso. Mas essa mesma regra está começando a paralisá-lo. Com a guerra entre a Rússia e a Ucrânia, as reuniões consultivas anuais se politizaram, e a presença de dois blocos opostos dificulta a aprovação de resoluções. A isso se soma o risco do duplo uso. Alguns programas científicos, como as estações terrestres de rastreamento por s",
+            "title": "Antártida: a próxima fronteira em disputa no mundo",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/ensaio/2026/12/12/antartida-terras-raras-exploracao-internacional"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "bdf64e05fa77569d",
+            "published_at": "2026-12-13T01:19:27+00:00",
+            "selection_rank": 27,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo O Conselho Federal da Ordem dos Advogados do Brasil (OAB) entrou neste sábado (12) com uma ação no Supremo Tribunal Federal (STF) questionando trechos da emenda constitucional do ajuste fiscal, promulgada na sexta-feira (11). A entidade pede que o STF analise os trechos da emenda que alteram as regras para precatórios e para julgamentos de concessão e revisão de benefícios do INSS, como aposentadorias e o Benefício de Prestação Continuada (BPC). (entenda mais abaixo) Segundo a OAB, as medidas previstas na emenda atrasam o cumprimento de decisões judiciais e dificultam o acesso a benefícios essenciais. \"O mesmo segurado pode, assim, ter o processo suspenso para nova análise administrativa, obter sentença definitiva, enfrentar nova discussão antes da expedição da requisição e, se sujeito ao regime de precatórios, ainda perder o exercício de pagamento por força de incidente instaurado após a expedição\", diz o texto. Na ação, a OAB pede, entre outras medidas, que o STF considere inconstitucionais os trechos contestados e suspenda em caráter liminar – e antes do começo do recesso do Judiciário – as regras questionadas. Precatórios A PEC estabeleceu novas regras para o pagamento de precatórios de alto valor da União. 🔎Precatórios são dívidas do poder público reconhecidas pela Justiça em decisões definitivas, ou seja, que não podem mais ser contestadas por recursos. Câmara durante votação da PEC do ajuste fiscal Bruno Spada/Câmara dos Deputados Pelo texto, os precatórios de alto valor deverão passar por uma câmara de conciliação antes de serem incluídos no orçamento federal para pagamento. O governo ainda precisará definir quais valores serão considerados altos. As propostas de acordo deverão ser publicadas até 1º de março de cada ano. Cada precatório poderá passar apenas uma vez pela câmara de negociação. Segundo a OAB, as regras estabelecidas pela emenda constitucional reduzem o valor pago, mesmo quando o crédito for confirmado pela conciliação, e podem pressionar quem tem direito ao dinheiro a aceitar valores menores. \"A emenda transfere ao credor o risco da demora administrativa e dá ao devedor um meio de induzir a renúncia a parte do crédito\", diz a o texto. Sede do Conselho Federal da Ordem dos Advogados do Brasil Raul Spinassé/CFOAB Ações previdenciárias Na concessão de beneficiários assistenciais e previdenciários, como aposentadorias e o BPC, a emenda estabeleceu regras como: a concessão de benefícios assistenciais e previdenciários começará a partir da data do \"requerimento administrativo\". Isso significa que não haverá concessão retroativa do benefício e o segurado só poderá procurar a Justiça após passar pelo processo administrativo do INSS; as avaliações periciais, médicas ou biopsicossociais feitas pela Justiça terão que adotar os mesmos critérios de análise do INSS; quando a decisão judicial refutar as conclusões do laudo do INSS, ela precisará estar fundamentada por \"razões técnicas ou científicas que justifiquem a divergência\"; se, durante o processo na Justiça, um documento novo, que não constava da análise do INSS, for apresentado, a ação ficará suspensa por até 60 dias. Neste caso, o INSS terá que reanalisar o caso. Fachada do prédio do INSS, em Brasília INSS/Divulgação A OAB critica as novas normas, pedindo que o STF preserve a autonomia das perícias judiciais e que a análise de novos documentos não impeça os juízes de decidir pedidos urgentes. \"A uniformização deve ser compreendida como a adoção de uma referência técnica mínima, resguardadas a autonomia técnica do perito, a indicação de assistentes técnicos, os quesitos suplementares e a produção de nova prova\", diz a ação. Segundo a entidade, a Constituição não permite \"que a projeção global opere como cota de indeferimentos, suspensões ou cessações, sequer pela avaliação de agentes e peritos em função do montante individualmente economizado\". Ajuste fiscal A emenda constitucional questionada pela OAB integra um pacote de medidas anunciadas pelo governo Lula e aprovadas pelo Congresso Nacional ao longo das últimas semanas. 🔎A equipe econômica apresentou dois textos: uma Proposta de Emenda à Constituição (PEC), com medidas de contenção de gastos, e um Projeto de Lei (PL), com propostas de aumento de arrecadação. O governo estimou inicialmente o impacto global da PEC e do PL em R$ 100,4 bilhões em 2027, dos quais R$ 78,4 bilhões viriam com a redução de despesas e R$ 22 bilhões com o aumento de impostos. O ministro do Planejamento, Bruno Moretti, calcula que, com as mudanças feitas por deputados e senadores, esse montante caia para R$ 92 bilhões.",
+            "title": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "11eac480ed8e537a",
+            "published_at": "2026-12-12T21:10:00+00:00",
+            "selection_rank": 28,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "At the G-20 meeting, the president will unveil a plan to promote peace and commerce while diminishing Russian and Chinese influence.",
+            "title": "Opinion | Trump’s Big Move in Central Asia",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "381d2d55e6bff2e5",
+            "published_at": "2026-12-13T00:00:00+00:00",
+            "selection_rank": 29,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "A OAB acionou o STF (Supremo Tribunal Federal) contra a PEC do ajuste fiscal aprovada pelo Congresso Nacional . Leia mais (12/12/2026 - 21h00)",
+            "title": "OAB questiona PEC do ajuste no STF e fala em calote de precatórios e de direitos previdenciários",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "e7f750fcfffadf73",
+            "published_at": "2026-12-12T16:03:04+00:00",
+            "selection_rank": 30,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+            "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "f3a95e1461ea399f",
+            "published_at": "2026-12-12T23:40:29+00:00",
+            "selection_rank": 31,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "\"Homenagem a outro grande homem que mudou para sempre os rumos do Brasil\", disse Heloísa Bolsonaro, mulher do ex-deputado",
+            "title": "Filho de Eduardo vai se chamar Olavo em homenagem a escritor",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-gente/filho-de-eduardo-vai-se-chamar-olavo-em-homenagem-a-escritor/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "de48ad44b1319491",
+            "published_at": "2026-12-13T07:06:34+00:00",
+            "selection_rank": 32,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+            "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "8ac314b5fa1fcc9c",
+            "published_at": "2026-12-12T23:00:00+00:00",
+            "selection_rank": 33,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O presidente Luiz Inácio Lula da Silva ( PT ) disse neste sábado (12) que pretende trabalhar, no seu quarto mandato, com pessoas que foram contra ele nas eleições de 2026. Leia mais (12/12/2026 - 20h00)",
+            "title": "Lula inaugura exposição de Natal e diz que terá aliança com partidos que trabalharam contra sua eleição",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-inaugura-exposicao-de-natal-e-diz-que-tera-alianca-com-partidos-que-trabalharam-contra-sua-eleicao.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "d5969b092809ebba",
+            "published_at": "2026-12-13T05:00:17+00:00",
+            "selection_rank": 34,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
+            "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "0c125c1c0e1a67fc",
+            "published_at": "2026-12-13T08:00:00+00:00",
+            "selection_rank": 35,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana Após mais de 70 dias seguidos de chuva na Região Metropolitana de São Paulo, o solo encharcado aumenta o risco de deslizamentos de terra e desabamentos. Só nesta semana, foram registradas nove ocorrências desse tipo na Grande São Paulo, segundo levantamento da Defesa Civil. Em Francisco Morato, na Região Metropolitana, foram pelo menos três deslizamentos de terra entre sexta-feira (11) e sábado (12). O Globocop, da TV Globo, registrou imagens de uma casa, aparentemente em obras, atingida pela terra. Segundo a Defesa Civil, ninguém ficou ferido. No Jardim Nossa Senhora Aparecida, quase metade de uma rua foi engolida pelo deslizamento. \" Dá medo, até a pé, quanto mais de carro\", disse a aposentada Maria Margarida da Silva. Os moradores afirmam que a prefeitura fez uma contenção durante a semana porque o asfalto já estava cedendo. Com a chuva forte, o solo encharcado acabou deslizando. \"De segunda-feira para cá, ele começou a rachar, cair aos pouquinhos, cair aos pouquinhos e, quando foi ontem, na hora da chuva, desceu com tudo\", contou a aposentada Ana Oliveira. \"E se vier novamente outra chuva dessa, termina de carregar essa rua\", afirmou a dona de casa Fabiana de Oliveira. Em Francisco Morato, na Região Metropolitana, foram pelo menos três deslizamentos de terra entre sexta-feira (11) e sábado (12). TV Globo Os moradores contam que, há cerca de três anos, o município fez o recapeamento do asfalto e colocou tubos para a água escoar por baixo da via. Mas, desde então, a rua vem apresentando sinais de afundamento, e nenhuma obra foi feita para conter o barranco e evitar os deslizamentos. Diandra Kelvis mora no terreno abaixo e, por pouco, a terra não atingiu a casa dela. \"Na hora que deslizou, meu esposo pediu para a gente subir correndo para cima da laje porque, se a gente ficasse aqui dentro de casa, a gente não sabia o que ia acontecer\", relatou a projetista. No bairro Represa, também em Francisco Morato, um homem desapareceu em um córrego. Os bombeiros encontraram o corpo dele na manhã deste sábado. Até o momento, a vítima não foi identificada. Ainda no município, uma casa desabou na terça-feira (8). Ninguém ficou ferido. A TV Globo questionou a Prefeitura de Francisco Morato sobre o cenário encontrado na cidade, mas não recebeu resposta até a publicação. Ocorrências na Grande SP Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana TV Globo Segundo a Defesa Civil, foram nove ocorrências de deslizamentos ou desmoronamentos nesta semana na Grande São Paulo. Na quarta-feira (9), um homem ficou ferido após um muro desabar no Jaguaré, na Zona Oeste da capital. Na Zona Sul, uma casa em construção caiu e oito pessoas ficaram desalojadas. Já na Zona Leste, duas pessoas morreram e outras seis ficaram feridas após um desabamento. Solo encharcado aumenta risco de deslizamentos Já são mais de 70 dias seguidos de chuva, segundo levantamento da Defesa Civil. Técnicos explicam que, em alguns locais, a terra não consegue mais absorver a água. Com isso, o barro se desprende das rochas que dão sustentação ao solo, principalmente em áreas de encosta. O engenheiro geólogo Ângelo de Góes Silva explica que o processo pode ser comparado à aquaplanagem de um carro: quando há água entre os pneus e o asfalto, a aderência diminui. \"Imagine como se a gente tivesse com um carro sobre uma pista e você está colocando água entre os dois. Você vai diminuir a resistência do pneu com o solo e vai fazer uma aquaplanagem. Se a gente puxa isso para o deslizamento de uma rocha ou movimentação de terra, o princípio é parecido. Você coloca água no sistema, ele faz com que essa resistência diminua\", explicou. E ressaltou: \"O atrito de um grão com o outro vai diminuir, ele vai transformar todo o sistema em fluido e esse fluido vai deslizar. E aí empreendimentos ou casas que estejam no terreno, ou você pode trazer o morro de cima a baixo em menos de segundos\".",
+            "title": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/apos-mais-de-70-dias-de-chuva-grande-sp-registra-nove-deslizamentos-e-desabamentos-em-uma-semana.ghtml"
+          }
+        ],
+        "lookback_hours": 24
+      },
+      "id": "5606048f0e3746c37c83171d",
+      "key": "2026-12-13",
+      "manifest_hash": "282a472e539dafbc7cafae7e3c3002424de643a5644df8639627166427612a68",
+      "parts": [
+        {
+          "article_ids": [
+            "0febc68663523d56",
+            "a4f385859301f9f2",
+            "b67ab4c339d2f451",
+            "bdf64e05fa77569d"
+          ],
+          "id": "5606048f0e3746c37c83171d:1",
+          "status": "pending",
+          "text": "<i>[Parte 1/2]</i>\n📰 <b>Boletim de notícias — 13/12/2026</b>\n<i>Cobertura: últimas 24 horas.</i>\n\n<b>Panorama:</b>\nO governo federal articula a formação de uma coalizão política para o novo mandato enquanto defende a implementação da escala de trabalho 5x2. Paralelamente, o STF enfrenta uma crise interna e pressões jurídicas sobre o ajuste fiscal e a constitucionalidade de novas regras previdenciárias.\n\n<b>1. AGU defende manutenção da escala 5x2</b>\n<i>Brasil • Política</i>\nA Advocacia-Geral da União (AGU) manifestou-se a favor da manutenção da data de entrada em vigor da escala de trabalho 5x2, prevista para quarta-feira (16). O governo federal, por meio do presidente Lula, afirmou não ver necessidade de adiamento, rebatendo pedidos de entidades que questionam o período de transição. O STF deve retomar o julgamento sobre o tema na segunda-feira (14).\n\n<b>Contexto:</b> A emenda constitucional estabeleceu novas regras trabalhistas, gerando embates jurídicos sobre o prazo de implementação e a competência regulatória do Executivo.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml\">G1</a>\n\n<b>2. Lula busca coalizão para novo mandato</b>\n<i>Brasil • Política</i>\nEm evento no Palácio da Alvorada, o presidente Lula declarou que a eleição terminou e que pretende construir um governo de coalizão, incluindo partidos que se opuseram à sua reeleição. O petista admitiu que o grupo político cometeu erros de soberba no primeiro turno e enfatizou a necessidade de harmonia política e social no país.\n\n<b>Contexto:</b> Lula inicia seu quarto mandato enfrentando um Congresso com maioria de oposição, o que exige articulação institucional com diversas legendas.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/\">Poder360</a>\n\n<b>3. STF enfrenta crise e racha interno</b>\n<i>Brasil • Política</i>\nO STF encerra o ano sob forte pressão devido aos desdobramentos do caso Master, que envolve relações de ministros com o ex-banqueiro Daniel Vorcaro. A Corte vive um racha interno, com articulações para alterar a relatoria de processos e divergências sobre a implementação de um novo Código de Ética, defendido pelo presidente Edson Fachin.\n\n<b>Contexto:</b> As investigações da Polícia Federal sobre ministros da Corte intensificaram o clima de guerra nos bastidores do tribunal ao longo de 2026.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/13/stf-entra-na-reta-final-do-ano-dividido-pressionado-pelo-caso-master-e-na-expectativa-de-codigo-de-etica.ghtml\">G1</a>\n\n<b>4. OAB questiona ajuste fiscal no STF</b>\n<i>Brasil • Economia</i>\nA OAB protocolou ação no STF contra trechos da emenda constitucional do ajuste fiscal. A entidade contesta as novas regras para precatórios e para a concessão de benefícios previdenciários e assistenciais, como o BPC, alegando que as medidas dificultam o acesso à justiça e prejudicam segurados ao impor exigências administrativas excessivas.\n\n<b>Contexto:</b> O pacote de ajuste fiscal, aprovado pelo Congresso, visa reduzir despesas públicas, mas enfrenta resistência de entidades jurídicas quanto à constitucionalidade de suas normas.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml\">G1</a>"
+        },
+        {
+          "article_ids": [
+            "558b459b0582f216",
+            "6c0c3bf527b1d3c8",
+            "ad671e0ff7fe3c13"
+          ],
+          "id": "5606048f0e3746c37c83171d:2",
+          "status": "pending",
+          "text": "<i>[Parte 2/2]</i>\n\n\n<b>5. Congresso dos EUA evita paralisação</b>\n<i>Internacional • Economia</i>\nO Senado dos Estados Unidos aprovou uma lei de financiamento emergencial na sexta-feira (11), evitando a paralisação do governo federal durante as festas de fim de ano. A medida foi tomada poucas horas antes do prazo limite.\n\n<b>Contexto:</b> O impasse orçamentário ameaçava interromper serviços governamentais, exigindo ação rápida do Legislativo americano.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www1.folha.uol.com.br/mercado/2026/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.shtml\">Folha de S.Paulo</a>\n\n<b>6. Protestos em Israel sobre novo governo</b>\n<i>Internacional • Política</i>\nManifestantes foram às ruas de Tel Aviv neste sábado (12) em atos de apoio e oposição ao governo do novo primeiro-ministro Gadi Eisenkot, eleito pelo Parlamento israelense na última quinta-feira (10).\n\n<b>Contexto:</b> A posse de Eisenkot gerou reações polarizadas na sociedade israelense, refletindo as tensões políticas internas do país.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml\">Folha de S.Paulo</a>\n\n<b>7. STF dos EUA analisa deportações</b>\n<i>Internacional • Segurança</i>\nO Supremo Tribunal dos Estados Unidos ouviu argumentos sobre o programa de deportação para terceiros países da administração Trump. A política, que envia migrantes para nações com as quais não possuem vínculos, tem sido alvo de questionamentos por parte dos magistrados sobre sua execução.\n\n<b>Contexto:</b> O caso ganhou destaque após relatos de migrantes, como um cubano deportado para a República Centro-Africana, enfrentarem situações de vulnerabilidade extrema.\n\n🔗 <a href=\"https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&amp;at_campaign=rss\">BBC News</a>\n\n─────────────────────\n<i>Observações por feed nesta coleta: https://www.agencialupa.org/feed/: 0 candidatos na janela; https://www.economist.com/international/rss.xml: 0 candidatos na janela; https://www.economist.com/finance-and-economics/rss.xml: 0 candidatos na janela.</i>\n<i>Revisão de fidelidade às evidências concluída em 13/12/2026 às 05:24:25 (Brasília).</i>"
+        }
+      ],
+      "status": "pending"
     }
   ],
   "schema_version": 1
