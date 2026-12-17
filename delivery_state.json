@@ -4623,6 +4623,913 @@
         }
       ],
       "status": "complete"
+    },
+    {
+      "created_at": "2026-12-17T23:22:40.081267+00:00",
+      "destination": "8377161362",
+      "editorial": {
+        "bulletin": {
+          "approval": {
+            "conjunto": "9e556d1fe48a27d1dbe9f17c1b73b7ca78b6cccd421a4d51947fc5a51ad5c82d",
+            "events": {
+              "045ca53ae48edf4a": "STF-aprovacao-sumula-vinculante-pautas-bomba-brasil-2026-12-17",
+              "0d608d3639913fb1": "Congresso-EUA-aprovacao-lei-veiculos-chineses-eua-2026-12-17",
+              "8abf4d5b46da56ec": "STF-manutencao-cronograma-reforma-tributaria-brasil-2026-12-17",
+              "aa0ba06891f25d53": "Congresso-derrubada-veto-emendas-municipios-brasil-2026-12-17",
+              "b6ec860bf1ec5a18": "Revista-Science-eleicao-IA-avanco-cientifico-2026-12-17",
+              "e9ac1c1f4b715657": "STF-sessao-extraordinaria-conflito-liminares-brasil-2026-12-17",
+              "f5bb7395d23106f3": "Congresso-EUA-derrubada-veto-arquivos-epstein-eua-2026-12-17"
+            },
+            "items": {
+              "045ca53ae48edf4a": "06a8366096913f85f8547d4deab0ee627ec081d959cc6d6adbfb94ed30f302f1",
+              "0d608d3639913fb1": "d3f999d06c67915cc605c0a845e3d90759a2046b8047d34386700d09f208c444",
+              "8abf4d5b46da56ec": "9030d7fe3cc8513f61219074765eb522ae17d715e7edc3e458cc255bb29fd3d2",
+              "aa0ba06891f25d53": "9321cb7d9aea2d363a9c940495091f4b408ea6f53297a40255c6deb1f77af766",
+              "b6ec860bf1ec5a18": "c3bcae8f3d0845f88aa9b0942c62c37593e0374d3db49d2a32428df4e7555497",
+              "e9ac1c1f4b715657": "05c9ff62f6e5fa0368c2c70ebcd21309ad238398342b7c0801d4cb1dc022e36c",
+              "f5bb7395d23106f3": "a223327f6e9c54dab3c9298c899198c7f8f0e6291a93b148f781c2b07ec6c5b3"
+            },
+            "panorama": "f7aa366b9d50e46f7554a914983028f1966ebbca6ccbc0ce552b7ab30f4d3900",
+            "reviewed_at": "2026-12-17T23:22:40.076502+00:00"
+          },
+          "noticias": [
+            {
+              "article_id": "045ca53ae48edf4a",
+              "consequencias": null,
+              "contexto": "O julgamento ocorre no plenário virtual e busca consolidar a jurisprudência sobre o artigo 113 do ADCT, exigindo responsabilidade fiscal do legislador.",
+              "divergencias": null,
+              "evidence_ids": [
+                "045ca53ae48edf4a"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Supremo Tribunal Federal obteve seis dos oito votos necessários para aprovar uma súmula vinculante que veda a tramitação de leis ou atos normativos que criem despesas obrigatórias ou impliquem renúncia de receitas sem a devida estimativa de impacto orçamentário e medidas compensatórias. A proposta, apresentada pelo ministro Gilmar Mendes, visa uniformizar o entendimento da Corte sobre a inconstitucionalidade de tais 'pautas-bomba'.",
+              "tema": "Política",
+              "titulo": "STF avança em súmula para barrar 'pautas-bomba'"
+            },
+            {
+              "article_id": "aa0ba06891f25d53",
+              "consequencias": null,
+              "contexto": "A Lei de Responsabilidade Fiscal exigia adimplência para transferências, regra agora flexibilizada para a maioria dos municípios brasileiros.",
+              "divergencias": null,
+              "evidence_ids": [
+                "aa0ba06891f25d53"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Congresso Nacional derrubou o veto do presidente Lula a um dispositivo que dispensa municípios com menos de 65 mil habitantes da obrigatoriedade de estar em dia com a prestação de contas para receber emendas parlamentares. A medida, inserida como um 'jabuti' em projeto sobre datacenters, beneficia cerca de 91% das cidades brasileiras, totalizando 5.042 municípios.",
+              "tema": "Política",
+              "titulo": "Congresso derruba veto sobre prestação de contas de municípios"
+            },
+            {
+              "article_id": "e9ac1c1f4b715657",
+              "consequencias": null,
+              "contexto": "O pedido reflete tensões internas no STF sobre o uso de decisões monocráticas que se sobrepõem, gerando instabilidade jurídica.",
+              "divergencias": null,
+              "evidence_ids": [
+                "e9ac1c1f4b715657"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Após o ministro Luiz Fux derrubar uma decisão de Flávio Dino sobre a diplomação de Deltan Dallagnol, o ministro Gilmar Mendes solicitou a convocação de uma sessão extraordinária para debater regras que evitem decisões individuais conflitantes entre magistrados da Corte. Mendes propõe a proibição de decisões cruzadas e que revisões ocorram apenas via recurso no próprio processo.",
+              "tema": "Política",
+              "titulo": "Gilmar Mendes pede sessão para discutir 'guerra de liminares' no STF"
+            },
+            {
+              "article_id": "8abf4d5b46da56ec",
+              "consequencias": null,
+              "contexto": "A decisão foi confirmada em sessão virtual extraordinária, consolidando o entendimento de que as mudanças no regime tributário devem seguir o planejamento estabelecido.",
+              "divergencias": null,
+              "evidence_ids": [
+                "8abf4d5b46da56ec",
+                "a4f7787ef080b8aa"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O STF formou maioria para manter o cronograma de implementação da reforma tributária, rejeitando ações de entidades empresariais que buscavam o adiamento. O relator, Dias Toffoli, defendeu a medida em decisão monocrática, argumentando que o momento exige cautela, mas que a reforma é essencial para simplificar o sistema arrecadatório brasileiro.",
+              "tema": "Economia",
+              "titulo": "STF mantém cronograma da reforma tributária"
+            },
+            {
+              "article_id": "f5bb7395d23106f3",
+              "consequencias": null,
+              "contexto": "A legislação visa garantir maior transparência sobre o caso, desafiando a justificativa de segurança nacional apresentada pelo Executivo.",
+              "divergencias": null,
+              "evidence_ids": [
+                "f5bb7395d23106f3",
+                "fc4eec59049231af"
+              ],
+              "fonte_nome": "Folha de S.Paulo",
+              "fonte_url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-barra-lei-que-ampliaria-acesso-a-arquivos-epstein-e-camara-tenta-derrubar-decisao.shtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Congresso dos Estados Unidos reverteu o veto do presidente Donald Trump a um projeto de lei que amplia o acesso público a documentos relacionados ao criminoso sexual Jeffrey Epstein. O Senado votou por 98 a 1 e a Câmara por 415 a 5, em uma rara demonstração de unidade bipartidária contra a decisão presidencial, que alegava riscos à privacidade das vítimas.",
+              "tema": "Política",
+              "titulo": "Congresso dos EUA derruba veto de Trump sobre arquivos de Epstein"
+            },
+            {
+              "article_id": "0d608d3639913fb1",
+              "consequencias": null,
+              "contexto": "A lei formaliza restrições anteriores e protege a cadeia produtiva americana contra a expansão tecnológica de adversários estrangeiros.",
+              "divergencias": null,
+              "evidence_ids": [
+                "0d608d3639913fb1"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Congresso dos EUA aprovou a 'Connected Vehicle Security Act of 2026', que veda a importação, fabricação e venda de veículos chineses, russos, iranianos e norte-coreanos até 2042. A medida visa mitigar riscos de espionagem e ataques cibernéticos, dado que veículos modernos coletam dados sensíveis. O texto segue para sanção de Donald Trump.",
+              "tema": "Tecnologia",
+              "titulo": "EUA aprovam lei que proíbe veículos chineses até 2042"
+            },
+            {
+              "article_id": "b6ec860bf1ec5a18",
+              "consequencias": null,
+              "contexto": "O avanço levanta debates sobre o futuro do trabalho científico e a soberania das instituições de pesquisa frente a empresas de tecnologia.",
+              "divergencias": null,
+              "evidence_ids": [
+                "b6ec860bf1ec5a18"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "A revista Science elegeu a inteligência artificial como o maior avanço científico de 2026, destacando seu papel na resolução de problemas matemáticos complexos, como a hipótese de Riemann. Embora a tecnologia acelere descobertas, especialistas alertam para riscos de erros, dependência de infraestruturas privadas e a necessidade de validação humana constante.",
+              "tema": "Tecnologia",
+              "titulo": "IA na matemática é eleita avanço científico de 2026"
+            }
+          ],
+          "panorama": "O cenário político brasileiro é marcado por esforços do STF para conter pautas-bomba e tensões internas sobre decisões monocráticas, enquanto o Congresso flexibiliza regras fiscais para municípios. No âmbito internacional, o Congresso dos EUA reafirma sua autonomia ao derrubar vetos presidenciais e restringir tecnologias estrangeiras.",
+          "shortages": {
+            "BR": 0,
+            "MUNDO": 0
+          }
+        },
+        "catalog": [
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "045ca53ae48edf4a",
+            "published_at": "2026-12-17T15:27:49+00:00",
+            "selection_rank": 1,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Sessão do STF realizada em 10/12/2026 Luiz Silveira/STF O Supremo Tribunal Federal (STF) já tem seis votos votos para aprovar uma súmula vinculante com objetivo de combater as chamadas \"pautas-bomba\" no Congresso. A maioria da Corte votou nesse sentido, mas para a orientação passar a valer são necessários oito votos. Os ministros votaram para fixar que a Corte tem entendimento consolidado de que são inconstitucionais leis ou atos normativos que criem ou alterem despesas obrigatórias, ou ainda que impliquem renúncia de receitas, sem que sejam acompanhadas da estimativa de impacto orçamentário e financeiro, e ainda de medidas compensatórias durante a aprovação da proposta — essas são as chamadas \"pautas-bomba\". 🔎Uma súmula vinculante funciona como uma regra para uniformizar e formalizar o entendimento do STF sobre determinado tema na Justiça, servindo de base para decisões futuras em todas as instâncias do Poder Judiciário. O caso está sendo julgado no plenário virtual da Corte, em que os ministros podem depositar suas manifestações eletronicamente, até sexta-feira (18). A proposta foi apresentada pelo ministro Gilmar Mendes. Agora no g1 O relator da proposta é o presidente do STF, ministro Edson Fachin, que destacou que o legislador precisa compatibilizar as escolhas políticas com a sustentabilidade orçamentária. “A jurisprudência do Tribunal, portanto, alcançou elevado grau de uniformidade. Consolidou‐se não apenas o entendimento de que o art. 113 do ADCT possui incidência sobre todos os entes federativos, mas também o entendimento de que sua inobservância configura vício formal de constitucionalidade apto a comprometer a validade do ato normativo editado sem a correspondente estimativa de impacto orçamentário e financeiro”. Além de Fachin e Gilmar, votaram a favor da proposta: Flávio Dino, Cármen Lúcia, Cristiano Zanim e Dias Toffoli. Faltam quatro votos. Com a aprovação, o entendimento da Corte precisa ser seguido por outras instâncias da Justiça e deve ser observado pela administração pública.",
+            "title": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mundo",
+            "feed_url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+            "id": "f5bb7395d23106f3",
+            "published_at": "2026-12-17T11:52:00+00:00",
+            "selection_rank": 2,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Congresso dos Estados Unidos derrubou o veto de Donald Trump a um projeto de lei que obrigaria a divulgação de mais arquivos sobre o criminoso sexual Jeffrey Epstein . Na tarde desta quinta-feira (17), o Senado decidiu, por 98 votos a 1, reverter a decisão do presidente. Apenas o republicano Tommy Tuberville, do estado do Alabama, apoiou o veto. Leia mais (12/17/2026 - 08h52)",
+            "title": "Congresso dos EUA derruba decisão de Trump de barrar acesso ampliado a arquivos de Epstein",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-barra-lei-que-ampliaria-acesso-a-arquivos-epstein-e-camara-tenta-derrubar-decisao.shtml"
+          },
+          {
+            "body": "O Supremo Tribunal Federal tem maioria nesta 5ª feira (17.dez.2026) para manter o cronograma da reforma tributária. Os ministros Edson Fachin, Flávio Dino, Cristiano Zanin, Alexandre de Moraes e Cármen Lúcia seguiram o entendimento do relator, Dias Toffoli, favorável à decisão de 4ª feira (16.dez.2026). A sessão virtual extraordinária começou nesta 5ª feira, às 11h, e dura 24 horas. O encerramento está marcado para as 11h de 6ª feira (18.dez.2026). Nesse formato, os juízes do STF depositam os votos em sistema eletrônico, sem debate presencial. [shortcode-newsletter] Na 4ª feira, Toffoli rejeitou, em decisão monocrática (tomada por 1 só ministro), ações de 3 entidades empresariais e manteve o cronograma da reforma tributária. A CNA (Confederação da Agricultura e Pecuária do Brasil), a CNC (Confederação Nacional do Comércio) e a CNT (Confederação Nacional dos Transportes) acionaram o STF. Por ser individual, a medida depende da confirmação dos outros 10 magistrados. Leia a íntegra da decisão (PDF – 298 kB). No despacho, o relator argumentou que mudanças no regime tributário sempre causam incertezas. Considerou legítimas as preocupações com o risco de alta da carga tributária efetiva (o peso real dos impostos) e com os impactos sobre os setores produtivos e de serviços, vistos como pilares do novo modelo. Segundo Toffoli, \"o momento é de cautela\". A reforma tributária busca simplificar o sistema de arrecadação atual, considerado complexo e pouco transparente. Com as novas regras, vários tributos deixam de existir e serão substituídos ou atualizados.",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "8abf4d5b46da56ec",
+            "published_at": "2026-12-17T23:12:33+00:00",
+            "selection_rank": 3,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Edson Fachin, Flávio Dino, Cristiano Zanin, Alexandre de Moraes e Cármen Lúcia seguem Toffoli",
+            "title": "STF tem maioria para manter cronograma da reforma tributária",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/"
+          },
+          {
+            "body": "",
+            "content_access": "corpo não identificado ou ambíguo",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "e80483bac5c84531",
+            "published_at": "2026-12-17T20:43:26+00:00",
+            "selection_rank": 4,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Na Câmara dos Representantes, foram 415 votos a 5 para derrubar o veto de Trump ao projeto de lei que amplia acesso de vítimas e Estados aos arquivos de Epstein. No Senado, o placar foi 98 a 1.",
+            "title": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "8bff458c0bd9a030",
+            "published_at": "2026-12-17T17:19:40+00:00",
+            "selection_rank": 5,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Corte tem maioria para negar registro de candidatura do ex-procurador da Lava Jato. André Mendonça pede vista e interrompe julgamento O TSE (Tribunal Superior Eleitoral) suspendeu nesta quinta-feira (17) os efeitos da diplomação de Deltan Dallagnol (Novo-PR), horas após a realização da cerimônia. A decisão foi assinada pelo ministro Floriano de Azevedo Marques, que atendeu a pedido das coligações Paraná Para Todos e Federação Brasil da Esperança. Antes disso, o tribunal havia formado maioria para invalidar a eleição do ex-procurador da Lava Jato para o Senado. O julgamento foi interrompido em 4 a 0 por pedido de vista do ministro André Mendonça, o que abriu caminho para que a diplomação ocorresse mesmo com o placar adverso.",
+            "title": "Por que o TSE vai invalidar a eleição de Dallagnol",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/expresso/2026/12/17/dallagnol-cassado-invalidou-mendonca-eleicao-senado"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "337c456c109db852",
+            "published_at": "2026-12-17T15:03:19+00:00",
+            "selection_rank": 6,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
+            "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+          },
+          {
+            "body": "Circula no Instagram um vídeo que mostra o presidente Lula sendo aplaudido por diversas autoridades após um discurso. Publicado por perfis em novembro deste ano, o conteúdo é acompanhado da legenda “Lula chega no G20 e é aplaudido de pé pelos líderes dos países”. Falta contexto. O vídeo é antigo. As imagens são de julho de 2024 e registram um discurso de Lula durante o pré-lançamento da Aliança Global contra a Fome e a Pobreza, realizado no Rio de Janeiro. Por WhatsApp, leitores sugeriram que o conteúdo fosse analisado. Confira a seguir o trabalho de verificação da Lupa​:&nbsp; “Lula chega no G20 e é aplaudido de pé pelos líderes dos países&nbsp;” Legenda do post que circula no Instagram com mais de 2 milhões de visualizações O vídeo não foi gravado durante a cúpula do G20 deste ano, realizada nos dias 14 e 15 de dezembro, nos Estados Unidos. As imagens são de julho de 2024, ano em que o Brasil ocupou a presidência rotativa do grupo e sediou uma série de reuniões preparatórias e a cúpula do grupo. Naquela ocasião, o líder utilizou uma gravata colorida, já na cúpula deste ano, Lula discursou duas vezes, em um dos momentos estava com uma gravata em tons avermelhados e em outro discurso usava o acessório na cor azul. À esq., imagem do vídeo de 2024 que está sendo compartilhado de forma descontextualizada; ao lado, filmagens do G20 deste ano. Créditos: reprodução&nbsp; A Lupa encontrou registros de uma gravação semelhante publicada em 2024 no Facebook. As imagens mostram o discurso de Lula durante o pré-lançamento da Aliança Global contra a Fome e a Pobreza. O evento ocorreu em 24 de julho de 2024, no Rio de Janeiro, durante uma reunião da força-tarefa responsável pela iniciativa. Na ocasião, estavam presentes ministros brasileiros e representantes de países integrantes do G20. Durante o discurso, Lula afirmou que a fome e a pobreza são consequências de decisões políticas que perpetuam a exclusão de grupos vulneráveis. O presidenta também defendeu a criação da aliança como forma de ampliar os esforços internacionais para enfrentar esse problemas. Ao final da fala, ele foi aplaudido pelos participantes. https://www.youtube.com/live/nWRqomAvUXE?si=xM2RQK5JNg1hnt7N&amp;t=4259 A Cúpula do G20 de 2024 ocorreu posteriormente, nos dias 18 e 19 de novembro, também no Rio de Janeiro. Durante o encontro, a Aliança Global contra a Fome e a Pobreza foi formalmente lançada.&nbsp; A iniciativa reuniu 148 membros fundadores, entre eles 82 países, a União Africana, a União Europeia, 24 organizações internacionais, nove instituições financeiras internacionais e 31 organizações filantrópicas e não-governamentais.&nbsp; Todos os conteúdos da Lupa são gratuitos, mas precisamos da sua ajuda para seguir dessa forma. Clique aqui para fazer parte do Contexto e apoiar o nosso trabalho contra a desinformação. Leia mais",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Agência Lupa",
+            "feed_url": "https://www.agencialupa.org/feed/",
+            "id": "3b8788ec34b15fda",
+            "published_at": "2026-12-17T21:28:02+00:00",
+            "selection_rank": 7,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Agência Lupa",
+            "summary": "Gravação mostra discurso do presidente no pré-lançamento da Aliança Global contra Fome e a Pobreza, realizado no Rio de Janeiro, e não na cúpula deste ano",
+            "title": "Vídeo de Lula aplaudido por representantes internacionais é de evento do G20 em 2024",
+            "topics": [
+              "política",
+              "segurança"
+            ],
+            "url": "https://www.agencialupa.org/jornalismo/2026/12/17/video-de-lula-aplaudido-por-representantes-internacionais-e-de-evento-do-g20-em-2024/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "fd08711caa556ffd",
+            "published_at": "2026-12-17T22:50:00+00:00",
+            "selection_rank": 8,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "​Security Council’s 11 inconclusive votes on the next secretary-general could ​usher in a weak caretaker.",
+            "title": "The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mercado",
+            "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+            "id": "a4f7787ef080b8aa",
+            "published_at": "2026-12-17T22:53:00+00:00",
+            "selection_rank": 9,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "A maioria dos ministros do STF (Supremo Tribunal Federal) votou por manter o cronograma e as regras de implementação da reforma tributária , negando o pedido de entidades empresariais para postergar a mudança. Leia mais (12/17/2026 - 19h53)",
+            "title": "Maioria do STF rejeita adiamento da reforma tributária",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "901471888ba3276a",
+            "published_at": "2026-12-17T22:18:24+00:00",
+            "selection_rank": 10,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Company admits criminal conduct over failures to prevent transactions financing offences including child exploitation",
+            "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "aa0ba06891f25d53",
+            "published_at": "2026-12-17T22:24:10+00:00",
+            "selection_rank": 11,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17) Vinicius Loures/Câmara dos Deputados O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios que não prestarem contas recebam emendas parlamentares definidas pelo Congresso Nacional. Em setembro de 2026, a Câmara dos Deputados e o Senado Federal aprovaram um projeto de lei para permitir o financiamento do Redata, programa do governo para facilitar a implementação de datacenters no Brasil, que incluia também no texto um jabuti relacionado às emendas. 🔎Jabuti é um termo utilizado no processo legislativo para designar trecho incluído em um projeto de lei que não diz respeito ao tema inicial do texto. Agora no g1 Mudança atinge cidades com quase 80 milhões Originalmente, a Lei de Responsabilidade Fiscal (LRF) estipula que, para receber transferências de fundos e emendas, os municípios brasileiros precisam seguir algumas regras fiscais. Uma delas é estar em dia com suas contas e ter realizado a prestação de contas transparente de recursos recebidos anteriormente. No entanto, o jabuti aprovado pela Câmara retira essa regra para todas as cidades com menos de 65 mil habitantes. Segundo dados do Instituto Brasileiro de Geografia e Estatística (IBGE), cerca de 91% dos municípios brasileiros, ou seja, 5.042 dos 5.571 podem ser beneficiados. Ao todo, 73,9 milhões de pessoas vivem nessas cidades com menos de 65 mil habitantes. Em alguns estados, como Rondônia e o Acre, menos de 5 municípios fogem dessa regra, em sua maioria, as capitais. À época, o jabuti foi incluído no projeto pelo relator, deputado Isnaldo Bulhões (MDB-AL). \"Aqueles municípios que são os menores do país, em todos os recantos, de Sul a Norte, de Norte a Nordeste, devem ter tratamento especial, porque cada vez mais eles querem aperfeiçoar, buscar capacidade técnica, para cumprir esse tipo de exigência, que, às vezes, os leva, por falta de adimplência, em motivos simples, a não estarem aptos a receber alguns recursos\", disse o deputado.",
+            "title": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml"
+          },
+          {
+            "body": "O Congresso dos Estados Unidos aprovou nesta 5ª feira (17.dez.2026) uma lei que proíbe a importação, a fabricação e a venda de veículos chineses no país até pelo menos 2042. A Câmara aprovou o texto por 405 votos a 7, depois do aval unânime do Senado. Ele segue agora para a sanção do presidente Donald Trump (Partido Republicano). O texto, chamado de Connected Vehicle Security Act of 2026, também restringe a comercialização de softwares e componentes de hardware associados a países considerados adversários pelos Estados Unidos. Eis a íntegra do ato (PDF, em inglês – 197 kB). [shortcode-newsletter] As proibições abrangem a importação, a fabricação, a venda, a oferta para venda e a revenda de veículos e tecnologias relacionadas. O texto estabelece que as restrições se aplicam a automóveis vinculados a China, Rússia, Irã e Coreia do Norte. Na justificativa, o projeto de lei afirma que os veículos modernos coletam, processam e transmitem grandes volumes de informações, incluindo dados de localização, informações pessoais e registros operacionais. Segundo os congressistas, o acesso ou o controle desses sistemas por governos estrangeiros pode \"facilitar operações de vigilância, espionagem e ataques cibernéticos, além de ameaçar infraestruturas críticas\". O documento também identifica riscos à indústria automotiva norte-americana. O ato argumenta que a expansão da produção chinesa ameaça a competitividade e a liderança tecnológica dos Estados Unidos. \"Apesar de possuir o maior mercado do mundo, a República Popular da China exporta quase 8 milhões de veículos anualmente –aproximadamente o dobro do volume exportado por qualquer outro país–, o que demonstra a escala em que veículos e componentes controlados por um adversário estrangeiro podem ingressar nos mercados globais, inclusive nos EUA\", afirma o documento. O Congresso também fundamenta a medida em uma ordem executiva assinada por Trump, que declarou emergência nacional diante de ameaças à cadeia de fornecimento de tecnologias de informação e comunicação por adversários estrangeiros. A aprovação da lei formaliza e amplia restrições que já dificultavam a entrada de automóveis chineses nos Estados Unidos. Os veículos do país asiático enfrentam tarifas de cerca de 100%, além de regras impostas pelo governo do ex-presidente Joe Biden (Partido Democrata) em 2025 que, na prática, impediram a maior parte das montadoras chinesas de vender ou fabricar automóveis de passeio no mercado norte-americano. A legislação também permite que o Departamento de Comércio amplie a duração das proibições por tempo indeterminado, caso identifique riscos à segurança nacional.",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "0d608d3639913fb1",
+            "published_at": "2026-12-17T22:37:18+00:00",
+            "selection_rank": 12,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Ato segue para sanção de Trump; congressistas identificam riscos de vazamento à cadeia produtiva americana e de informações",
+            "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/"
+          },
+          {
+            "body": "",
+            "content_access": "corpo não identificado ou ambíguo",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "d29012d3c9c6b8e6",
+            "published_at": "2026-12-17T18:48:01+00:00",
+            "selection_rank": 13,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Ministério da Saúde confirmou quatro mortes; número de casos dobrou neste ano, mas ainda é inferior ao de 2022, quando ocorreu o último grande surto.",
+            "title": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil e quem pode se vacinar",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "803bdfa5d6121e28",
+            "published_at": "2026-12-17T22:59:00+00:00",
+            "selection_rank": 14,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Was going soft on Nvidia exports part of a policy to appease China?",
+            "title": "Opinion | All Howard Lutnick’s Chip Diversions",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/opinion/howard-lutnick-congress-nvidia-china-chip-exports-c4131fa1?mod=rss_worldnews"
+          },
+          {
+            "body": "Circula no Facebook, Instagram e TikTok um vídeo em que o presidente Luiz Inácio Lula da Silva (PT) aparece com cinco dedos na mão esquerda, em vez de quatro, alimentando a teoria de que ele teria um sósia. É falso. A imagem foi editada. Por WhatsApp, leitores da Lupa sugeriram que esse conteúdo fosse analisado. Confira a seguir o trabalho de verificação​: “Como ovos faz nascer dedos? É impressão minha ou o Lula está com 5 dedos na mão esquerda?” - Legenda de post que circula no Facebook com mais de 1 mil compartilhamentos O vídeo compartilhado nas redes sociais foi espelhado para simular que o presidente Lula possui cinco dedos na mão esquerda. Uma busca reversa de trechos do vídeo mostra que as imagens originais foram publicadas em 28 de novembro nas redes sociais da primeira-dama Rosângela Lula da Silva, a Janja, durante uma das lives realizadas pelo presidente Lula com o deputado federal André Janones (Rede-MG). Na gravação original, o mesmo trecho aparece sem espelhamento: os cinco dedos visíveis são da mão direita, e não da esquerda. Ver esse post no Instagram Um post compartilhado por Janja Silva (@janjalula) Em setembro, a Lupa verificou uma imagem que circulava nas redes sugerindo que Lula teria cinco dedos na mão esquerda durante as comemorações do 7 de Setembro. Na ocasião, a foto original foi manipulada por meio de montagem, alterando a posição das autoridades no palco para criar a aparência de um quinto dedo. Checagem similar foi produzida por AFP Checamos e Aos Fatos. Todos os conteúdos da Lupa são gratuitos, mas precisamos da sua ajuda para seguir dessa forma. Clique aqui para fazer parte do Contexto e apoiar o nosso trabalho contra a desinformação. LEIA TAMBÉM",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Agência Lupa",
+            "feed_url": "https://www.agencialupa.org/feed/",
+            "id": "ede72e0b43681aa1",
+            "published_at": "2026-12-17T18:41:13+00:00",
+            "selection_rank": 15,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Agência Lupa",
+            "summary": "Gravação original mostra que os cinco dedos visíveis são da mão direita do presidente; edição alimenta teoria de que ele teria um sósia",
+            "title": "Vídeo de Lula é editado para simular cinco dedos na mão esquerda",
+            "topics": [
+              "política",
+              "segurança"
+            ],
+            "url": "https://www.agencialupa.org/verificacao/2026/12/17/video-de-lula-e-editado-para-simular-cinco-dedos-na-mao-esquerda/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Economist — Finance and Economics",
+            "feed_url": "https://www.economist.com/finance-and-economics/rss.xml",
+            "id": "1074317984e57eb3",
+            "published_at": "2026-12-17T10:26:02+00:00",
+            "selection_rank": 16,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Economist",
+            "summary": "But how, exactly?",
+            "title": "AI will redraw the boundaries of companies",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "8831b53ddfc38da9",
+            "published_at": "2026-12-17T15:53:01+00:00",
+            "selection_rank": 17,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Deputado federal e ex-ministro da Secretaria de Relações Institucionais vai para o terceiro governo à frente de uma das pastas mais importantes da Esplanada Alexandre Padilha (PT) vai para o seu terceiro governo no cargo. Além de Lula 3, foi ministro da Saúde no primeiro governo Dilma (2011-2014). Padilha assumiu o cargo em 2025 com a missão de recuperar marcas de gestões petistas, como o Mais Médicos, a Farmácia Popular e o Brasil Sorridente.",
+            "title": "Quem é Alexandre Padilha, o ministro da Saúde de Lula em 2027",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/expresso/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-lula"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "79671a69afb67495",
+            "published_at": "2026-12-17T22:05:02+00:00",
+            "selection_rank": 18,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
+            "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mercado",
+            "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+            "id": "bcef7e2a4fd0b486",
+            "published_at": "2026-12-17T22:43:00+00:00",
+            "selection_rank": 19,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Congresso Nacional derrubou nesta quinta-feira (17) vetos do presidente Lula (PT) ao aumento do salário de servidores públicos, quase uma semana depois de aprovar um novo ajuste fiscal . Serão beneficiados pelas medidas funcionários do Senado , do Judiciário, do TCU (Tribunal de Contas da União) e do MPU (Ministério Público da União). Leia mais (12/17/2026 - 19h43)",
+            "title": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "9252ce0364c6a292",
+            "published_at": "2026-12-17T21:43:48+00:00",
+            "selection_rank": 20,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill",
+            "title": "FirstFT: Nasdaq soars as AI optimism returns",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "e9ac1c1f4b715657",
+            "published_at": "2026-12-17T19:51:23+00:00",
+            "selection_rank": 21,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Gilmar Mendes pede sessão extraordinária para discutir regras que evitem decisões individuais conflitantes O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), pediu nesta quinta-feira (17) a convocação de uma sessão para discutir regras que evitem guerra de liminares na Corte. O pedido ocorre após o ministro Luiz Fux derrubar a ordem do colega Flávio Dino que suspendeu a diplomação do senador eleito Deltan Dallagnol (Novo-PR) provocando mais um atrito interno. Decisão de Fux sobre diplomação de Deltan é novo episódio da guerra de decisões individuais entre ministros do STF; entenda Gilmar afirmou que o caso é urgente e pediu que o presidente do STF, Edson Fachin, convoque sessão extraordinária do plenário para tratar da questão. Afirmou que o debate pode ser feito pelo plenário virtual, se for o caso. O STF realiza nesta sexta a última sessão antes do recesso. Os ministros do Supremo Tribunal Federal Luiz Fux e Flávio Dino Montagem: Victor Piemonte/STF e Gustavo Moreno/STF Disputa sobre diretor-geral da PF Além do caso Deltan, o STF teve em setembro outra disputa, quando Dino suspendeu a decisão de Mendonça que afastava o diretor-geral da Polícia Federal, Andrei Rodrigues. O embate levou Fachin a derrubar as duas liminares e assumir a relatoria do tema, que ainda não foi decidido. 🔎O regimento do Supremo não prevê que um ministro possa derrubar a decisão de um colega. Os dois ministros possuem a mesma hierarquia dentro do STF, e a decisão mais recente é a que acaba sendo executada — neutralizando os efeitos da ordem anterior até que, por exemplo, o plenário da Corte pacifique o impasse ou que o presidente do Supremo atue. Gilmar Mendes em sessão plenária do STF - 21/10/2026 Gustavo Moreno/STF Gilmar afirmou que não pode acompanhar em silêncio os enfrentamentos na Corte. \"Já se disse que este Tribunal seria um arquipélago de onze ilhas. A imagem, que sempre me pareceu injusta, corre o risco de se tornar benevolente. Ilhas, ao menos, não suspendem as decisões umas das outras. Não tenho a menor disposição de assistir, em silêncio, à conversão do Supremo Tribunal Federal em um colegiado no qual cada ministro revê o que o outro decide e escolhe quem haverá de lhe dar razão\". Na questão de ordem, o ministro propõe: a proibição de decisões cruzadas revisão de decisão deve ocorrer por recurso no próprio processo, salvo exceções cabe ao plenáerio analisar medidas que envolvam decisão de ministro ou das tumas",
+            "title": "Guerra de liminares no STF: Gilmar Mendes pede sessão extraordinária para discutir regras que evitem decisões individuais conflitantes",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "354249c887540109",
+            "published_at": "2026-12-17T22:31:00+00:00",
+            "selection_rank": 22,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Russia brutalizes Ukrainian churches in an effort to destroy the country’s culture.",
+            "title": "Opinion | The Kremlin vs. Christianity",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/opinion/the-kremlin-vs-christianity-130e393d?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "a02134ecb1bf6d9d",
+            "published_at": "2026-12-17T23:03:34+00:00",
+            "selection_rank": 23,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Ministro do STF deu 24 horas para tribunal esclarecer entrega do diploma ao ex-procurador durante cerimônia nesta 5ª feira",
+            "title": "Dino manda TRE-PR explicar diplomação de Deltan Dallagnol",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-justica/dino-manda-tre-pr-explicar-diplomacao-de-deltan-dallagnol/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Economist — Finance and Economics",
+            "feed_url": "https://www.economist.com/finance-and-economics/rss.xml",
+            "id": "f65342efaa755ba5",
+            "published_at": "2026-12-17T09:35:00+00:00",
+            "selection_rank": 24,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Economist",
+            "summary": "Literally",
+            "title": "Indians are borrowing against their family gold",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "b4bb785bfa85832b",
+            "published_at": "2026-12-17T16:42:16+00:00",
+            "selection_rank": 25,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+            "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "7249d0aee7ac0624",
+            "published_at": "2026-12-17T21:05:10+00:00",
+            "selection_rank": 26,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.",
+            "title": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "5eea2c34399a45fc",
+            "published_at": "2026-12-17T15:47:31+00:00",
+            "selection_rank": 27,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Calendário mostra a chuva de cada dia nas 32 subprefeituras da capital paulista. No Mirante de Santana, o dia mais chuvoso do ano foi 16 de dezembro Durante quase 60% do ano, São Paulo ficou sob água. Entre janeiro e novembro de 2026, foram 200 dias de chuva, segundo dados do CGE (Centro de Gerenciamento de Emergências Climáticas). O CGE mede a chuva em cada uma das 32 subprefeituras. Como São Paulo é muito grande, pode chover em um bairro enquanto faz sol em outro. Parelheiros, no extremo sul, teve 163 dias com chuva no período, o maior número da cidade. Sapopemba, na zona leste, teve 119, o menor.",
+            "title": "São Paulo teve mais de 200 dias de chuvas em 2026",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/grafico/2026/12/17/dias-de-chuva-sao-paulo-2026"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "c3e803bd2f6c04ad",
+            "published_at": "2026-12-17T20:59:36+00:00",
+            "selection_rank": 28,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+            "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Cotidiano",
+            "feed_url": "https://feeds.folha.uol.com.br/cotidiano/rss091.xml",
+            "id": "3f5fc38f66666f67",
+            "published_at": "2026-12-17T21:49:00+00:00",
+            "selection_rank": 29,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O TJ-SP (Tribunal de Justiça de São Paulo) proibiu a USP ( Universidade de São Paulo) de realizar um novo concurso para preencher uma vaga de professor doutor da Faculdade de Direito. Leia mais (12/17/2026 - 18h49)",
+            "title": "Candidato que apresentou cartas de ministros do STF em concurso anulado da USP consegue barrar nova seleção na Justiça",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/educacao/2026/12/candidato-que-apresentou-cartas-de-ministros-do-stf-em-concurso-anulado-da-usp-consegue-barrar-nova-selecao-na-justica.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Tecnologia",
+            "feed_url": "https://pox.globo.com/rss/g1/tecnologia/",
+            "id": "b6ec860bf1ec5a18",
+            "published_at": "2026-12-17T19:00:00+00:00",
+            "selection_rank": 30,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "As palavras \"IA\" (Inteligência Artificial) e um teclado são mostrados nesta ilustração criada em 19 de outubro de 2026 REUTERS/Dado Ruvic/Illustration A inteligência artificial (IA) foi escolhida pela revista científica Science como o maior avanço científico de 2026 por seu impacto na matemática. Ao longo do ano, sistemas de IA produziram centenas de trabalhos e ajudaram a encontrar possíveis soluções para problemas que desafiam pesquisadores há décadas. Os resultados, porém, também levantaram dúvidas sobre a confiabilidade das demonstrações e o futuro do trabalho dos cientistas. Um dos exemplos é a hipótese de Riemann, formulada em 1859 e considerada um dos maiores desafios da matemática. O matemático Levent Alpöge, da Anthropic, apresentou uma possível demonstração desenvolvida com ajuda da IA. O trabalho ainda precisa de validação científica independente antes que o problema possa ser considerado resolvido. Hipótese de Riemann Reprodução Para a Science, a transformação vai além da capacidade de solucionar problemas complexos. O avanço também provoca uma discussão sobre o que significa fazer ciência e qual será o papel dos pesquisadores em um cenário no qual máquinas conseguem produzir resultados cada vez mais rapidamente. Como a IA está mudando a matemática e quais são os riscos? A IA já consegue testar diferentes possibilidades para chegar ao resultado de um problema matemático e produzir demonstrações complexas para essas soluções. Há softwares como o Lean, que identificam possíveis falhas lógicas em demonstrações matemáticas, que conferem se essas demonstrações seguem um fluxo matemático que faz sentido. Agora no g1 Mas a velocidade dessa produção preocupa os especialistas. Além de possíveis erros, há o risco de que a quantidade de resultados ultrapasse a capacidade dos pesquisadores de analisá-los e compreender sua importância. \"Seremos capazes de gerar conhecimento científico utilizando sistemas de IA a uma velocidade superior à nossa capacidade de compreendê-lo, assimilá-lo e questioná-lo?\", reflete Francisco Herrera, professor de inteligência artificial da Universidade de Granada, na Espanha. Outra preocupação é que a tecnologia ainda depende de objetivos estabelecidos por humanos. Embora consiga explorar possibilidades e propor soluções, a IA não demonstrou capacidade de desenvolver, de maneira inteiramente autônoma, teorias matemáticas radicalmente novas. Para Javier Aramayona, diretor do Instituto de Ciências Matemáticas da Espanha, a área atravessa uma mudança profunda. Ele destaca que já existem resultados importantes acompanhados de verificações automáticas, mas cuja compreensão ainda representa um desafio para os próprios pesquisadores. O papel dos cientistas pode mudar? Com máquinas capazes de produzir demonstrações em grande escala, matemáticos podem passar a dedicar uma parcela maior do tempo à verificação dos resultados, em vez de desenvolver suas próprias soluções. Para Ramón López de Mántaras, pesquisador emérito do Conselho Superior de Investigações Científicas da Espanha (CSIC), essa mudança pode comprometer a criatividade científica. \"A produção em massa, em um ritmo cada vez mais rápido, de teoremas poderia destruir o terreno fértil em vez de dar vida a novas ideias\", diz. O pesquisador também alerta para a possibilidade de perda de habilidades quando tarefas intelectuais são constantemente delegadas à tecnologia, comparando o fenômeno ao uso excessivo de ferramentas de IA para escrever. Já Ulle Endriss, professor de inteligência artificial da Universidade de Amsterdã, questiona se a produção automática de demonstrações representa necessariamente um progresso. Segundo ele, parte importante das descobertas matemáticas acontece durante a tentativa de resolver problemas, quando pesquisadores desenvolvem métodos e ideias que podem ser aplicados em outras situações. Endriss também critica a quantidade de trabalhos de baixa qualidade produzidos com auxílio de IA, que podem sobrecarregar revistas científicas e plataformas de divulgação de pesquisas. Modelos de IA ganham ouro em Olimpíada Internacional de Matemática pela 1ªvez A ciência pode ficar dependente das empresas de tecnologia? No cenário atual, a inteligência artificial tem uma concentração dos investimentos, o que é outra preocupação destacada pela Science. O editorial da revista ressalta que OpenAI reconheceu ter gasto centenas de milhões de dólares em iniciativas voltadas à produção de demonstrações matemáticas com IA. Para comparação, a Fundação Nacional de Ciência dos Estados Unidos (NSF) destinou US$ 233 milhões à matemática no ano anterior. Os valores, porém, não representam investimentos diretamente equivalentes. A preocupação é que universidades e instituições de pesquisa se tornem dependentes de ferramentas controladas por empresas privadas, que poderão cobrar pelo acesso a sistemas avançados. Se a produção de ciência passar a depender de infraestruturas proprietárias pagas, comprometemos a transparência, a reprodutibilidade e a soberania científica. A dependência também pode dificultar a reprodução de resultados por pesquisadores que não tenham acesso às mesmas ferramentas, uma etapa fundamental para a confiabilidade das descobertas científicas. Afinal, o que a escolha da Science significa? Apesar das preocupações, a inteligência artificial oferece novas possibilidades para a pesquisa matemática, especialmente ao acelerar a busca por soluções para problemas complexos. Para Francisco Herrera, os cientistas continuam essenciais para formular perguntas e definir os caminhos das investigações, enquanto os sistemas de IA podem ajudar a explorar possibilidades e avançar mais rapidamente. A avaliação é acompanhada de uma ressalva importante no editorial da Science, assinado pelo editor-chefe, Holden Thorp. O texto defende que a ciência não pode ser reduzida à produção de respostas. Para que os resultados representem um avanço efetivo, é necessário que sejam compreendidos, discutidos e transformados em conh",
+            "title": "Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
+            "topics": [
+              "tecnologia"
+            ],
+            "url": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "c8e3f9db78a700bb",
+            "published_at": "2026-12-17T22:47:07+00:00",
+            "selection_rank": 31,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "\"Quem concorreu em 2018 condenado, ganhou em 2026 'descondenado', porque as inelegibilidades são dinâmicas\", declarou a advogada Maria Claudia Bucchianeri",
+            "title": "Defesa de Dallagnol compara seu caso com o de Lula",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-eleicoes/defesa-de-dallagnol-compara-seu-caso-com-o-de-lula/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "Agência Lupa",
+            "feed_url": "https://www.agencialupa.org/feed/",
+            "id": "cefb2f2b419398dc",
+            "published_at": "2026-12-17T20:26:54+00:00",
+            "selection_rank": 32,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Agência Lupa",
+            "summary": "Não existe qualquer comunicado oficial do cantor sobre o assunto",
+            "title": "Roberto Carlos não prometeu ajudar fãs com dificuldades financeiras",
+            "topics": [
+              "política",
+              "segurança"
+            ],
+            "url": "https://www.agencialupa.org/verificacao/2026/12/17/roberto-carlos-nao-prometeu-ajudar-fas-com-dificuldades-financeiras/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "4e3ab383a47ede11",
+            "published_at": "2026-12-17T15:21:53+00:00",
+            "selection_rank": 33,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Ministro do Desenvolvimento, Indústria, Comércio e Serviços no fim de Lula 3, ele foi anunciado pelo governo como titular da pasta que lida com as Forças Armadas O escolhido para o cargo foi Márcio Elias Rosa, que terminou Lula 3 à frente do Ministério de Desenvolvimento, Indústria, Comércio e Serviços. Ele foi secretário-executivo de Geraldo Alckmin durante quase todo o governo e esteve à frente de negociações com o governo dos Estados Unidos depois da imposição de novas tarifas em junho de 2026. É procurador aposentado, ex-presidente da Fundação Casa (que abriga menores apreendidos em São Paulo) e foi secretário de Justiça do governo paulista de João Doria (PSDB) entre 2016 e 2018.",
+            "title": "Quem é Márcio Elias Rosa, o ministro da Defesa de Lula em 2027",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/expresso/2026/12/17/quem-e-marcio-elias-rosa-ministro-da-defesa-lula"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "fc4eec59049231af",
+            "published_at": "2026-12-17T22:21:37+00:00",
+            "selection_rank": 34,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "4d84b2979a0ea7c6",
+            "published_at": "2026-12-17T21:48:00+00:00",
+            "selection_rank": 35,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O ministro Flávio Dino , do STF (Supremo Tribunal Federal), deu 24 horas para o presidente do TRE-PR (Tribunal Regional Eleitoral do Paraná) apresentar explicações sobre o fato de a corte ter diplomado Deltan Dallagnol (Novo-PR) como senador para mandato que se inicia em fevereiro de 2027. Leia mais (12/17/2026 - 18h48)",
+            "title": "Dino cobra TRE sobre diplomação de Deltan e diz que decisão de Fux não vale mais que da 1ª Turma",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/dino-cobra-tre-sobre-diplomacao-de-deltan-e-diz-que-decisao-de-fux-nao-vale-mais-que-da-1a-turma.shtml"
+          }
+        ],
+        "lookback_hours": 24
+      },
+      "id": "3897f10c2200e87892954555",
+      "key": "2026-12-17",
+      "manifest_hash": "4196a66b7b4d2dbe1add5bd576d7fa032085bee28a0a0a96d5f969e675094908",
+      "parts": [
+        {
+          "article_ids": [
+            "045ca53ae48edf4a",
+            "aa0ba06891f25d53",
+            "e9ac1c1f4b715657"
+          ],
+          "id": "3897f10c2200e87892954555:1",
+          "status": "pending",
+          "text": "<i>[Parte 1/2]</i>\n📰 <b>Boletim de notícias — 17/12/2026</b>\n<i>Cobertura: últimas 24 horas.</i>\n\n<b>Panorama:</b>\nO cenário político brasileiro é marcado por esforços do STF para conter pautas-bomba e tensões internas sobre decisões monocráticas, enquanto o Congresso flexibiliza regras fiscais para municípios. No âmbito internacional, o Congresso dos EUA reafirma sua autonomia ao derrubar vetos presidenciais e restringir tecnologias estrangeiras.\n\n<b>1. STF avança em súmula para barrar &#x27;pautas-bomba&#x27;</b>\n<i>Brasil • Política</i>\nO Supremo Tribunal Federal obteve seis dos oito votos necessários para aprovar uma súmula vinculante que veda a tramitação de leis ou atos normativos que criem despesas obrigatórias ou impliquem renúncia de receitas sem a devida estimativa de impacto orçamentário e medidas compensatórias. A proposta, apresentada pelo ministro Gilmar Mendes, visa uniformizar o entendimento da Corte sobre a inconstitucionalidade de tais &#x27;pautas-bomba&#x27;.\n\n<b>Contexto:</b> O julgamento ocorre no plenário virtual e busca consolidar a jurisprudência sobre o artigo 113 do ADCT, exigindo responsabilidade fiscal do legislador.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml\">G1</a>\n\n<b>2. Congresso derruba veto sobre prestação de contas de municípios</b>\n<i>Brasil • Política</i>\nO Congresso Nacional derrubou o veto do presidente Lula a um dispositivo que dispensa municípios com menos de 65 mil habitantes da obrigatoriedade de estar em dia com a prestação de contas para receber emendas parlamentares. A medida, inserida como um &#x27;jabuti&#x27; em projeto sobre datacenters, beneficia cerca de 91% das cidades brasileiras, totalizando 5.042 municípios.\n\n<b>Contexto:</b> A Lei de Responsabilidade Fiscal exigia adimplência para transferências, regra agora flexibilizada para a maioria dos municípios brasileiros.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml\">G1</a>\n\n<b>3. Gilmar Mendes pede sessão para discutir &#x27;guerra de liminares&#x27; no STF</b>\n<i>Brasil • Política</i>\nApós o ministro Luiz Fux derrubar uma decisão de Flávio Dino sobre a diplomação de Deltan Dallagnol, o ministro Gilmar Mendes solicitou a convocação de uma sessão extraordinária para debater regras que evitem decisões individuais conflitantes entre magistrados da Corte. Mendes propõe a proibição de decisões cruzadas e que revisões ocorram apenas via recurso no próprio processo.\n\n<b>Contexto:</b> O pedido reflete tensões internas no STF sobre o uso de decisões monocráticas que se sobrepõem, gerando instabilidade jurídica.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml\">G1</a>"
+        },
+        {
+          "article_ids": [
+            "0d608d3639913fb1",
+            "8abf4d5b46da56ec",
+            "b6ec860bf1ec5a18",
+            "f5bb7395d23106f3"
+          ],
+          "id": "3897f10c2200e87892954555:2",
+          "status": "pending",
+          "text": "<i>[Parte 2/2]</i>\n\n\n<b>4. STF mantém cronograma da reforma tributária</b>\n<i>Brasil • Economia</i>\nO STF formou maioria para manter o cronograma de implementação da reforma tributária, rejeitando ações de entidades empresariais que buscavam o adiamento. O relator, Dias Toffoli, defendeu a medida em decisão monocrática, argumentando que o momento exige cautela, mas que a reforma é essencial para simplificar o sistema arrecadatório brasileiro.\n\n<b>Contexto:</b> A decisão foi confirmada em sessão virtual extraordinária, consolidando o entendimento de que as mudanças no regime tributário devem seguir o planejamento estabelecido.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/\">Poder360</a>\n\n<b>5. Congresso dos EUA derruba veto de Trump sobre arquivos de Epstein</b>\n<i>Internacional • Política</i>\nO Congresso dos Estados Unidos reverteu o veto do presidente Donald Trump a um projeto de lei que amplia o acesso público a documentos relacionados ao criminoso sexual Jeffrey Epstein. O Senado votou por 98 a 1 e a Câmara por 415 a 5, em uma rara demonstração de unidade bipartidária contra a decisão presidencial, que alegava riscos à privacidade das vítimas.\n\n<b>Contexto:</b> A legislação visa garantir maior transparência sobre o caso, desafiando a justificativa de segurança nacional apresentada pelo Executivo.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www1.folha.uol.com.br/mundo/2026/12/trump-barra-lei-que-ampliaria-acesso-a-arquivos-epstein-e-camara-tenta-derrubar-decisao.shtml\">Folha de S.Paulo</a>\n\n<b>6. EUA aprovam lei que proíbe veículos chineses até 2042</b>\n<i>Internacional • Tecnologia</i>\nO Congresso dos EUA aprovou a &#x27;Connected Vehicle Security Act of 2026&#x27;, que veda a importação, fabricação e venda de veículos chineses, russos, iranianos e norte-coreanos até 2042. A medida visa mitigar riscos de espionagem e ataques cibernéticos, dado que veículos modernos coletam dados sensíveis. O texto segue para sanção de Donald Trump.\n\n<b>Contexto:</b> A lei formaliza restrições anteriores e protege a cadeia produtiva americana contra a expansão tecnológica de adversários estrangeiros.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/\">Poder360</a>\n\n<b>7. IA na matemática é eleita avanço científico de 2026</b>\n<i>Internacional • Tecnologia</i>\nA revista Science elegeu a inteligência artificial como o maior avanço científico de 2026, destacando seu papel na resolução de problemas matemáticos complexos, como a hipótese de Riemann. Embora a tecnologia acelere descobertas, especialistas alertam para riscos de erros, dependência de infraestruturas privadas e a necessidade de validação humana constante.\n\n<b>Contexto:</b> O avanço levanta debates sobre o futuro do trabalho científico e a soberania das instituições de pesquisa frente a empresas de tecnologia.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml\">G1</a>\n\n─────────────────────\n<i>Observações por feed nesta coleta: https://rss.dw.com/rdf/rss-br-br: 0 candidatos na janela; https://www.economist.com/international/rss.xml: 0 candidatos na janela.</i>\n<i>Revisão de fidelidade às evidências concluída em 17/12/2026 às 20:22:40 (Brasília).</i>"
+        }
+      ],
+      "status": "pending"
     }
   ],
   "schema_version": 1
