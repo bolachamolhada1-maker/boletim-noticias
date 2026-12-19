@@ -5538,6 +5538,921 @@
         }
       ],
       "status": "complete"
+    },
+    {
+      "created_at": "2026-12-19T22:49:05.598565+00:00",
+      "destination": "8377161362",
+      "editorial": {
+        "bulletin": {
+          "approval": {
+            "conjunto": "373ab01c9c4dbe9612a27ae2071fcacfc1d1e5eb8f61d3b0a0b3409d316b0c3c",
+            "events": {
+              "231f0c25082d2626": "melania-trump-negacao-alegacoes-epstein-2026-12-19",
+              "2f36c8f5eb1fae5e": "governo-bahia-condenacao-justica-2026-12-19",
+              "4a53f35e5994ef6d": "protestos-israel-governo-eisenkot-2026-12-19",
+              "5960c9a21a922578": "camara-deputados-impasse-pl-misoginia-2026-12-19",
+              "7b20be9b9c995529": "desabamento-muro-jabaquara-sao-paulo-2026-12-19",
+              "7c454e2368b778ef": "congresso-eua-aprovacao-lei-carros-chineses-2026-12-19",
+              "c19e5f8fad54739c": "justica-federal-exigencia-detalhes-show-roger-waters-2026-12-19"
+            },
+            "items": {
+              "231f0c25082d2626": "70ec4fd3ee1ddfe3be9c6408f36766e96dd5f5cd3ea73eb47a20a1128aacabae",
+              "2f36c8f5eb1fae5e": "26075a83f6a127fea2eab13126d29641c26a343b505e048f975e3d7e6ff798b7",
+              "4a53f35e5994ef6d": "aec6958dcab3fa51b8c4ac03263ad09d8b1f43cce05d9d63e89d7d5bc2cff24d",
+              "5960c9a21a922578": "765aec573210b64103bc7098f87c923fe21976725a484032b4e08f92b8b91498",
+              "7b20be9b9c995529": "dc3d05d054df187bb6a616eea698ab0e804422ab1b5802eabf8bfb360b359746",
+              "7c454e2368b778ef": "e27c7e13cf0136c0bbf35d70b0294c6e9b1340a4ce663880f583d3c6968cf111",
+              "c19e5f8fad54739c": "2bf43892b4dbad7aa58b3fe5e05b47f14de5761f48e0267148d9d6fff13d6d27"
+            },
+            "panorama": "9eaff8fe02e4b99a41e6d790eb6ec280690401c685de831d958cead46465ff77",
+            "reviewed_at": "2026-12-19T22:49:05.594391+00:00"
+          },
+          "noticias": [
+            {
+              "article_id": "2f36c8f5eb1fae5e",
+              "consequencias": null,
+              "contexto": "O ataque de setembro de 2022, que envolveu homens armados com fuzis, é parte de um histórico de violência contra indígenas no extremo sul da Bahia, incluindo episódios como o 'Fogo de 51'.",
+              "divergencias": null,
+              "evidence_ids": [
+                "2f36c8f5eb1fae5e"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/ba/bahia/noticia/2026/12/19/justica-condena-governo-da-bahia-a-pagar-indenizacoes.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "A Justiça Federal condenou o Governo da Bahia ao pagamento de R$ 3,6 milhões em indenizações pela morte do adolescente Pataxó Gustavo Conceição da Silva, ocorrida em 2022, e pela omissão estatal diante da violência na Terra Indígena Comexatibá. Investigações da Polícia Federal apontaram indícios de participação de policiais militares da ativa atuando ilegalmente em segurança privada. A sentença reconhece um histórico de conflitos fundiários e falhas na fiscalização, afetando a rotina e a segurança das comunidades locais.",
+              "tema": "Segurança",
+              "titulo": "Justiça condena Governo da Bahia por morte de adolescente indígena"
+            },
+            {
+              "article_id": "5960c9a21a922578",
+              "consequencias": null,
+              "contexto": "A proposta foi aprovada no Senado em março e teve urgência votada na Câmara em julho, mas sofreu sucessivos adiamentos.",
+              "divergencias": null,
+              "evidence_ids": [
+                "5960c9a21a922578"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/19/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O projeto de lei que criminaliza a misoginia não será votado em 2026. A relatora, deputada Tabata Amaral, enfrentou resistência de bancadas católicas e evangélicas, que alegam riscos à liberdade de expressão e culto. Embora um acordo tenha sido tentado com a Secretaria de Relações Institucionais para retirar trechos controversos, a falta de consenso final levou o líder do governo, Paulo Pimenta, a pedir a retirada do texto da pauta. O projeto visava equiparar a misoginia ao crime de racismo.",
+              "tema": "Política",
+              "titulo": "PL da Misoginia enfrenta impasse na Câmara dos Deputados"
+            },
+            {
+              "article_id": "c19e5f8fad54739c",
+              "consequencias": null,
+              "contexto": "A participação do músico gerou críticas de associações judaicas, como a Conib, devido a declarações anteriores do artista.",
+              "divergencias": null,
+              "evidence_ids": [
+                "c19e5f8fad54739c"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula/",
+              "limitacao": null,
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "A Justiça Federal do Rio de Janeiro determinou que o governo federal apresente, até 28 de dezembro, detalhes sobre a estrutura visual do show de Roger Waters na posse presidencial. A decisão atende a uma ação popular que questiona possíveis manifestações antissemitas ou uso de símbolos nazistas na apresentação. O juiz Flávio Barbosa Kamache manteve o sigilo sobre os documentos inéditos até o evento e negou o pedido para notificação policial do artista no desembarque, considerando a medida desproporcional.",
+              "tema": "Política",
+              "titulo": "Justiça exige detalhes sobre show de Roger Waters na posse de Lula"
+            },
+            {
+              "article_id": "7b20be9b9c995529",
+              "consequencias": null,
+              "contexto": "O incidente ocorreu em uma área urbana da capital paulista.",
+              "divergencias": null,
+              "evidence_ids": [
+                "7b20be9b9c995529"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/19/video-muro-desaba-no-jabaquara-zona-sul-de-sp.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Um muro desabou na tarde deste sábado (19) no bairro do Jabaquara, Zona Sul de São Paulo. Imagens registradas pela TV Globo mostram o momento em que a estrutura cede. Informações preliminares dos bombeiros indicam que o muro estava apoiado sobre uma caixa d'água. Não houve registro de vítimas até o momento da última atualização da reportagem.",
+              "tema": "Segurança",
+              "titulo": "Muro desaba no Jabaquara, Zona Sul de São Paulo"
+            },
+            {
+              "article_id": "4a53f35e5994ef6d",
+              "consequencias": null,
+              "contexto": "O governo Eisenkot tomou posse em 10 de dezembro, encerrando o mandato de Netanyahu.",
+              "divergencias": null,
+              "evidence_ids": [
+                "4a53f35e5994ef6d"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-internacional/apoiadores-de-netanyahu-protestam-contra-novo-governo-de-israel/",
+              "limitacao": null,
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "Milhares de apoiadores do ex-primeiro-ministro Benjamin Netanyahu realizaram protestos em Tel Aviv e Jerusalém contra o governo de Gadi Eisenkot. Manifestantes bloquearam vias importantes, como a rodovia Ayalon, e cercaram a residência onde estava o presidente do Parlamento, Matan Kahana. A oposição questiona a formação da nova administração, que depende de apoio de partidos árabes. Netanyahu incentivou a continuidade dos atos, enquanto o ministro da Segurança Pública, Yair Golan, acusou o ex-premiê de incitar a violência. Confrontos com a polícia resultaram em feridos.",
+              "tema": "Política",
+              "titulo": "Apoiadores de Netanyahu protestam contra novo governo de Israel"
+            },
+            {
+              "article_id": "7c454e2368b778ef",
+              "consequencias": null,
+              "contexto": "A legislação amplia restrições iniciadas em 2025 e reflete a crescente disputa tecnológica e comercial entre Washington e Pequim.",
+              "divergencias": null,
+              "evidence_ids": [
+                "7c454e2368b778ef"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Congresso dos Estados Unidos aprovou a 'Lei de Segurança de Veículos Conectados de 2026', que proíbe a importação, fabricação e venda de veículos e tecnologias automotivas vinculadas à China, Rússia, Irã e Coreia do Norte por pelo menos 15 anos. A medida, que aguarda sanção de Donald Trump, visa proteger a indústria nacional e mitigar riscos de segurança nacional, como a coleta de dados de motoristas. O governo chinês criticou a decisão, classificando-a como uma politização de questões comerciais.",
+              "tema": "Economia",
+              "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042"
+            },
+            {
+              "article_id": "231f0c25082d2626",
+              "consequencias": null,
+              "contexto": "O caso Epstein continua a gerar repercussões políticas nos EUA, com o Congresso forçando a transparência de arquivos que citam diversas figuras públicas.",
+              "divergencias": null,
+              "evidence_ids": [
+                "231f0c25082d2626"
+              ],
+              "fonte_nome": "BBC News",
+              "fonte_url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+              "limitacao": null,
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "A primeira-dama Melania Trump classificou como 'mentiras' as declarações do deputado republicano Thomas Massie, que sugeriu que Donald Trump estaria impedindo a divulgação de arquivos sobre Jeffrey Epstein para proteger a esposa. Massie alegou que haveria informações embaraçosas sobre Melania nos documentos. Em resposta, a primeira-dama exigiu uma retratação e negou qualquer vínculo com Epstein, afirmando ter apenas cruzado caminhos com ele em 2000. O Congresso americano aprovou recentemente a liberação de mais documentos relacionados ao caso, superando um veto presidencial.",
+              "tema": "Política",
+              "titulo": "Melania Trump nega alegações sobre Jeffrey Epstein"
+            }
+          ],
+          "panorama": "O cenário nacional é marcado por decisões judiciais que condenam o Estado por falhas na segurança pública e por impasses legislativos em pautas de direitos humanos. Paralelamente, o cenário internacional reflete tensões geopolíticas, com protestos em Israel e novas restrições comerciais dos Estados Unidos contra a China.",
+          "shortages": {
+            "BR": 0,
+            "MUNDO": 0
+          }
+        },
+        "catalog": [
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "19377abaf0dd3a91",
+            "published_at": "2026-12-19T21:00:00+00:00",
+            "selection_rank": 1,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "Interlocutores do presidente Lula ( PT ) afirmam que o PDT deve, de fato, ficar de fora do primeiro escalão no novo mandato do petista, apesar da aliança com o partido. Leia mais (12/19/2026 - 18h00)",
+            "title": "Desempenho nas eleições e escândalo do INSS fazem PDT perder espaço no governo",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/desempenho-nas-eleicoes-e-escandalo-do-inss-fazem-pdt-perder-espaco-no-governo.shtml"
+          },
+          {
+            "body": "Milhares de apoiadores do ex-primeiro-ministro de Israel Benjamin Netanyahu foram às ruas neste sábado (19.dez.2026) em protesto contra o governo do primeiro-ministro Gadi Eisenkot. As manifestações foram registradas em diferentes regiões do país, incluindo Tel Aviv e Jerusalém. Em Bnei Dekalim, no sul de Israel, centenas de manifestantes cercaram a casa de familiares onde estava hospedado o presidente do Knesset (Parlamento israelense), Matan Kahana. Segundo a polícia israelense, os participantes bloquearam a passagem do parlamentar e cercaram seu veículo. O ato durou cerca de 4 horas, de acordo com a imprensa local. As informações são do The Jerusalem Post e da agência de notícias EFE. [shortcode-newsletter] Em Tel Aviv, manifestantes bloquearam os 2 sentidos da rodovia Ayalon, uma das principais vias da cidade. A polícia interveio para liberar o trânsito. Seis policiais ficaram feridos durante os confrontos. O tráfego ferroviário também foi interrompido na região. Em Jerusalém, grupos de opositores bloquearam parcialmente vias de acesso à cidade. Em Maghar, no norte de Israel, manifestantes protestaram em frente à residência do parlamentar Mansour Abbas, presidente da Lista Árabe Unida. As manifestações começaram antes mesmo da posse de Eisenkot, em 10 de dezembro, que encerrou o governo de Benjamin Netanyahu. Grupos de direita questionam as articulações políticas que permitiram a formação da nova administração, com votos favoráveis e abstenções de parlamentares de partidos árabes no Knesset. Israel adota o sistema parlamentarista, no qual a permanência do governo depende de sustentação política no Legislativo. A oposição critica a dependência de Eisenkot em relação às siglas árabes para governar o país. NETANYAHU SE PRONUNCIOU Em pronunciamento transmitido por vídeo aos manifestantes em Tel Aviv, Netanyahu afirmou que a existência de Israel está em perigo e defendeu a continuidade dos protestos até a queda do atual governo, segundo o jornal israelense. O ministro da Segurança Pública, Yair Golan, acusou Netanyahu de incentivar a violência, segundo a agência EFE. Afirmou que a polícia garantirá o direito à manifestação, mas atuará contra agressões e bloqueios ilegais de vias. Eisenkot condenou o episódio envolvendo Kahana. Netanyahu, por sua vez, havia condenado os episódios de violência na 4ª feira (16.dez) e pedido aos manifestantes que respeitassem a lei, segundo a Reuters. Os atos deste sábado foram realizados uma semana depois de outra manifestação contra Eisenkot terminar com 32 pessoas presas e 5 policiais feridos em Tel Aviv.",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "4a53f35e5994ef6d",
+            "published_at": "2026-12-19T22:09:04+00:00",
+            "selection_rank": 2,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Manifestantes bloqueiam vias em Tel Aviv e Jerusalém e cercam residência do presidente do Parlamento israelense",
+            "title": "Apoiadores de Netanyahu protestam contra novo governo de Israel",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-internacional/apoiadores-de-netanyahu-protestam-contra-novo-governo-de-israel/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "2f36c8f5eb1fae5e",
+            "published_at": "2026-12-19T21:41:00+00:00",
+            "selection_rank": 3,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Gustavo Conceição da Silva, de 14 anos, foi morto a tiros em setembro de 2022 Reprodução/Redes Sociais A Justiça Federal condenou o Governo da Bahia a pagar R$ 3,6 milhões em indenizações pela morte do adolescente indígena Pataxó, Gustavo Conceição da Silva, de 14 anos, e pela omissão do estado diante de episódios de violência na Terra Indígena Comexatibá, em Prado, no extremo sul da Bahia. A decisão, divulgada pelo Ministério Público Federal (MPF) na sexta-feira (18), também considera uma tentativa de homicídio contra outros 13 indígenas durante um ataque ocorrido em 4 de setembro de 2022. Segundo o MPF, 12 homens armados invadiram o território indígena por volta das 5h e dispararam mais de 100 tiros com fuzis e espingardas calibre 12. Os agressores também utilizaram granadas de gás lacrimogêneo contra indígenas que estavam desarmados. 📲 Clique aqui e entre no grupo do WhatsApp do g1 Bahia Investigações da Polícia Federal identificaram indícios da participação de policiais militares da ativa, lotados na Companhia Independente de Policiamento Especializado da Mata Atlântica (Caema). Conforme o MPF, os agentes atuavam ilegalmente na segurança privada de um fazendeiro da região. A condenação atende a uma ação apresentada pelo MPF e pela Defensoria Pública da União (DPU). O g1 entrou em contato com a assessoria de comunicação do Governo da Bahia, mas não obteve retorno até a última atualização desta reportagem. Agora no g1 Como serão divididas as indenizações Do total de R$ 3,6 milhões, R$ 2,5 milhões serão destinados à comunidade Pataxó da Terra Indígena Comexatibá, formada por 14 aldeias, como indenização por danos morais coletivos e existenciais. O dinheiro deverá ser utilizado em projetos de assistência psicossocial, educação intercultural, segurança alimentar e proteção territorial. A aplicação dos recursos será fiscalizada pelo MPF e pela DPU. Os outros R$ 1,1 milhão serão pagos à família do adolescente morto, da seguinte forma: R$ 500 mil para a mãe da vítima; R$ 150 mil para cada um dos quatro irmãos. Os valores destinados aos irmãos menores de idade deverão permanecer em contas judiciais remuneradas até que eles completem 18 anos. A sentença também determinou a incidência da taxa Selic sobre as indenizações, a partir da fixação dos valores. Justiça reconhece histórico de violência Na decisão, a Vara Federal Cível e Criminal da Subseção Judiciária de Teixeira de Freitas considerou que o ataque de setembro de 2022 não foi um episódio isolado, mas parte de um histórico de conflitos fundiários, ameaças e violência contra indígenas no extremo sul da Bahia. A sentença cita, entre outros episódios, o chamado \"Fogo de 51\", ocorrido em maio de 1951, na aldeia Pataxó de Barra Velha. Na ocasião, um confronto envolvendo policiais militares provocou mortes, ferimentos, prisões e incêndios em moradias, além de forçar a saída de famílias indígenas da região. O documento também menciona denúncias de circulação de homens armados, atuação de milicianos e pistoleiros, ameaças contra lideranças indígenas e dificuldades de acesso a áreas utilizadas pelas comunidades para subsistência. Segundo o MPF, um documento da Fundação Nacional dos Povos Indígenas (Funai) apresentado no processo registrou 74 homicídios de indígenas na área de atuação da Coordenação Regional da Funai no Sul da Bahia, em diferentes contextos. Desse total, seis ocorreram em Prado e 13 em Porto Seguro. Omissão do estado A Justiça reconheceu a responsabilidade do governo baiano por falhas na fiscalização e na punição de agentes envolvidos em conflitos fundiários e atividades de segurança privada ilegal. De acordo com o MPF e a DPU, o poder público recebeu alertas sobre a violência na região antes do ataque de setembro de 2022, mas não adotou medidas preventivas suficientes. A decisão também considerou os indícios de participação de policiais militares que teriam utilizado treinamento tático e equipamentos de uso restrito durante a ação. A sentença destacou que a legislação proíbe policiais militares da ativa de exercerem atividades remuneradas de segurança privada. Também considerou que o fato de os agentes não estarem fardados ou em serviço oficial não afasta a responsabilidade do estado. Impactos nas comunidades indígenas A Justiça reconheceu que o ataque provocou consequências para além da família do adolescente morto, afetando as 14 aldeias da Terra Indígena Comexatibá. Conforme os depoimentos apresentados no processo, os episódios de violência passaram a interferir diretamente na rotina das comunidades. Indígenas relataram medo de circular por estradas, frequentar escolas, trabalhar nas roças e acessar praias e rios utilizados para subsistência e rituais tradicionais. Também foram registrados relatos de ameaças de morte contra lideranças e receio de utilizar cocares, pinturas corporais e vestimentas tradicionais. Para a Justiça, essas circunstâncias caracterizam danos coletivos e existenciais, por comprometerem a segurança, a liberdade de circulação e a preservação dos modos de vida das comunidades Pataxó. LEIA TAMBÉM: MPF e DPU ajuízam ação civil pública contra estado da Bahia por homicídio de adolescente indígena Força Nacional é enviada para reforçar segurança em áreas de conflitos indígenas na Bahia Povos indígenas na Bahia: com mais de 10 etnias registradas, estado tem segunda maior população recenseada do Brasil Veja mais notícias do estado no g1 Bahia. Assista aos vídeos do g1 e TV Bahia 📺",
+            "title": "Justiça condena Governo da Bahia a pagar R$ 3,6 milhões por morte de adolescente indígena de 14 anos",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/19/justica-condena-governo-da-bahia-a-pagar-indenizacoes.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "8d5517a62e97ac3a",
+            "published_at": "2026-12-19T19:21:33+00:00",
+            "selection_rank": 4,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+            "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "6c2c5d54d8c7c907",
+            "published_at": "2026-12-19T21:46:23+00:00",
+            "selection_rank": 5,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Jornadas de trabalho 6 por 1 chegam ao fim. Ao ‘Nexo’, o sociólogo Ricardo Antunes analisa os sentidos da mudança no contexto histórico do movimento trabalhista brasileiro e global A transição para o fim da escala de trabalho 6 por 1 começou a valer na quarta-feira (16), garantindo jornadas máximas de 42 horas e dois dias de repouso semanal remunerados aos trabalhadores. Para o professor de sociologia do trabalho do IFCH da Unicamp (Instituto de Filosofia e Ciências Humanas da Universidade Estadual de Campinas), a aprovação da medida é a mais importante conquista trabalhista desde a Constituição de 1988 e contrasta com uma tendência mundial de supressão de direitos e plataformização do trabalho.",
+            "title": "‘Brasil obteve vitória para o tempo de vida cotidiano’",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/entrevista/2026/12/19/fim-da-6x1-nova-escala-5x2-como-funciona-folgas-da-escala-5x2"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "2e621f57aaa2133e",
+            "published_at": "2026-12-19T22:08:57+00:00",
+            "selection_rank": 6,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+            "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "entidade da matéria solicitada não identificada",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "9b48b445ec411595",
+            "published_at": "2026-12-19T18:48:00+00:00",
+            "selection_rank": 7,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "\"Superfrango\" concorrente do peru foi desenvolvido a partir de melhoramento genético em Santa Catarina, na virada dos anos 1970 para os 1980.",
+            "title": "A incrível história do Chester, invenção natalina do Brasil",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/a-incrível-história-do-chester-invenção-natalina-do-brasil/a-80240981?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "",
+            "content_access": "corpo não identificado ou ambíguo",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "52657859fcbccf6b",
+            "published_at": "2026-12-19T21:58:37+00:00",
+            "selection_rank": 8,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "De menino solitário e apaixonado pela natureza a fenômeno nas redes sociais, Gongo transformou sua paixão mais inusitada em uma missão",
+            "title": "Aos 12 anos, ele capturou uma cobra com as próprias mãos. Hoje, ajuda Porto Rico a combater espécies invasoras",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/c3dx1x71vd2go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "A Justiça Federal do Rio de Janeiro determinou na 6ª feira (18.dez.2026) que o governo federal apresente, até 28 de dezembro, informações sobre a estrutura visual do show de Roger Waters nas festividades da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para 5 de janeiro de 2027. Eis a íntegra da decisão (PDF – 262 kB). A coordenação do evento deverá informar detalhes sobre cenários, figurinos, imagens, adereços, alegorias e projeções previstos para a apresentação. Os documentos que revelarem detalhes inéditos do espetáculo ficarão sob sigilo até o fim do show. [shortcode-newsletter] A determinação foi tomada em ação popular apresentada pelo vereador Flávio Valle (PSD-RJ), que pede a proibição de elementos que associem símbolos judaicos a imagens depreciativas ou reproduzam vestimentas e insígnias do regime nazista. O congressista municipal também pede a proibição de insultos e de afirmações que atribuam aos judeus, como coletividade, o controle de governos, da economia ou dos meios de comunicação. O juiz federal Flávio Barbosa Kamache ainda não decidiu sobre os pedidos de restrição à apresentação. O magistrado quer analisar as informações do governo antes de avaliar a necessidade de intervenção judicial. O juiz também solicitou esclarecimentos sobre eventuais itens que ainda estejam sob decisão exclusiva do artista. Nesse caso, o governo poderá informar essa circunstância e apresentar as informações de que já dispõe. A União também deverá comunicar Waters sobre a ação por meio da Coordenação da Posse Presidencial. O músico poderá prestar esclarecimentos sobre a apresentação, mas não será obrigado a fazê-lo. O magistrado, porém, rejeitou o pedido para que a Polícia Federal notificasse Waters ao desembarcar no Brasil. Segundo ele, a abordagem seria desproporcional e poderia transmitir a impressão de que há restrições à entrada do músico no país. A participação do cantor na posse provocou críticas de associações judaicas. A Conib (Confederação Israelita do Brasil) já questionou o convite e apontou declarações e manifestações anteriores de Waters que considera antissemitas.",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "c19e5f8fad54739c",
+            "published_at": "2026-12-19T21:54:42+00:00",
+            "selection_rank": 9,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Decisão dá até 28 de dezembro para União prestar esclarecimentos sobre a apresentação; ação questiona possíveis manifestações antissemitas",
+            "title": "Justiça manda governo detalhar show de Roger Waters na posse de Lula",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "18e0c7122cfc7ce9",
+            "published_at": "2026-12-19T19:19:00+00:00",
+            "selection_rank": 10,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "The survivors, who are being taken to Colombia, could offer rare firsthand accounts of Trump’s deadly boat strike campaign.",
+            "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mercado",
+            "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+            "id": "b9c3bd446856a728",
+            "published_at": "2026-12-19T21:06:00+00:00",
+            "selection_rank": 11,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O governo de Luiz Inácio Lula da Silva (PT) publicou neste sábado (19) uma medida provisória instituindo o regime jurídico para executar o acordo entre a União e o governo do Distrito Federal para salvar o BRB (Banco de Brasília), após o rombo provocado por operações fraudulentas com o Banco Master , de Daniel Vorcaro. Leia mais (12/19/2026 - 18h06)",
+            "title": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Economia",
+            "feed_url": "https://g1.globo.com/rss/g1/economia/",
+            "id": "7c454e2368b778ef",
+            "published_at": "2026-12-19T06:00:00+00:00",
+            "selection_rank": 12,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "BYD celebra a produção de 1 milhão de unidades do Dolphin na China. Divulgação / BYD A Câmara dos Representantes dos Estados Unidos deu na quinta-feira (17) a aprovação final a uma legislação que proíbe a importação de automóveis chineses por um período de ao menos 15 anos. Pouco antes, a medida havia sido aprovada pelo Senado americano. A lei, que recebeu amplo apoio entre republicanos e democratas, barra a importação, a fabricação e a venda de veículos, bem como de determinados softwares e hardwares automotivos, vinculados à China, Rússia, Irã ou Coreia do Norte. ✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp O foco da proposta, no entanto, seria a indústria automobilística chinesa, que começou a rivalizar com a dos Estados Unidos. As montadoras chinesas têm obtido sucesso notável no setor de veículos elétricos, produzindo modelos relativamente acessíveis que ganharam espaço em mercados ao redor do mundo. Você usa pouco o carro? Veja quanto paga por cada saída da garagem Em janeiro de 2025, o governo do então presidente Joe Biden finalizou uma norma que restringia a venda e a importação de veículos e de determinadas tecnologias automotivas ligadas à China e à Rússia, sob a justificativa de preocupações com a segurança nacional. A nova legislação formaliza e amplia essas restrições, ao estendê-las também ao Irã e à Coreia do Norte. A aprovação da lei é vista como uma vitória significativa para as montadoras e os sindicatos americanos, além de, segundo os defensores da medida, também reforçar a segurança nacional. O projeto, intitulado Lei de Segurança de Veículos Conectados de 2026, foi encaminhado para a sanção do presidente Donald Trump. Os promotores da legislação a consideram uma medida defensiva, que dá às empresas americanas tempo para recuperar terreno na competição contra as montadoras chinesas, em meio a preocupações de que estas últimas possam obter uma vantagem injusta por meio de subsídios governamentais. Os apoiadores argumentam, ainda, que a conquista de uma parcela significativa do mercado automotivo dos EUA, o local mais lucrativo do mundo para a venda de veículos, por parte de empresas chinesas representaria um risco à segurança nacional, uma vez que esses automóveis poderiam coletar dados de motoristas americanos. Em outubro, a chinesa Geely anunciou sua chegada ao mercado Canadense. Divulgação / Geely Recado a Pequim após escândalo da Nvidia A legislação, que recebeu críticas de alguns ambientalistas, também foi impulsionada pelo forte desejo, em Washington, de enviar um recado claro à China, após o escândalo envolvendo a gigante da tecnologia Nvidia e o desvio de chips semicondutores para a China, que se tornaram alvo de investigações em comitês do Congresso americano. Críticos do projeto de lei ressaltam que ele impedirá a chegada de veículos elétricos de baixo custo e alta qualidade, em um momento em que empresas americanas estão atrás no lançamento de modelos de veículos elétricos. Automóveis importados da China já estão, na prática, impedidos de serem vendidos nos Estados Unidos devido às pesadas tarifas impostas pelo governo Trump. Contudo, legisladores de Michigan e de outros estados com forte presença da indústria automotiva descreveram a possível chegada de veículos chineses como uma ameaça existencial. \"Este é um dia histórico para os trabalhadores do setor automotivo americano e para o futuro da nossa indústria automobilística nacional\", afirmou a congressista democrata americana Debbie Dingell, do estado de Michigan. \"Demos um passo fundamental para garantir que a próxima geração de veículos seja fabricada aqui, nos Estados Unidos, por trabalhadores americanos\", acrescentou. \"Temos as melhores montadoras do mundo, e os trabalhadores americanos do setor automotivo podem competir com qualquer um no cenário global, desde que tenhamos condições de concorrência justas.\" Senadora norte-americana pelo estado de Michigan, Elissa Slotkin diz que indústria automotiva dos EUA tem de aproveitar a oportunidade. REUTERS / Nathan Howard \"Nossa indústria automobilística recebeu uma grande responsabilidade com esta legislação, e eles não podem desperdiçar essa oportunidade\", afirmou a senadora por Michigan, Elissa Slotkin, uma das patrocinadoras democratas do projeto. Shawn Fain, presidente do sindicato trabalhista United Auto Workers, declarou que a organização \"trabalhou durante meses para garantir que este projeto de lei não apenas proteja os trabalhadores americanos, mas também prepare o terreno para uma indústria automotiva que atenda aos interesses da classe trabalhadora\". Craig Singleton, pesquisador sênior da Foundation for Defense of Democracies, de Washington, avaliou que o Congresso agiu antes que a tecnologia automotiva chinesa pudesse se consolidar nos EUA. Afinal, \"é muito mais fácil prevenir uma dependência perigosa do que desmantelá-la\", afirmou. China critica \"politização\" de questões comerciais Antes da aprovação final da medida na Câmara, o Ministério do Exterior chinês declarou que as autoridades do país \"acompanhariam de perto os desdobramentos e tomariam medidas para salvaguardar, de forma resoluta, os direitos e interesses legítimos e legais das empresas chinesas\". \"A China insta os Estados Unidos a respeitarem os princípios da economia de mercado\" e a pararem de \"politizar ou transformar questões comerciais em armas\", disse o porta-voz do Ministério Guo Jiakun nesta quinta-feira. O projeto de lei já havia sido aprovado pela Câmara na semana passada, antes de passar pelo Senado, onde sofreu algumas alterações. O senador republicano Bernie Moreno, de Ohio, afirmou que o projeto foi modificado para aumentar o limite de participação que entidades chinesas podem deter em ativos nos EUA para se qualificarem a uma isenção. A nova lei estabelece que, até 1º de janeiro de 2030, as montadoras não poderão ter mais de 20% de participação, o que representa um aumento de cinco pontos percentuais em relação ao patamar original. A mudança ajuda a proteg",
+            "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "42197b295478c68e",
+            "published_at": "2026-12-19T21:38:48+00:00",
+            "selection_rank": 13,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "O cientista e climatologista Carlos Nobre indica 11 livros, divididos em cinco temas, para compreender a ciência climática, desde os fundamentos científicos até a busca de soluções para a crise do clima Ciência do clima: fundamentos e divulgação científica   Obras que explicam, de forma didática ou concisa, como funciona o sistema climático e por que o aquecimento global é causado pelas atividades humanas   What We Know about Climate Change Kerry Emanuel (The MIT Press, reed. 2018)   COMPRAR*   Apresenta uma síntese concisa das evidências científicas sobre as mudanças climáticas, explicando o papel das atividades humanas, o funcionamento do sistema climático e as principais consequências do aquecimento global.   The Physics of Climate Change Lawrence M. Krauss (Post Hill Press, 2021)   COMPRAR*   Apresenta, em linguagem acessível ao público leigo, os fundamentos físicos das mudanças climáticas e a evolução histórica da ciência do clima até os modelos atuais. Reúne as evidências empíricas que sustentam as projeções, separando o que está bem estabelecido do que é mais especulativo, com apoio de diagramas e ilustrações.   Introduction to Modern Climate Change Andrew E. Dessler (Cambridge University Press, 2021)   COMPRAR*   Apresenta uma introdução abrangente e didática à ciência das mudanças climáticas, explicando o balanço energético da Terra, o efeito estufa, o ciclo do carbono, os mecanismos de retroalimentação, a sensibilidade climática e as projeções futuras. Também aborda impactos, economia e políticas climáticas.   História da ciência e desinformação   Obras que contam como o conhecimento sobre o clima foi construído e como interesses organizados trabalharam para desacreditá-lo   The Discovery of Global Warming Spencer R. Weart (Harvard University Press, 2008)   COMPRAR*   Reconstrói a história da descoberta científica do aquecimento global, mostrando como diferentes campos da ciência contribuíram para compreender o clima terrestre, identificar a influência humana e consolidar o conhecimento sobre as mudanças climáticas.   Mercadores da dúvida Naomi Oreskes e Erik M. Conway (trad. Fernando Santos, Quina Editora, 2025)   COMPRAR*   Investiga como determinados grupos e interesses econômicos organizaram estratégias para questionar e desacreditar evidências científicas em temas ambientais e de saúde pública, incluindo as mudanças climáticas.   Alerta e engajamento público   Obras voltadas a um público amplo, que combinam evidências científicas com chamado à ação política, econômica e comportamental   Uma verdade inconveniente Al Gore (trad. Isa Mara Lando, Manole, 2006)   COMPRAR*   Apresenta as evidências científicas do aquecimento global e seus impactos sobre os sistemas naturais e as sociedades humanas, relacionando mudanças climáticas a eventos extremos, derretimento de geleiras, elevação do nível do mar e perda de biodiversidade. Também discute a responsabilidade humana pela crise climática e as possibilidades de enfrentamento por meio de mudanças políticas, econômicas e comportamentais.   O livro do clima Greta Thunberg (trad. Claudio Alves Marcondes, Companhia das Letras, 2023)   COMPRAR*   Reúne contribuições de cientistas, pesquisadores, lideranças indígenas, jornalistas e especialistas de diferentes áreas para apresentar as múltiplas dimensões da crise climática. Aborda ciência do clima, biodiversidade, pontos de não retorno, impactos sociais, desigualdades, economia e possíveis caminhos para a transformação.   Soluções, tecnologia e economia   Obras centradas em como reduzir as emissões e promover a transição para uma economia de baixo carbono   Como evitar um desastre climático Bill Gates (trad. Cássio de Arantes Leite, Companhia das Letras, 2021)   COMPRAR*   “Discute os principais desafios para reduzir as emissões globais de gases de efeito estufa, apresentando soluções tecnológicas, energéticas, industriais e econômicas para alcançar a descarbonização.”   Climate Change and the Road to Net-Zero Mathew Hampshire-Waugh (Crowstone Publishing, 2021)   COMPRAR*   Examina a ciência, a tecnologia, a economia e a política das mudanças climáticas, com uma história da energia e da civilização, a avaliação dos danos econômicos e sociais da inação e uma análise das soluções disponíveis, da mitigação à engenharia climática. Defende que uma transição rápida para o net-zero, em cerca de duas décadas, tende a ser mais barata, limpa e segura do que permanecer dependente de combustíveis fósseis.   Ecologia e impactos sobre ecossistemas   Obra acadêmica especializada, que aprofunda os efeitos do clima sobre um bioma específico, de especial interesse para o contexto amazônico   Tropical Rainforest Responses to Climatic Change Org. Mark B. Bush, John R. Flenley e William D. Gosling (Springer, 2013)   COMPRAR*   Analisa como a ecologia das florestas tropicais é alterada por mudanças climáticas passadas e futuras. Cobre a paleoecologia da Amazônia, dos Andes, da América Central, da África e do Sudeste Asiático, além de fogo, ciclagem de nutrientes, hidrologia, modelagem e conservação sob a perspectiva climática.   Critical Transitions in Nature and Society Marten Scheffer (sem tradução no Brasil, Princeton University Press, 2009)   COMPRAR*   Analisa as transições críticas que podem ocorrer em sistemas complexos quando mudanças graduais nas condições ambientais ou sociais levam à ultrapassagem de determinados limiares, provocando alterações abruptas no funcionamento do sistema. Aborda fundamentos da teoria dos sistemas dinâmicos, mecanismos de estabilidade e instabilidade, pontos de inflexão (tipping points) e mudanças entre estados alternativos. Apresenta exemplos de lagos, oceanos, ecossistemas terrestres, clima, evolução e sociedades humanas, discutindo também possibilidades de antecipação e prevenção de transições indesejáveis.   Este texto faz parte da cobertura especial Nobre Legado, realizada com apoio do Instituto Arapyaú, do Instituto Clima e Sociedade e do Instituto Itaúsa.Apoio",
+            "title": "11 livros para compreender a ciência climática",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/estante-favoritos/2026/12/19/livro-sobre-clima-mudanca-climatica-carlos-nobre"
+          },
+          {
+            "body": "First Lady Melania Trump said a US lawmaker who has long criticised the president was spreading \"lies\" after he speculated that Donald Trump did not want the release of additional files on Jeffrey Epstein in order to protect his wife. Thomas Massie, a Kentucky Republican, had said Donald Trump was resisting allowing files relating to the late sex offender to become public because they contained embarrassing information about the first lady. \"Your accusations and innuendo are lies,\" she wrote in a rare social media post, addressing Massie directly. This week, both chambers of Congress overrode a veto from the president to force the justice department to release more files related to Epstein. \"My statement regarding this issue has been public for months. Read it. Learn to tell the truth,\" Melania Trump's post went on to say. \"You have millions of pages at your disposal. Quote a single passage that proves your point about me if you actually stand behind your baseless lies.\" She asked Massie to \"correct the record\" and apologise. The BBC contacted the White House for comment. Massie, who is leaving Congress in January, made the comments while he was speaking on American comedian Theo Von's podcast this week. \"I think there's something really embarrassing to Melania in there, and Trump doesn't want that out,\" he said. When Von asked him to explain, he suggested that Melania Trump \"worked for some of these people\" connected to Epstein. The BBC contacted Massie for further comment. This video can not be played Why Congress overriding Trump’s veto on Epstein files bill is a rebuke of the president The Kentucky congressman sponsored the bill that Congress overwhelmingly backed and Trump vetoed this week; it forces the release of Epstein-related documents. The president vetoed the bill just before it would have become law and argued that the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\". The day after he vetoed it, both chambers of Congress voted to override his veto in a rare moment of bipartisan consensus on Capitol Hill. This video can not be played Watch Melania Trump's full statement on Jeffrey Epstein These are not the first comments Melania Trump has made about speculation over her purported ties to Epstein. In April, in a surprise announcement, Melania Trump gave prepared remarks denying any connection to Epstein . She told reporters at the White House that any claims linking the two \"need to end today.\" The first lady called for congressional hearings for survivors of Epstein's sex trafficking and denied online rumours that Epstein introduced her to her husband, calling them \"mean-spirited attempts to defame my reputation\". Melania Trump said she had not been a victim of Epstein, with whom she only briefly \"crossed paths\" in 2000. A photo taken in 2000 shows Donald Trump with his then-girlfriend and future wife Melania Knauss, standing beside Jeffrey Epstein and Ghislaine Maxwell at the Mar-a-Lago club While Donald Trump has acknowledged that he knew Epstein for a time, he later claimed he expelled him from his Mar-a-Lago club in Palm Beach, Florida for being a \"creep\". Donald Trump is one of numerous high-profile figures whose names appear in the files that were released in late 2025. Simply appearing in the files does not indicate any wrongdoing. Melania Trump denies ties to Jeffrey Epstein and urges hearing for survivors Melania Trump threatens to sue Hunter Biden for $1bn over Epstein claim Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "231f0c25082d2626",
+            "published_at": "2026-12-19T20:38:17+00:00",
+            "selection_rank": 14,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+            "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "750be923bf86bb0b",
+            "published_at": "2026-12-19T18:53:00+00:00",
+            "selection_rank": 15,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), revisou mais 40 penas, referentes às mudanças da Lei da Dosimetria , impostas aos condenados do 8 de Janeiro por crimes contra o Estado democrático de Direito. Com isso, até o momento foram 107 casos reanalisados. Leia mais (12/19/2026 - 15h53)",
+            "title": "Moraes reduz penas de Fátima de Tubarão e mais de 40 condenados pelo 8 de Janeiro no STF",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "dccef439456cb690",
+            "published_at": "2026-12-19T05:00:40+00:00",
+            "selection_rank": 16,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Burnham’s decision not to explain how he will pay for his 10-year plan until next autumn risks creating uncertainty over the outlook for fiscal policy",
+            "title": "Speculation over further UK tax rises could deter investment, warn economists",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "5960c9a21a922578",
+            "published_at": "2026-12-19T03:00:00+00:00",
+            "selection_rank": 17,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "A equiparação entre racismo e misoginia O projeto de lei que criminaliza a mosoginia está em um impasse na Câmara dos Deputados. Depois de meses tentando chegar a um texto de consenso, a deputada Tabata Amaral (PSB-SP), relatora da proposta, recebeu a confirmação na quarta-feira (16) que o texto não seria votado em 2026. 🔎 A misoginia consiste em atos de discriminação contra a mulher, incluindo violência, a negação de sua igualdade de direitos ou ofensa à sua dignidade, em razão da condição de mulher. O projeto prevê pena de 2 a 5 anos de prisão para injúria “por condição de mulher”, pena fixada para injúria racial. O novo adiamento veio depois de Tabata tentar chegar a um acordo e incorporar mudanças no projeto para que o texto pudesse ser analisado no plenário. As mudanças, no entanto, levaram a um impasse na própria base governista. Os problemas começaram antes. Inicialmente, o acordo para votar a criminalização da misoginia foi fechado durante o período eleitoral. A ideia era votar o texto após o segundo turno. O pós-eleição, no entanto, trouxe mais exigências. Ao g1, Tabata Amaral afirma que os líderes da Câmara pediram que para que a proposta fosse colocada em votação quando houvesse um texto de consenso, com o qual as bancadas católicas a evangélicas pudessem concordar. \"O que eu queria era votar o texto do Senado, mas os líderes exigiram que eu fizesse um acordo. Por quê? E aí, quando eu consigo um acordo, não querem o acordo\", diz Tabata. \"Por que de tudo que estava na pauta, por que se exigiu que a pauta das mulheres fosse consensual? Foram criando barreiras. É assim que tratam as mulheres\", afirmou a deputada. A criminalização da misoginia foi aprovada no Senado Federal em março deste ano. A urgência para votar o texto na Câmara teve 293 votos a favor em julho. Ainda assim, a votação não foi feita. A criminalização da misoginia é apoiada por entidades de direitos das mulheres e de justiça. Tarcisio Bonfim, promotor de Justiça e presidente da Associação Nacional dos Membros do Ministério Público (Conamp), afirma que tornar a misoginia um crime específico ajuda a evitar que a violência contra a mulher chegue em seu extremo, como o feminicídio. \"Ele preenche uma lacuna de proteção e permite que as condutas sejam identificadas e responsabilizadas com precisão. Também ajuda a produzir dados confiáveis, essenciais para políticas públicas\", afirma Bonfim. \"É uma resposta proporcional à gravidade da violência de gênero.\" Cartazes denunciavam machismo e misoginia durante protesto em Campinas Arquivo pessoal Resistência dos católicos e evangélicos Um dos argumentos para os líderes da Câmara quererem um texto de \"consenso\" sobre a misoginia foi a resistência de parlamentares representantes de grupos católicos e evangélicos. Para essas bancadas, a preocupação é com uma suposta insegurança jurídica. Para esses parlamentares, falas de cunho religioso podem ser interpretadas como misóginas e levar a punições contra representantes de igrejas. Deputados citam, além da liberdade de culto, a liberdade de expressão para se oporem à criminalização da misoginia. Deputados do bloco resistiam à votação do primeiro texto de Tabata, que deixava claro que discursos misóginos, ainda que em contexto religioso, deveriam ser responsabilizados pela lei. Para Bonfim, o Supremo Tribunal Federal (STF) já tem o entendimento de que a liberdade religiosa será preservada \"desde que não se converta em discurso de ódio\". \"O projeto, da forma como está proposto, não busca atingir a fé de ninguém e nem a pregação religiosa. O que se pretende punir é o discurso de ódio e a incitação à violência e à discriminação contra as mulheres\", diz o promotor de Justiça. Para tentar levar a criminalização da misoginia adiante, Tabata realizou mudanças no texto aprovado no Senado e tentou chegar a um acordo com as bancadas religiosas e com o governo que ainda respeitasse a ideia da proposta. Para chegar a esse texto, no entanto, muitas mudanças foram realizadas, como a retirada da equiparação da misoginia com o racismo. Assim como é a homofobia, a equiparação com o racismo dá ao crime a dimensão de uma forma grave de discriminação, é o que seria a \"negação da dignidade e da humanidade de grupos vulneráveis\", segundo o presidente da Conamp. As mudanças foram feitas na tentativa de votar o texto, em uma negociação de Tabata e o governo Lula com os parlamentares que têm resistência ao projeto. Mas uma das mudanças levou o líder do governo na Câmara, Paulo Pimenta (PT-RS), a pedir para o texto não ser votado nesses últimos dias de trabalho da Câmara em 2026. Impasse na base governista Tabata afirma que a mudança no trecho sobre liberdade de crença e culto foi realizada em conjunto com a Secretaria de Relações Institucionais (SRI) da Presidência da República. Como o g1 mostrou, para tentar um acordo, a relatora retirou o parágrafo que indicava que falas religiosas podem ser responsabilizadas se forem misóginas em uma versão do texto. Ao mesmo tempo, Pimenta diz que foi avisado pela própria SRI que não manteria o acordo com nova redação, com a proteção a liberdades de expressão, culto e crença e sem responsabilização indicada de forma clara no artigo. Por esse motivo, ele pediu ao presidente da Câmara, Hugo Motta (Republicanos-PB), para retirar o texto de pauta. Tabata reconhece que não havia um acordo para manter no texto a expressão \"liberdade de expressão\", mas reforça que o restante do texto foi construído em acordo. \"O texto foi construído com a SRI – a retirada do trecho sobre a responsabilização foi feita com a SRI, foi decisão conjunta com o governo. E isso não estava criando exceção nenhuma, se fosse assim, não teria concordado\", disse a parlamentar. O g1 questionou a SRI, mas não obteve retorno até a publicação desta reportagem. As mudanças feitas por Tabata, na tentativa de que a criminalização da misoginia fosse votada, levou a um texto visto como insuficiente por parte dos governistas. A análise foi de que a parlamentar fez o",
+            "title": "PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/19/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "549c63d6508df97e",
+            "published_at": "2026-12-19T20:04:12+00:00",
+            "selection_rank": 18,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+            "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "2fd7e290f8f0e7a1",
+            "published_at": "2026-12-19T22:23:30+00:00",
+            "selection_rank": 19,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Medida estabelece regras para transferência de depósitos judiciais e execução do acordo homologado por Luiz Fux no STF",
+            "title": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "6cf134d7f3d8a270",
+            "published_at": "2026-12-19T18:43:00+00:00",
+            "selection_rank": 20,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
+            "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "5ae21d97b69fb6b2",
+            "published_at": "2026-12-19T21:14:33+00:00",
+            "selection_rank": 21,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Eleições municipais de 2028 e a presidencial de 2030 serão decisivas para compreender a reconfiguração do lulismo e do bolsonarismo no país “O eleitor já não escolhe quem representa suas ideias, mas quem representa o oposto daquilo que odeia”, comentou comigo um político brasileiro durante minha recente visita ao país. Sou peruano, e esta é a oitava viagem de um percurso por diferentes países para compreender o futuro da democracia e dos partidos políticos. O Brasil é particularmente relevante: além de ser nosso vizinho, é a maior economia da América Latina e uma das democracias mais influentes do mundo. Nas últimas quatro décadas, o Brasil atravessou diferentes ciclos políticos. O primeiro foi o da reconstrução democrática após 21 anos de ditadura, com a Constituição de 1988 e a estabilização econômica durante o governo de Fernando Henrique Cardoso. O segundo, marcado pela ascensão do PT, com Lula da Silva e Dilma Rousseff, combinou crescimento econômico, inclusão social e protagonismo internacional. O terceiro teve início com as manifestações de 2013, a crise econômica, os escândalos de corrupção e o impeachment de Dilma em 2016. Seguiu-se um período de efervescência política. A vitória de Jair Bolsonaro em 2018 inaugurou um quarto ciclo, marcado pela ascensão de uma direita conservadora, pela deterioração democrática e pela polarização. O retorno de Lula ao poder, a condenação de Bolsonaro e a vitória do atual presidente sobre Flávio Bolsonaro suscitam uma pergunta: estamos chegando ao fim da era do lulismo e do bolsonarismo? Em São Paulo e Brasília, conversei com parlamentares, dirigentes partidários, ex-autoridades, estrategistas políticos e lideranças da sociedade civil de diferentes orientações ideológicas. Sob a perspectiva de um observador estrangeiro, estas são as cinco tendências que mais me chamaram a atenção. Uma primavera de empreendedorismo político A crise que culminou no impeachment de Dilma costuma ser interpretada como o prelúdio do bolsonarismo. Foi também o catalisador de uma onda de empreendedorismo político e cívico: empresários, profissionais, empreendedores sociais e jovens que tradicionalmente evitavam a política decidiram se envolver. Resistir às ameaças autoritárias não resolve, por si só, os problemas de representação, governabilidade e confiança que contribuíram para sua ascensão Embora hoje sejam organizações conhecidas e consolidadas para o público brasileiro, partidos como o Novo e a Rede Sustentabilidade, assim como um ecossistema de inovação democrática, representam, sob uma perspectiva histórica mais ampla, inovações relativamente recentes: o RenovaBR, que forma lideranças políticas; o Legisla Brasil, que profissionaliza a atuação parlamentar; o Pacto pela Democracia, que articula organizações em defesa da democracia; e o Livres, um think tank ativista que promove o liberalismo social. Seu surgimento ou expansão foi uma resposta aos problemas percebidos na democracia e na representação política. Uma geração levou para a política competências e recursos do empreendedorismo empresarial e social. No entanto, enquanto diversas iniciativas cívicas se consolidaram, o Novo e a Rede perderam fôlego, enfrentaram disputas internas e vivenciaram tensões entre seus ideais e as dinâmicas do poder. Empreender na política é possível, mas construir organizações partidárias sustentáveis exige muito mais do que talento, recursos e boas intenções. O centrão e o paradoxo dos dois centros Enquanto o mundo observa o confronto entre Lula e Bolsonaro, boa parte do poder político brasileiro reside num terceiro espaço, muito menos visível internacionalmente: o chamado centrão. Não se trata necessariamente de um centro ideológico, mas de um conjunto de partidos, como o PSD, o MDB e o União Brasil, caracterizados pelo pragmatismo, pela capilaridade territorial e pela capacidade de negociação com governos de diferentes orientações políticas. O caso mais emblemático é o do PSD, liderado por Gilberto Kassab. Fundado em 2011, sem jamais ter conquistado a Presidência da República, o partido construiu uma ampla máquina política, com cerca de 1.000 prefeitos e uma das maiores bancadas do Congresso Nacional. Sua expansão coincide com o crescente poder orçamentário do Legislativo por meio das emendas parlamentares, mecanismos que permitem aos congressistas direcionar recursos públicos para projetos específicos, mas que geram riscos de clientelismo e fragmentação dos investimentos públicos. O Brasil vive, assim, o paradoxo dos dois centros: enquanto o centro ideológico, que busca construir alternativas moderadas e programáticas, perde espaço diante da polarização, o centro pragmático, que negocia com ambos os polos, acumula poder territorial, parlamentar e orçamentário. Um centro perde protagonismo na disputa presidencial; o outro ganha poder na disputa pela governabilidade. A polarização como identidade O Brasil apresenta níveis particularmente elevados de polarização política, segundo o V-Dem Institute, figurando entre os cinco países mais polarizados do mundo. O mais preocupante é a forma como as divergências políticas têm permeado as relações familiares, profissionais e sociais. Um dos meus entrevistados descreveu esse fenômeno como uma “binarização” da política: uma lógica de zeros e uns, na qual desaparecem as nuances e a possibilidade de concordar, ainda que parcialmente, com quem pensa diferente. O lulismo e o bolsonarismo desenvolveram uma espécie de dependência mútua. Cada um encontra na existência do outro uma fonte de mobilização, identidade e coesão eleitoral. O adversário torna-se um de seus principais ativos políticos. Há, contudo, uma diferença organizacional. Enquanto o lulismo está historicamente vinculado ao PT, o bolsonarismo constitui um movimento político em si mesmo, capaz de migrar entre partidos e utilizá-los como veículos eleitorais. Bolsonaro conquistou a Presidência em 2018 pelo PSL e, posteriormente, filiou-se ao PL, transformando sua identidade e dimensão elei",
+            "title": "5 tendências da democracia brasileira, segundo um observador",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/ensaio/2026/12/19/brasil-democracia-eleicao-lula-bolsonaro-politica"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "863b5ae581e82e8f",
+            "published_at": "2026-12-19T19:12:38+00:00",
+            "selection_rank": 22,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+            "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mercado",
+            "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+            "id": "3dbf05ba333a5480",
+            "published_at": "2026-12-19T18:38:00+00:00",
+            "selection_rank": 23,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Ministério da Fazenda fechou uma proposta para adiar o início da reforma tributária por dois meses. O acordo deve ser levado ao STF (Supremo Tribunal Federal) na segunda-feira (21). Leia mais (12/19/2026 - 15h38)",
+            "title": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
+            "topics": [
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "296ebe62e34b80e7",
+            "published_at": "2026-12-19T03:25:47+00:00",
+            "selection_rank": 24,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+            "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "3446352319f8aa2e",
+            "published_at": "2026-12-19T22:17:36+00:00",
+            "selection_rank": 25,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Muro na praia do Pontal de Maracaípe após reconstrução Reprodução/TV Globo A Justiça Federal determinou que o proprietário retire, no prazo de 15 dias, um muro construído no Pontal de Maracaípe, em Ipojuca, no Grande Recife, que dificulta o acesso à praia. A sentença da 35ª Vara Federal concluiu que o muro \"causa dano ambiental comprovado e deve ser removido em toda a sua extensão\". A disputa sobre o destino da estrutura se arrasta desde 2023. Na sexta-feira (18), o juiz federal Rodrigo Vasconcelos Coelho de Araújo expediu a sentença que analisou o mérito da ação civil pública movida pelo Ministério Público Federal (MPF). ✅ Receba no WhatsApp as notícias do g1 PE O mesmo juiz já havia dado uma decisão liminar determinando a retirada do muro em maio deste ano. No entanto, em outubro, a determinação foi suspensa pela 7ª Turma do Tribunal Regional Federal da 5ª Região (TRF-5), até que o juiz desse a sentença final sobre o caso. Na sentença, o juiz afirma que o muro foi construído com 570,8 metros de extensão, mais que o dobro dos 250 metros que haviam sido autorizados pela Agência Estadual do Meio Ambiente (CPRH). O empresário ainda pode recorrer da sentença. A defesa dele foi procurada, mas não se manifestou até a última atualização desta reportagem. Agora no g1 A decisão também é embasada em uma perícia contratada pela Justiça Federal que demonstrou que: cerca de 136 metros do muro atingem diretamente áreas de desova de tartarugas marinhas; os sacos de ráfia usados na estrutura estão se rasgando e liberando fios e fragmentos plásticos no estuário e no mar; o muro avançou sobre a faixa de praia que deveria ser de uso comum da população; na maré alta, não resta praia para os transeuntes, que são forçados a circular dentro d'água; há risco de tombamento dos troncos. O juiz também rejeitou argumentos do réu, o empresário João Vita Fragoso de Medeiros, como o de que só um trecho de 250 metros do muro seria para contenção e que o restante seria simples cercamento. Na sentença, ele afirma que o laudo mostrou que não há diferença na estrutura e que ela impede ou reduz a ação marinha no terreno e, portanto, funciona como estrutura de contenção. O juiz determinou, ainda, que o empresário retire o muro, troncos, sacos de ráfia, manta geotêxtil, arames e demais componentes, por meio manual e sem uso de máquinas, e dê a devida destinação aos resíduos. Juiz aponta \"omissão\" O magistrado também decidiu que, se o empresário não cumprir a remoção no prazo, a CPRH e o Instituto Brasileiro do Meio Ambiente (Ibama) podem fazer a retirada da estrutura e, depois, pedir o ressarcimento ao empresário. Na sentença, o magistrado declarou que, durante cinco meses entre junho e outubro, quando o TRF-5 suspendeu a retirada do muro, \"o Ibama e a CPRH estavam autorizados a agir e não o fizeram\". Ele considerou que essa atitude foi uma \"omissão\" que \"demanda apuração dos órgãos competentes\". João Fragoso também foi condenado a recuperar a área degradada. Ele terá 60 dias após a remoção do muro para apresentar um plano de trabalho à CPRH, que deve definir o melhor cronograma para sua execução. O g1 tenta contato com a CPRH e o Ibama. João Fragoso, advogado, agropecuarista e empresário, é o dono do terreno onde um muro foi construído no Pontal de Maracaípe, em Ipojuca, em Pernambuco. Reprodução/TV Globo Relembre o caso O muro de 576 metros, feito de troncos de coqueiros, foi erguido em maio de 2023 pelo empresário João Vita Fragoso de Medeiros, proprietário de um terreno localizado em frente à praia do Pontal de Maracaípe. No local, a família Fragoso tem a propriedade de um terreno de mais de dez hectares, desde 1970. A estrutura de contenção foi construída com troncos de coqueiro firmados no chão com sacos de ráfia com areia. O muro fica no Pontal de Maracaípe, área turística onde as águas do Rio Maracaípe se encontram com o Oceano Atlântico, vizinha à praia de Porto de Galinhas, no município de Ipojuca, no Litoral Sul do estado. Comerciantes, moradores e turistas denunciaram que a estrutura dificultava o acesso à praia, mas a construção do muro havia sido autorizada pela Agência Estadual de Meio Ambiente sob o argumento de preservação ambiental do local. Em maio de 2024, a CPRH disse que a barreira causava danos ambientais e ordenou que o proprietário do terreno derrubasse a estrutura em até 30 dias. Às vésperas do fim do prazo dado pelo órgão, a família Fragoso conseguiu na Justiça uma liminar proibindo o governo de adotar qualquer medida para remover a estrutura. A decisão foi derrubada em outubro. No dia 6 de junho de 2024, a juíza Nahiane Ramalho de Mattos, do TJPE, proibiu a demolição, afirmando que a CPRH não deixou claro como os donos do terreno haviam descumprido a autorização. No mesmo mês foi divulgado um relatório do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) apontava que o muro estava provocando erosão costeira e que tinha 576 metros, mais que o dobro do tamanho autorizado pela CPRH. Ainda segundo o Ibama, os sacos de ráfia utilizados na estrutura estão se desfazendo em detritos e poluindo a área de praia. A CPRH iniciou a demolição em janeiro de 2025, mas o proprietário reconstruiu o trecho removido horas após início da demolição. Desde então, o caso aguardava novo parecer da Justiça. Em outubro de 2025, uma nova perícia solicitada pela Justiça Federal confirmou danos ambientais decorrentes da contenção. Segundo o laudo, a estrutura causa danos à vegetação, à fauna marinha, intensifica a erosão costeira e restringe o acesso à praia. Em maio de 2026, a 35ª Vara Federal determinou, novamente, a derrubada da estrutura, dando um prazo de 15 dias para o proprietário do terreno fazer a remoção. A defesa recorreu ao Tribunal Regional Federal (TRF-5), que atende parcialmente o pedido e suspendeu a demolição do muro até a sentença. Muro construído no Pontal de Maracaípe, no Litoral Sul de Pernambuco Reprodução/TV Globo VÍDEOS: mais vistos de Pernambuco nos últimos 7 dias",
+            "title": "Justiça Federal condena empresário a demolir muro que restringe acesso ao Pontal de Maracaípe em 15 dias",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/19/justica-federal-condena-empresario-a-demolir-muro-que-restringe-acesso-ao-pontal-de-maracaipe.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "5128542510a4f2b7",
+            "published_at": "2026-12-19T14:25:15+00:00",
+            "selection_rank": 26,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+            "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "e7dd25ed5c69898d",
+            "published_at": "2026-12-19T22:13:22+00:00",
+            "selection_rank": 27,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Orgão de São Paulo pede detalhes sobre superlotação, atendimento médico e critérios para cancelar shows; evento está mantido",
+            "title": "MP-SP dá 3 dias para prefeitura explicar segurança na festa de Ano Novo",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-justica/mp-sp-da-3-dias-para-prefeitura-explicar-seguranca-na-festa-de-ano-novo/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "9d337a1005a6c593",
+            "published_at": "2026-12-19T03:00:00+00:00",
+            "selection_rank": 28,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Ukrainian civilians are struggling to survive in a no man’s land swarming with drones. But robots can save humans as well as kill them.",
+            "title": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "4e6e2c2d0d1459e2",
+            "published_at": "2026-12-19T10:40:03+00:00",
+            "selection_rank": 29,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Em entrevista à BBC News Brasil, o escritor fala sobre nostalgia, vício em celular, luto e o cuidado com os pais idosos",
+            "title": "Fabrício Carpinejar: 'Há pessoas mais casadas com o celular do que com o outro, sentem mais a perda dele do que o fim do relacionamento'",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/ck9q8p49zlwxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "2273891245ab0b8c",
+            "published_at": "2026-12-19T18:17:53+00:00",
+            "selection_rank": 30,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+            "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "8f176994d66c0e84",
+            "published_at": "2026-12-19T18:00:00+00:00",
+            "selection_rank": 31,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Sleeping Giants Brasil acionou na quinta (17) a Senacon (Secretaria Nacional do Consumidor) contra a OpenAI , dona do ChatGPT . Leia mais (12/19/2026 - 15h00)",
+            "title": "Sleeping Giants aciona governo Lula contra anúncios do ChatGPT",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/sleeping-giants-aciona-governo-lula-contra-anuncios-do-chatgpt.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "a932b72baa482810",
+            "published_at": "2026-12-19T09:01:02+00:00",
+            "selection_rank": 32,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "The penitent forger who fooled museums across America. First published in 2011",
+            "title": "From the archive: ‘Tell them I’m not a bad guy’",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "7b20be9b9c995529",
+            "published_at": "2026-12-19T22:17:32+00:00",
+            "selection_rank": 33,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Vídeo mostra casa desabando no Jabaquara, Zona Sul de SP Um muro desabou na tarde deste sábado (19) no Jabaquera, Zona Sul de São Paulo. Imagens obtidas pela TV Globo mostram o momento em que parte da estrutura vai ao chão. Informações preliminares dos bombeiros indicam que o muro estava apoiado sobre uma caixa d´água. Não havia registro de vítimas até a última atualização desta reportagem. (Esta reportagem está em atualização.) Muro desaba no Jabaquara, Zona Sul de SP Reprodução/TV Globo",
+            "title": "VÍDEO: muro desaba no Jabaquara, Zona Sul de SP",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/19/video-muro-desaba-no-jabaquara-zona-sul-de-sp.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "750076b38c4f915e",
+            "published_at": "2026-12-19T01:00:00+00:00",
+            "selection_rank": 34,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "The planned military exercise is part of a broader effort to keep Cuban leaders guessing.",
+            "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "0f884ad64317f6c3",
+            "published_at": "2026-12-19T15:03:00+00:00",
+            "selection_rank": 35,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "Depois de acenar para fora da esquerda ao confirmar Luiz Carlos Trabuco como ministro da Fazenda e Geraldo Alckmin ( PSB ) como chefe da Segurança Pública, o presidente Lula ( PT ) deve aumentar o número de petistas no primeiro escalão de seu próximo mandato em relação ao início de seu atual governo, em 2023. Leia mais (12/19/2026 - 12h03)",
+            "title": "Lula acena para fora da esquerda com Trabuco e Alckmin, mas deve ter mais petistas em novo governo",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-acena-para-fora-da-esquerda-com-trabuco-e-alckmin-mas-deve-ter-mais-petistas-em-novo-governo.shtml"
+          }
+        ],
+        "lookback_hours": 24
+      },
+      "id": "6b8e1306abd33cf93c2eafc0",
+      "key": "2026-12-19",
+      "manifest_hash": "6c635848e86b839852e9975fe1a422097fe6371f18de26578a70d3747730a773",
+      "parts": [
+        {
+          "article_ids": [
+            "2f36c8f5eb1fae5e",
+            "5960c9a21a922578",
+            "c19e5f8fad54739c"
+          ],
+          "id": "6b8e1306abd33cf93c2eafc0:1",
+          "status": "pending",
+          "text": "<i>[Parte 1/3]</i>\n📰 <b>Boletim de notícias — 19/12/2026</b>\n<i>Cobertura: últimas 24 horas.</i>\n\n<b>Panorama:</b>\nO cenário nacional é marcado por decisões judiciais que condenam o Estado por falhas na segurança pública e por impasses legislativos em pautas de direitos humanos. Paralelamente, o cenário internacional reflete tensões geopolíticas, com protestos em Israel e novas restrições comerciais dos Estados Unidos contra a China.\n\n<b>1. Justiça condena Governo da Bahia por morte de adolescente indígena</b>\n<i>Brasil • Segurança</i>\nA Justiça Federal condenou o Governo da Bahia ao pagamento de R$ 3,6 milhões em indenizações pela morte do adolescente Pataxó Gustavo Conceição da Silva, ocorrida em 2022, e pela omissão estatal diante da violência na Terra Indígena Comexatibá. Investigações da Polícia Federal apontaram indícios de participação de policiais militares da ativa atuando ilegalmente em segurança privada. A sentença reconhece um histórico de conflitos fundiários e falhas na fiscalização, afetando a rotina e a segurança das comunidades locais.\n\n<b>Contexto:</b> O ataque de setembro de 2022, que envolveu homens armados com fuzis, é parte de um histórico de violência contra indígenas no extremo sul da Bahia, incluindo episódios como o &#x27;Fogo de 51&#x27;.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/ba/bahia/noticia/2026/12/19/justica-condena-governo-da-bahia-a-pagar-indenizacoes.ghtml\">G1</a>\n\n<b>2. PL da Misoginia enfrenta impasse na Câmara dos Deputados</b>\n<i>Brasil • Política</i>\nO projeto de lei que criminaliza a misoginia não será votado em 2026. A relatora, deputada Tabata Amaral, enfrentou resistência de bancadas católicas e evangélicas, que alegam riscos à liberdade de expressão e culto. Embora um acordo tenha sido tentado com a Secretaria de Relações Institucionais para retirar trechos controversos, a falta de consenso final levou o líder do governo, Paulo Pimenta, a pedir a retirada do texto da pauta. O projeto visava equiparar a misoginia ao crime de racismo.\n\n<b>Contexto:</b> A proposta foi aprovada no Senado em março e teve urgência votada na Câmara em julho, mas sofreu sucessivos adiamentos.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/19/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos.ghtml\">G1</a>\n\n<b>3. Justiça exige detalhes sobre show de Roger Waters na posse de Lula</b>\n<i>Brasil • Política</i>\nA Justiça Federal do Rio de Janeiro determinou que o governo federal apresente, até 28 de dezembro, detalhes sobre a estrutura visual do show de Roger Waters na posse presidencial. A decisão atende a uma ação popular que questiona possíveis manifestações antissemitas ou uso de símbolos nazistas na apresentação. O juiz Flávio Barbosa Kamache manteve o sigilo sobre os documentos inéditos até o evento e negou o pedido para notificação policial do artista no desembarque, considerando a medida desproporcional.\n\n<b>Contexto:</b> A participação do músico gerou críticas de associações judaicas, como a Conib, devido a declarações anteriores do artista.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula/\">Poder360</a>"
+        },
+        {
+          "article_ids": [
+            "231f0c25082d2626",
+            "4a53f35e5994ef6d",
+            "7b20be9b9c995529",
+            "7c454e2368b778ef"
+          ],
+          "id": "6b8e1306abd33cf93c2eafc0:2",
+          "status": "pending",
+          "text": "<i>[Parte 2/3]</i>\n\n\n<b>4. Muro desaba no Jabaquara, Zona Sul de São Paulo</b>\n<i>Brasil • Segurança</i>\nUm muro desabou na tarde deste sábado (19) no bairro do Jabaquara, Zona Sul de São Paulo. Imagens registradas pela TV Globo mostram o momento em que a estrutura cede. Informações preliminares dos bombeiros indicam que o muro estava apoiado sobre uma caixa d&#x27;água. Não houve registro de vítimas até o momento da última atualização da reportagem.\n\n<b>Contexto:</b> O incidente ocorreu em uma área urbana da capital paulista.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/sp/sao-paulo/noticia/2026/12/19/video-muro-desaba-no-jabaquara-zona-sul-de-sp.ghtml\">G1</a>\n\n<b>5. Apoiadores de Netanyahu protestam contra novo governo de Israel</b>\n<i>Internacional • Política</i>\nMilhares de apoiadores do ex-primeiro-ministro Benjamin Netanyahu realizaram protestos em Tel Aviv e Jerusalém contra o governo de Gadi Eisenkot. Manifestantes bloquearam vias importantes, como a rodovia Ayalon, e cercaram a residência onde estava o presidente do Parlamento, Matan Kahana. A oposição questiona a formação da nova administração, que depende de apoio de partidos árabes. Netanyahu incentivou a continuidade dos atos, enquanto o ministro da Segurança Pública, Yair Golan, acusou o ex-premiê de incitar a violência. Confrontos com a polícia resultaram em feridos.\n\n<b>Contexto:</b> O governo Eisenkot tomou posse em 10 de dezembro, encerrando o mandato de Netanyahu.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-internacional/apoiadores-de-netanyahu-protestam-contra-novo-governo-de-israel/\">Poder360</a>\n\n<b>6. Congresso dos EUA aprova lei que barra carros chineses até 2042</b>\n<i>Internacional • Economia</i>\nO Congresso dos Estados Unidos aprovou a &#x27;Lei de Segurança de Veículos Conectados de 2026&#x27;, que proíbe a importação, fabricação e venda de veículos e tecnologias automotivas vinculadas à China, Rússia, Irã e Coreia do Norte por pelo menos 15 anos. A medida, que aguarda sanção de Donald Trump, visa proteger a indústria nacional e mitigar riscos de segurança nacional, como a coleta de dados de motoristas. O governo chinês criticou a decisão, classificando-a como uma politização de questões comerciais.\n\n<b>Contexto:</b> A legislação amplia restrições iniciadas em 2025 e reflete a crescente disputa tecnológica e comercial entre Washington e Pequim.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml\">G1</a>\n\n<b>7. Melania Trump nega alegações sobre Jeffrey Epstein</b>\n<i>Internacional • Política</i>\nA primeira-dama Melania Trump classificou como &#x27;mentiras&#x27; as declarações do deputado republicano Thomas Massie, que sugeriu que Donald Trump estaria impedindo a divulgação de arquivos sobre Jeffrey Epstein para proteger a esposa. Massie alegou que haveria informações embaraçosas sobre Melania nos documentos. Em resposta, a primeira-dama exigiu uma retratação e negou qualquer vínculo com Epstein, afirmando ter apenas cruzado caminhos com ele em 2000. O Congresso americano aprovou recentemente a liberação de mais documentos relacionados ao caso, superando um veto presidencial.\n\n<b>Contexto:</b> O caso Epstein continua a gerar repercussões políticas nos EUA, com o Congresso forçando a transparência de arquivos que citam diversas figuras públicas.\n\n🔗 <a href=\"https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss\">BBC News</a>"
+        },
+        {
+          "article_ids": [],
+          "id": "6b8e1306abd33cf93c2eafc0:3",
+          "status": "pending",
+          "text": "<i>[Parte 3/3]</i>\n\n\n─────────────────────\n<i>Observações por feed nesta coleta: https://www.agencialupa.org/feed/: 0 candidatos na janela; https://www.economist.com/international/rss.xml: 0 candidatos na janela; https://www.economist.com/finance-and-economics/rss.xml: 0 candidatos na janela.</i>\n<i>Revisão de fidelidade às evidências concluída em 19/12/2026 às 19:49:05 (Brasília).</i>"
+        }
+      ],
+      "status": "pending"
     }
   ],
   "schema_version": 1
