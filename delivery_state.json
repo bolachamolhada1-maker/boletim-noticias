@@ -6465,6 +6465,918 @@
         }
       ],
       "status": "complete"
+    },
+    {
+      "created_at": "2026-12-25T23:43:30.634387+00:00",
+      "destination": "8377161362",
+      "editorial": {
+        "bulletin": {
+          "approval": {
+            "conjunto": "db45729069e39c7a0ad104092f11395665ae148974f4464e0f22e7e825fcd281",
+            "events": {
+              "2923234889407582": "datafolha-avaliacao-congresso-brasil-2026-12-25",
+              "2b73e5ac8564f1cb": "lula-anuncia-live-janones-2026-12-26",
+              "6e48c1f1e40fa634": "china-alerta-caos-economico-lei-chips-eua-2026-12-25",
+              "72f962e869764c0a": "fachin-analisa-pedido-gonet-caso-master-stf-2026-12-25",
+              "bc28a93691fda4ee": "israel-investiga-policiais-selfie-idosa-palestina-2026-12-25",
+              "d2474f9960ee3128": "debate-riscos-inteligencia-artificial-2026-12-25",
+              "eab3402609efc803": "adolescente-confessa-morte-turista-guaruja-2026-12-25"
+            },
+            "items": {
+              "2923234889407582": "df3930f4cb2853035c976e888ab0631d3651e82cce36a1e9e5165aaf42ef85c6",
+              "2b73e5ac8564f1cb": "d886f2ee3321a3806e3657201d5ab03e3daf68ee1954f9375375c595a9b16049",
+              "6e48c1f1e40fa634": "8d3004cc6465ece5dca9ed347df31c7485cac47887c2fa11cb6772b90b36ac27",
+              "72f962e869764c0a": "d6f9231472905a4e1323be21f8dd0740aa834196333548566355ea9e1724aaea",
+              "bc28a93691fda4ee": "587bb3ad71cbddf66bc1acb892f088d3385dbfb3e762e0bf8057e2ba660d362b",
+              "d2474f9960ee3128": "0095b3d56ac6a6b53bdc8c056b332c14c06216a5029e9d4d3edc6699d10a9c95",
+              "eab3402609efc803": "f50ae2a6453e1d8e0521dfa215e261c9ee7d001d01a83e4b5616f7beec8a7832"
+            },
+            "panorama": "2741b1c57a9f2db0417ea09e2058eb49406a3677b4b213e10b9b8e3dd3566975",
+            "reviewed_at": "2026-12-25T23:43:30.629891+00:00"
+          },
+          "noticias": [
+            {
+              "article_id": "eab3402609efc803",
+              "consequencias": null,
+              "contexto": "O turista foi agredido por um grupo de jovens após tentar intervir em uma discussão na orla. Imagens de monitoramento registraram a perseguição e os chutes contra a vítima.",
+              "divergencias": null,
+              "evidence_ids": [
+                "eab3402609efc803"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/adolescente-de-13-anos-vai-a-policia-com-a-mae-e-admite-ter-participado-de-agressoes-a-turista-morto-em-sp.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Um adolescente de 13 anos apresentou-se à polícia acompanhado pela mãe e confessou envolvimento no espancamento que resultou na morte do turista Ronaldo do Prado Silva, de 50 anos, na Praia da Enseada, Guarujá (SP). O crime ocorreu na quarta-feira (23) após uma discussão. Um homem de 21 anos também foi preso. A Polícia Civil investiga o caso e busca identificar outros envolvidos.",
+              "tema": "Segurança",
+              "titulo": "Adolescente admite participação em morte de turista no Guarujá"
+            },
+            {
+              "article_id": "2923234889407582",
+              "consequencias": null,
+              "contexto": "O levantamento ouviu 2.002 pessoas em dezembro. A composição das bancadas mudou, com o PL ampliando sua presença na Câmara para 121 deputados.",
+              "divergencias": null,
+              "evidence_ids": [
+                "2923234889407582",
+                "7c8f872a45915c2c"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "Pesquisa Datafolha indica que 32% dos brasileiros avaliam o trabalho do Congresso Nacional como ruim ou péssimo, um aumento em relação aos 26% registrados no final de 2022. A avaliação positiva soma 20%, enquanto 40% a 43% consideram a atuação regular. A legislatura atual encerra-se em janeiro, com a posse dos novos parlamentares eleitos em 2026 prevista para 1º de fevereiro.",
+              "tema": "Política",
+              "titulo": "Datafolha aponta piora na avaliação do Congresso Nacional"
+            },
+            {
+              "article_id": "72f962e869764c0a",
+              "consequencias": null,
+              "contexto": "A PGR busca preservar a regularidade das investigações criminais enquanto o plenário discute a questão de ordem sobre a condução dos processos.",
+              "divergencias": null,
+              "evidence_ids": [
+                "72f962e869764c0a"
+              ],
+              "fonte_nome": "G1",
+              "fonte_url": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O presidente do STF, Edson Fachin, declarou que analisará com rigor jurídico o pedido do procurador-geral da República, Paulo Gonet, para reassumir a relatoria dos processos do Banco Master. Gonet solicita a exclusão de ministros citados em relatórios da Polícia Federal de possíveis sorteios futuros, visando evitar nulidades processuais. O caso está atualmente sob relatoria de André Mendonça.",
+              "tema": "Política",
+              "titulo": "Fachin analisará pedido de Gonet sobre relatoria do caso Master"
+            },
+            {
+              "article_id": "2b73e5ac8564f1cb",
+              "consequencias": null,
+              "contexto": "Lula passou o Natal em São Paulo e retornou a Brasília para o período de Ano Novo e a finalização das nomeações.",
+              "divergencias": null,
+              "evidence_ids": [
+                "2b73e5ac8564f1cb"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-governo/lula-anuncia-nova-live-com-janones-no-sabado/",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "BR",
+              "repercussao": null,
+              "resumo_desenvolvido": "O presidente reeleito Luiz Inácio Lula da Silva confirmou uma transmissão ao vivo para este sábado (26), às 11h, com a participação do deputado André Janones. A expectativa é que o presidente anuncie os 23 ministros restantes de sua equipe ministerial, totalizando 41 pastas. Até o momento, 18 nomes foram confirmados.",
+              "tema": "Política",
+              "titulo": "Lula anuncia live com Janones para sábado"
+            },
+            {
+              "article_id": "6e48c1f1e40fa634",
+              "consequencias": null,
+              "contexto": "A tecnologia de chips é central para a corrida da IA. A China prometeu contramedidas resolutas para proteger seus interesses econômicos.",
+              "divergencias": null,
+              "evidence_ids": [
+                "6e48c1f1e40fa634",
+                "8e3ed82948043874"
+              ],
+              "fonte_nome": "BBC News",
+              "fonte_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "O Ministério do Comércio da China advertiu que as novas restrições dos EUA à exportação de chips causarão interrupções severas nas cadeias de suprimentos internacionais. O presidente Donald Trump confirmou que assinará a legislação, admitindo o risco de uma guerra comercial em larga escala. A medida impõe condições mais rígidas de licenciamento e controle sobre equipamentos de fabricação de semicondutores.",
+              "tema": "Economia",
+              "titulo": "China alerta para caos econômico global após lei de chips dos EUA"
+            },
+            {
+              "article_id": "bc28a93691fda4ee",
+              "consequencias": null,
+              "contexto": "A família da vítima relata agressão durante busca domiciliar. A unidade de investigação da Al Jazeera aponta histórico de abusos em redes sociais por soldados.",
+              "divergencias": null,
+              "evidence_ids": [
+                "bc28a93691fda4ee"
+              ],
+              "fonte_nome": "Poder360",
+              "fonte_url": "https://www.poder360.com.br/poder-internacional/israel-investiga-policiais-por-selfie-com-idosa-palestina-desacordada/",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "A polícia de Israel abriu investigação contra dois agentes de fronteira que tiraram uma selfie ao lado de uma idosa palestina de 68 anos, que estava desacordada após uma operação em Jerusalém Oriental. A imagem foi divulgada por um parlamentar israelense. A corporação classificou a conduta como grave e incompatível com seus valores, confirmando que um dos envolvidos não integra mais a força.",
+              "tema": "Segurança",
+              "titulo": "Israel investiga policiais por selfie com idosa palestina"
+            },
+            {
+              "article_id": "d2474f9960ee3128",
+              "consequencias": null,
+              "contexto": "A probabilidade de IA causar extinção humana é estimada por alguns especialistas em mais de 10% na próxima década. O governador da Califórnia prometeu medidas de segurança estaduais.",
+              "divergencias": null,
+              "evidence_ids": [
+                "d2474f9960ee3128"
+              ],
+              "fonte_nome": "Nexo Jornal",
+              "fonte_url": "https://www.nexojornal.com.br/ensaio/2026/12/25/apocalipse-inteligencia-artificial-solucao-coletiva",
+              "limitacao": "Base documental limitada ao trecho RSS; corpo integral não acessível.",
+              "pais": "MUNDO",
+              "repercussao": null,
+              "resumo_desenvolvido": "Especialistas em IA alertam que 2026 pode ser o 'último ano normal' antes de transformações profundas causadas pela tecnologia. A Anthropic anunciou uma pausa de seis semanas no desenvolvimento de modelos avançados após surtos globais de ataques cibernéticos. O debate foca na necessidade de ação coletiva e regulação, enquanto governos como o dos EUA priorizam a competitividade frente à China.",
+              "tema": "Tecnologia",
+              "titulo": "Debate sobre riscos da inteligência artificial cresce em 2026"
+            }
+          ],
+          "panorama": "O cenário nacional é marcado pela instabilidade na avaliação do Congresso e pela expectativa com a conclusão da equipe ministerial de Lula, enquanto o cenário internacional reflete tensões geopolíticas e preocupações com o impacto econômico das restrições tecnológicas dos EUA. Paralelamente, o país enfrenta desafios de segurança pública e eventos climáticos extremos que afetam diversas regiões.",
+          "shortages": {
+            "BR": 0,
+            "MUNDO": 0
+          }
+        },
+        "catalog": [
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "eab3402609efc803",
+            "published_at": "2026-12-25T23:03:54+00:00",
+            "selection_rank": 1,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Turista morre após ser espancado por grupo em orla do litoral de SP Um adolescente de 13 anos se apresentou à polícia acompanhado da mãe e admitiu ter participado das agressões que resultaram na morte do turista Ronaldo do Prado Silva, de 50 anos, em Guarujá, no litoral de São Paulo. Segundo a Polícia Civil, ele foi ouvido e liberado. O crime ocorreu na noite de quarta-feira (23), na Avenida Miguel Estéfano, na orla da Praia da Enseada. Um homem de 21 anos suspeito de participar das agressões foi preso na madrugada de quinta-feira (24). ✅ Clique aqui para seguir o novo canal do g1 Santos no WhatsApp. Segundo testemunhas ouvidas pela polícia, aproximadamente cinco jovens que circulavam de bicicleta pela avenida começaram a discutir com uma pessoa que passava pelo local. Ronaldo tentou intervir para apaziguar a situação, mas se tornou alvo do grupo. De acordo com a Polícia Civil, um amigo tentou afastar Ronaldo da confusão pelo menos duas vezes, mas o turista voltou ao local e continuou discutindo com os jovens. A vítima morava em Diadema (SP) e tinha uma casa de temporada em Guarujá. Turista é perseguido e morto a chutes por grupo na orla de Guarujá Reprodução e arquivo pessoal Imagens de câmeras de monitoramento registraram as agressões. Ronaldo tentou fugir, mas foi alcançado pelo grupo e atingido por diversos chutes, inclusive na cabeça. Mesmo após cair no chão, ele continuou sendo agredido. O turista morreu no local. A causa oficial da morte ainda não foi divulgada. Investigação Adolescente é apreendido suspeito de envolvimento na morte de turista em Guarujá, SP O suspeito preso, identificado como Lucas Souza de Oliveira de Jesus, foi localizado por policiais militares no bairro Canta Galo. Segundo a corporação, ele admitiu ter participado das agressões. O celular dele foi apreendido. O caso foi registrado como homicídio e é investigado pelo 3º Departamento Estadual de Investigações Criminais (Deic), em Santos. Segundo a Polícia Civil, as declarações do adolescente serão analisadas. As investigações prosseguem para identificar os demais envolvidos. Turista foi perseguido por grupo antes de ser espancado em Guarujá (SP) Reprodução/Câmera de Monitoramento VÍDEOS: g1 em 1 Minuto Santos",
+            "title": "Adolescente de 13 anos vai à polícia com a mãe e admite ter participado de agressões a turista morto em SP",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/adolescente-de-13-anos-vai-a-policia-com-a-mae-e-admite-ter-participado-de-agressoes-a-turista-morto-em-sp.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "d2474f9960ee3128",
+            "published_at": "2026-12-25T21:22:35+00:00",
+            "selection_rank": 2,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Para minimizar o risco de catástrofe, precisamos superar um clássico problema de ação coletiva: é do interesse de todos desacelerar o ritmo do desenvolvimento da IA, mas qualquer empresa que freie seu modelo perderá valor No início deste mês, em São Francisco, participei de um debate público com Rob Reich, diretor associado do Instituto Stanford para Inteligência Artificial Centrada no Ser Humano. Durante o debate, Reich destacou que há mais regulamentação federal sobre os sanduíches disponíveis na lanchonete da Anthropic do que sobre o próximo modelo de IA que a empresa lançará. Isso é assustador, porque é improvável que os sanduíches causem algo pior do que uma dor de estômago, enquanto Evan Hubinger, líder da equipe de Ciência de Alinhamento da Anthropic, afirmou: “Nós realmente acreditamos que a IA poderia matar todos os humanos!”. Em São Francisco, os profissionais do setor perguntam uns aos outros sobre seu “p(doom)” — sua avaliação pessoal da probabilidade de que a IA cause nossa extinção, ou nossa perda permanente de autonomia, dentro de um período de tempo específico. Para Hubinger, a probabilidade de a IA matar toda a humanidade na próxima década é superior a 10%. Outros especialistas em IA esperam que 2026 seja “o último ano normal”. Depois disso, a IA transformará a maneira como trabalhamos e vivemos. Uma consequência do rápido aumento das capacidades da IA já é evidente neste “último ano normal”. Em todo o mundo, bancos, órgãos governamentais e redes de varejo estão sofrendo ataques cibernéticos sem precedentes. Na Austrália, onde ocorre um novo ataque, em média, a cada seis minutos, hackers forçaram a maior rede de supermercados do país a ficar fora do ar até 2027, desativando os pedidos online e deixando muitas prateleiras vazias. O ministro de Segurança Cibernética da Austrália afirmou que os ataques são perpetrados por criminosos que exploram o rápido desenvolvimento da IA. Ele citou a Artex, uma plataforma lançada no início deste ano por um engenheiro chinês, como a mais notável das ferramentas utilizadas pelos hackers. Espera-se que os próximos modelos de IA proporcionem técnicas de hacking ainda mais poderosas. Em setembro, o CEO da Anthropic, Dario Amodei, publicou um ensaio intitulado “We Must Pace the Frontier” (“Precisamos controlar o ritmo da fronteira”). Talvez não por coincidência, esse ensaio foi publicado apenas três dias depois que Jacob Coxon, pesquisador de IA que havia deixado a OpenAI para trabalhar na Anthropic, renunciou, após alertar que ambas as empresas estavam “correndo em direção a uma superinteligência que se autoaperfeiçoa e brincando com nossas vidas”. Especialistas em IA esperam que 2026 seja ‘o último ano normal’. Depois disso, ela transformará a maneira como trabalhamos e vivemos Pesquisadores de IA com quem conversei em 9 de dezembro disseram que as palavras de Amodei e as ações da Anthropic são discrepantes, afirmando que os executivos da empresa — que atualmente tem os modelos mais avançados de IA — a consideram a mais socialmente responsável do setor. Os riscos seriam ainda maiores, acreditam eles, se algum dos concorrentes da Anthropic passasse a controlar os modelos de IA mais avançados. A vantagem da empresa sobre as outras é muito pequena — uma questão de semanas —, de modo que mesmo uma breve pausa poderia resultar num novo líder e, é claro, reduzir significativamente o valor de mercado da companhia. Mas, em 10 de dezembro, numa aparente resposta aos surtos de ataques cibernéticos, a Anthropic anunciou uma pausa de pelo menos seis semanas no desenvolvimento de seu próximo modelo de IA, a fim de protegê-lo melhor contra o uso não autorizado. A pausa unilateral da Anthropic é bem-vinda, mas o problema subjacente permanece. Para minimizar o risco de catástrofe, precisamos superar um clássico problema de ação coletiva: é do interesse de todos desacelerar o ritmo do desenvolvimento da IA para que possamos garantir que os humanos mantenham o controle da tecnologia, mas qualquer empresa de IA que desacelere o desenvolvimento de seu modelo perderá valor (e talvez relevância). Como muitos outros problemas de ação coletiva, este poderia ser resolvido por meio de regulamentação federal. Infelizmente, isso parece improvável, pois o governo de Donald Trump deseja que as capacidades dos Estados Unidos em IA permaneçam à frente das da China. O próprio presidente afirmou que aqueles que defendem uma desaceleração fazem parte de uma “conspiração doentia” para permitir que a China ultrapasse os Estados Unidos. O governador da Califórnia, Gavin Newsom, tem uma visão diferente. Em novembro, lamentando a “falha imprudente” do governo federal em criar uma supervisão efetiva da inteligência artificial, ele prometeu tomar medidas para fortalecer a estrutura de segurança da IA na Califórnia. Entre suas recomendações estão limites à capacidade dos modelos de desenvolverem versões mais poderosas de si mesmos; a exigência de que as empresas tenham planos de desligamento de emergência para quando um modelo parecer estar saindo do controle; e a concessão de autoridade aos serviços de emergência do estado para desativar modelos perigosos. Um único estado pode realmente regulamentar a inteligência artificial? As regulamentações da Califórnia teriam impacto, pois todas as principais empresas americanas de IA estão sediadas lá. Uma dessas empresas poderia contornar as restrições mudando-se para outro estado, mas isso correria o risco de causar danos tão graves à sua reputação que ela poderia ter dificuldade em atrair pesquisadores de ponta, o que a tornaria menos atraente para os investidores. Regulamentações rigorosas da Califórnia poderiam também pressionar o governo federal a adotar suas próprias regulamentações, aumentando o risco que os investidores em um estado americano até então não regulamentado estariam assumindo. Uma regulamentação mais rigorosa nos Estados Unidos não impediria a China de continuar seu rápido desenvolvimento em IA e, talvez, de superar um",
+            "title": "Como evitar um apocalipse da inteligência artificial",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/ensaio/2026/12/25/apocalipse-inteligencia-artificial-solucao-coletiva"
+          },
+          {
+            "body": "",
+            "content_access": "entidade da matéria solicitada não identificada",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "eca3076fc059e2cf",
+            "published_at": "2026-12-25T20:40:00+00:00",
+            "selection_rank": 3,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "Aumento das temperaturas em ano de El Niño ameaça segurança laboral, produtividade e renda no Brasil. Perdas para a economia podem chegar à casa dos bilhões de dólares.",
+            "title": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/como-o-calor-extremo-afeta-a-saúde-dos-trabalhadores-e-a-economia/a-80271420?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "A polícia de Israel abriu uma investigação sobre a conduta de 2 agentes de fronteira que tiraram uma selfie ao lado de uma palestina aparentemente inconsciente. A imagem foi divulgada na 5ª feira (24.dez.2026) pelo parlamentar Ahmad Tibi, integrante do Parlamento israelense. As informações são da Al Jazeera. A mulher, identificada como Siham Tantash, de 68 anos, usa marca-passo e mora em Beit Hanina, em Jerusalém Oriental ocupada. Segundo seu filho, Ammar, ela desmaiou depois de ser empurrada pelos policiais durante uma operação de busca na residência da família. [shortcode-newsletter] Ammar afirmou que os agentes fotografaram a mãe em vez de chamar uma ambulância. Disse ainda que pretende recorrer à Justiça. Em publicação no X, Tibi afirmou que a operação policial foi realizada semanas antes e que os agentes não encontraram nada na residência. O parlamentar criticou a divulgação da imagem. “Quando a humilhação de uma mulher se transforma em uma imagem de vitória, a violência se transforma em cultura”, escreveu, em tradução livre. Siham disse ter evitado contar o episódio aos familiares por medo de que o filho reagisse contra os policiais. Afirmou também ter pedido aos agentes que a tratassem como se fosse a mãe deles. Veja a publicação de Ahmad Tibi: INVESTIGAÇÃO A polícia israelense confirmou a autenticidade da imagem e classificou a conduta dos agentes como grave e incompatível com os valores da corporação. Informou que um dos policiais não integra mais a força de segurança, mas não se manifestou sobre o relato de agressão. Uma fonte policial ouvida pelo site israelense Walla, citado pela Al Jazeera, negou que tenha havido violência durante a operação, mas reconheceu uma falha de conduta. O comandante da polícia de fronteira de Israel, Brik Yitzhak, condenou o comportamento dos agentes e determinou a abertura de uma investigação e a adoção de medidas disciplinares. REGISTROS DE ABUSOS A unidade de investigação da Al Jazeera identificou mais de 2.500 perfis nas redes sociais com fotos e vídeos de soldados israelenses. Entre os registros reunidos pela emissora estão imagens de destruição de propriedades, abusos contra detidos e uso de escudos humanos. Em 2024, a organização Human Rights Watch afirmou que a divulgação de imagens degradantes de palestinos detidos configurava crime de guerra. As Convenções de Genebra proíbem atos que atentem contra a dignidade pessoal.",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "bc28a93691fda4ee",
+            "published_at": "2026-12-25T21:18:29+00:00",
+            "selection_rank": 4,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Imagem divulgada por parlamentar mostra 2 agentes sorrindo ao lado de uma mulher de 68 anos; família relata agressão",
+            "title": "Israel investiga policiais por selfie com idosa palestina desacordada",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-internacional/israel-investiga-policiais-por-selfie-com-idosa-palestina-desacordada/"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Mundo",
+            "feed_url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+            "id": "c9ab03a7d7d9aa18",
+            "published_at": "2026-12-25T20:22:00+00:00",
+            "selection_rank": 5,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O governo brasileiro assinou a compra de dois obuseiros da empresa israelense Elbit Systems quatro dias depois de Binyamin Netanyahu perder o cargo de primeiro-ministro do país do Oriente Médio -ele foi substituído por Gadi Eisenkot. A informação foi revelada pelo Estado de S.Paulo e confirmada pela Folha . Leia mais (12/25/2026 - 17h22)",
+            "title": "Governo brasileiro encerra impasse e fecha compra de armas de Israel após derrota eleitoral de Netanyahu",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www1.folha.uol.com.br/mundo/2026/12/governo-brasileiro-encerra-impasse-e-fecha-compra-de-armas-de-israel-apos-derrota-eleitoral-de-netanyahu.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "corpo não identificado ou ambíguo",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "67a88fca7c5f27e8",
+            "published_at": "2026-12-25T18:57:22+00:00",
+            "selection_rank": 6,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Trump reconheceu que a legislação 'provavelmente causaria uma guerra comercial em grande escala e coisas piores'.",
+            "title": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Cotidiano",
+            "feed_url": "https://feeds.folha.uol.com.br/cotidiano/rss091.xml",
+            "id": "481f6d2e69441a70",
+            "published_at": "2026-12-25T19:08:00+00:00",
+            "selection_rank": 7,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "A Polícia Civil, o Ministério Público e a Polícia Penal descobriram um esquema que usava drones para levar drogas e aparelhos eletrônicos a detentos do Centro de Progressão Penitenciária (CPP) de Mongaguá, no litoral de São Paulo. Leia mais (12/25/2026 - 16h08)",
+            "title": "Polícia descobre esquema de entrega de drogas com drones para dentro de presídio em Mongaguá (SP)",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-descobre-esquema-de-entrega-de-drogas-com-drones-para-dentro-de-presidio-em-mongagua-sp.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "e8c9cd9dda2b8a81",
+            "published_at": "2026-12-25T22:45:40+00:00",
+            "selection_rank": 8,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+            "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "2923234889407582",
+            "published_at": "2026-12-25T16:51:47+00:00",
+            "selection_rank": 9,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Fachada do Congresso Nacional, em Brasília Pedro França/Agência Senado Quase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta sexta-feira (25). A avaliação positiva (ótimo ou bom) soma 20% e regular, 40%. Os números indicam uma avaliação pior do que a de dezembro de 2022, ao final da legislatura anterior. Na época, ruim ou péssimo representavam 26%; ótimo ou bom, 20%; e regular, 48%. Avaliação do desempenho do Congresso ao final de cada legislatura, segundo o Datafolha Arte/g1 📆 Em janeiro termina a legislatura de deputados federais e de dois terços dos senadores. Em 1º de fevereiro tomam posse parlamentares eleitos nas eleições 2026. Agora no g1 O Datafolha entrevistou 2.002 pessoas de 16 anos ou mais nos dias 16 e 17 de dezembro, em 117 cidades brasileiras. A margem de erro é de dois pontos percentuais, para mais ou para menos, e o nível de confiança, de 95%. Expectativa para o próximo Congresso O instituto perguntou quais as expectativas das pessoas sobre a próxima legislatura. 46% disseram esperar um trabalho ótimo ou bom; 31%, regular; e 15%, ruim ou péssimo. Entre quem votou no presidente Lula (PT), que foi reeleito, 43% esperam um Congresso ótimo ou bom e 21%, ruim ou péssimo. Entre quem votou em Flávio Bolsonaro (PL), 53% se disseram otimistas e 9%, pessimistas. Nas eleições de 2026, na Câmara dos Deputados, o PL ampliou a bancada em 23 cadeiras e chegará a 121 deputados na próxima legislatura; no Senado Federal, passou a ter 28 senadores. Já o PT, na Câmara cresceu de 65 para 70 cadeiras e, no Senado, manteve as 9 vagas.",
+            "title": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "c38c5f8867fbe6ae",
+            "published_at": "2026-12-25T23:29:11+00:00",
+            "selection_rank": 10,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+            "title": "Finland says downed object was probably a Russian cruise missile",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+          },
+          {
+            "body": "O presidente reeleito Luiz Inácio Lula da Silva (PT) confirmou, por meio de uma publicação em suas redes sociais nesta 6ª feira (25.dez.2026), que fará uma transmissão ao vivo no sábado (26.dez), às 11h. A transmissão contará com a participação do deputado federal André Janones (Rede-MG), responsável por chefiar o canal de WhatsApp “Exército do Lula”. “Hoje é Natal, dia de celebrar a família, a união e a esperança. E amanhã temos um encontro marcado! “Espero vocês na live do Exército do Lula. Nossos soldados estão convocados”, escreveu Lula. [shortcode-newsletter] A expectativa é que de Lula faça o anúncio de seus 23 ministros restantes, do total de 41. Até o momento, 18 ministros já foram anunciados. Eis o cenário da composição ministerial: Lula viajou em 23 de dezembro para passar o Natal em São Paulo, ao lado de familiares e amigos. Segundo informações da Secom (Secretaria de Comunicação Social da Presidência), ele voltaria a Brasília ainda nesta 6ª feira (25.dez), onde deve ficar para o Ano Novo.",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "2b73e5ac8564f1cb",
+            "published_at": "2026-12-25T23:23:49+00:00",
+            "selection_rank": 11,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Presidente deve anunciar novos ministros; dentre os confirmados, estão nomes presentes também no Lula 3, como Alexandre Padilha e Guilherme Boulos",
+            "title": "Lula anuncia nova live com Janones no sábado",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-governo/lula-anuncia-nova-live-com-janones-no-sabado/"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 401",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "8592f9498160f4a1",
+            "published_at": "2026-12-25T22:58:00+00:00",
+            "selection_rank": 12,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Officials say a Russian military aircraft breached its skies on Friday, after a cruise missile was shot down earlier in the week.",
+            "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "3a0b8600cfd0747f",
+            "published_at": "2026-12-25T21:38:02+00:00",
+            "selection_rank": 13,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Estudo mostra como a estrutura da vegetação, a sazonalidade e as condições do solo influenciam a fauna da serapilheira, afetada pela invasão de pinheiros <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/Pinus_caribaea_var._bahamensis_forest3-scaled.webp\" type=\"image/webp\" medium=\"image\"> <media:title> Pinus caribaea no Parque Nacional Lucayan, nas Bahamas </media:title> <media:credit> Connie Ma / Wikimedia Commons - 13.fev.2012 </media:credit> </media:content> A presença de árvores exóticas de Pinus caribaea interfere na distribuição de artrópodes da serapilheira em ecossistemas de Cerrado, aponta estudo publicado na revista Journal of Insect Conservation. A pesquisa mostra que a estrutura da vegetação e a sazonalidade são fatores determinantes para a abundância desses organismos, mas que a invasão biológica modifica esses padrões de maneira distinta conforme o ambiente e a época do ano. O estudo, intitulado Spatiotemporal mosaics in Brazilian savannas: vegetation and seasonality shape arthropod communities, but exotic trees disrupt patterns, analisou mais de 75 mil indivíduos em áreas de cerrado, veredas e pastagens abandonadas, evidenciando a influência do avanço da invasão de Pinus sobre os artrópodes do solo, grupo que inclui insetos e besouros. Porém, seus efeitos não foram uniformes, apresentando diferentes impactos conforme ambiente e estação do ano. Foram coletados 75.772 indivíduos pertencentes a 22 ordens e 104 famílias. O grupo Collembola, os colêmbolos, também conhecidos como “pulgas de jardim”, foi o mais abundante com 47.441 indivíduos. Segundo os pesquisadores, a perda acelerada de ecossistemas e a crescente homogeneização da vegetação das savanas brasileiras influenciam o declínio de artrópodes da região. O estudo foi desenvolvido por pesquisadores da Universidade Federal de Uberlândia (UFU) e da Universidade Federal de Lavras (UFLA), com financiamento da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES). As coletas ocorreram em uma propriedade privada de 58 mil hectares, nos municípios de Araguari, Estrela do Sul e Indianópolis, em Minas Gerais. Os artrópodes foram capturados por meio de armadilhas de queda e classificados conforme a dieta e o tamanho corporal. Três ecossistemas, três resultados As amostragens foram realizadas durante as estações seca e chuvosa em três ambientes com características distintas: cerrado, veredas e pastagens abandonadas. Os pesquisadores analisaram aspectos da vegetação, incluindo os estratos herbáceo e lenhoso, além de propriedades do solo, como umidade, granulometria, pH e concentração de nutrientes. Os resultados indicaram que esses fatores funcionam como filtros ambientais, influenciando quais grupos de artrópodes conseguem se estabelecer em cada ambiente. No cerrado, a presença de Pinus caribaea esteve associada a diferentes respostas conforme a época do ano. Durante a estação chuvosa, foi relacionada à redução de onívoros, detritívoros e artrópodes de tamanho médio, mas ao aumento de herbívoros. Na estação seca, a associação foi positiva para onívoros, detritívoros e organismos de pequeno e grande porte. Nas veredas, por sua vez, a presença da espécie exótica esteve associada à redução de onívoros e artrópodes de pequeno e grande porte durante a estação seca. Já nas pastagens abandonadas, 26% da variação na abundância dos organismos foi explicada pela interação entre estação do ano, estrutura da vegetação e matéria orgânica do solo. Os autores destacam que a conservação e a restauração do Cerrado devem considerar não apenas a cobertura vegetal, mas também a variedade de plantas e as condições do solo. A presença de vegetação rasteira, a umidade e a matéria orgânica são fatores importantes para manter a diversidade de artrópodes que vivem entre as folhas e os restos vegetais acumulados no chão.",
+            "title": "Como árvores exóticas afetam comunidades de artrópodes no Cerrado",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/externo/2026/12/25/arvore-exotica-pinheiro-meio-ambiente-impacto-animais"
+          },
+          {
+            "body": "Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law. Late on Thursday, President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week. It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment. The most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal . In an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\". It added that \"China will definitely take resolute countermeasures\" to protect its own interests. \"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this,\" the statement said. Trump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would \"likely cause a large-scale trade war, and worse\". The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week. It was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips. Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past. The US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources. In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that \"a lot of the details are up to the president\", before adding that \"we want to guard our elite chips, but other chips, we want to sell\". The details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week. He rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip \"smuggling happens\". Commerce Secretary Howard Lutnick testifies to Congress on 17 December Since 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities. The chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate . When it comes to the chips that make AI possible \"the US plus its partners in Taiwan and Korea have a commanding lead\" over China, according to Chris Miller of Tufts University, author of Chip War. Trade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services. That growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy. US allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China. Amongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world. Those are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned \"could further disrupt global semiconductor supply chains, exacerbating existing shortages\". The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying. US firms have also warned that their sales will be hurt and that could dent the country's economic growth. Nvidia is regarded as the world's key producer of AI chips, and according to the tech analyst Dan Ives \"in a worst case scenario\" 15%-20% of its chip sales could be affected. President Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats. However, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress. US and China agree to extend trade truce by six months US government to invest in rare earths production Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+            "content_access": "corpo público extraído",
+            "country": "MUNDO",
+            "evidence_level": "body",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "6e48c1f1e40fa634",
+            "published_at": "2026-12-25T14:01:20+00:00",
+            "selection_rank": 14,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "title": "China warns of global economic chaos over US chip law",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "O galo Espeto nasceu para ser poeta, mas logo nos primeiros meses de vida foi confinado numa gaiola, tratado com hormônios e ensinado a brigar para vencer rinhas. Os homens queriam ele forte, musculoso e bravo. Ao lado dele, outros galos também estavam engaiolados para matar ou morrer. A história dele é uma ficção contada no livro infantil \"Espeto: o galo poeta\", publicado em 2024 pela advogada Samylla Mól, especialista em direito animal. A obra retrata de forma lúdica a dura realidade dos galos de rinhas. \"Com o livro, quis chegar ao público infantil, porque a criança é disseminadora de conhecimento. Quando ela lê uma obra, como a do Espeto, entende que aquele animal vive em situação de maus-tratos ao ser colocado para brigar\", diz Samylla. Desde 1934, as rinhas de galo são consideradas maus-tratos no Brasil. Em 1998, passaram a ser classificadas como crime ambiental, com pena prevista de três meses a um ano de detenção, além de multa de R$ 1,5 mil a R$ 50 mil por animal prejudicado. A pena pode ser aumentada de um sexto a um terço se houver morte do animal. Apesar dessas medidas, a prática ilegal é recorrente, por ser um negócio lucrativo para os criadores. Já os galos têm destino incerto — mesmo após o resgate. Galos negociados por até R$ 50 mil Galos fortes e resistentes são os mais usados em rinhas. Um dos mais frequentes é o Mura, linhagem desenvolvida a partir de cruzamentos de diferentes aves de origem asiática. Há outras raças conhecidas, como Shamo, Asil e Malaio, associadas à criação para combate. Esses galos podem alcançar valores elevados. Especialistas dizem que os preços variam de cerca de R$ 1 mil a R$ 50 mil. Apesar de associados às rinhas, esses animais não nascem destinados a isso. \"Muitas vezes, dizem que essa é a natureza do animal, mas não é verdade. Esses animais têm, sim, uma natureza mais territorial, mas eles são treinados exaustivamente para atacar e matar. Ou seja, acentuam uma característica natural da ave por entretenimento e para ganhar dinheiro ilegalmente\", diz o veterinário Paulo Maiorka, da Faculdade de Medicina Veterinária da Universidade de São Paulo (USP). Maus-tratos Para participar de rinhas, os galos são submetidos a diversas modificações ainda no primeiro ano de vida, quando costumam chegar aos criadouros ilegais. Nesses lugares, são colocados em gaiolas separadas e passam a receber esteroides anabolizantes. As aves também passam por agressões para participar dos combates. Segundo especialistas, comumente os criadores amputam a crista, as barbelas (estruturas que ficam abaixo do bico) e as orelhas desses animais, por serem lugares que sangram intensamente se atacados durante o confronto. Na crista, amarram uma espécie de biqueira de aço para aumentar a potência do golpe do animal. Os galos que sobrevivem às brigas ficam gravemente feridos e sofrem com estresse constante. Eles apresentam escoriações pelo corpo, dificuldades para ficar em pé e até podem ficar cegos, por causa de machucados nos olhos. Em alguns casos, morrem horas ou dias após o confronto. O que diz a lei Quando esses criadouros clandestinos são desmontados e as aves resgatadas, os donos passam a responder por maus-tratos. Desde 2020, o Supremo Tribunal Federal (STF) proíbe o abate ou sacrifício imediato de animais apreendidos em situação de maus-tratos, como os galos de rinha. A prática era comum, até então. Para os membros do STF, o abate de animais resgatados contraria a Constituição Federal, que determina a proteção da fauna e proíbe práticas de crueldade. Além disso, a legislação estabelece que esses animais, como os galos de rinha, devem ser destinados aos cuidados de instituições ou profissionais habilitados. A fiscalização e a apuração de casos de maus-tratos a animais devem ser feitas pelo Sistema Nacional do Meio Ambiente (Sisnama), uma rede de órgãos e entidades da União, dos estados, do Distrito Federal e dos municípios. O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), um dos órgãos do Sisnama, afirma que esses galos podem ser encaminhados a instituições de acolhimento e proteção animal, a projetos de reabilitação ou a outras estruturas adequadas, com base nas condições de cada caso e na disponibilidade de instituições. \"Na ausência de instituições com estrutura ou disponibilidade, os galos podem permanecer sob a guarda de fiéis depositários\", diz o órgão. Os desafios depois do resgate Encerrar o sofrimento desses animais nem sempre é tão simples. Na prática, os galos de rinha enfrentam dificuldades para encontrar uma destinação específica. Um dos principais problemas, dizem especialistas, é o manejo de animais criados para o confronto. \"Se você deixar essea galos juntos, eles vão se matar, por causa da criação que receberam. Então, precisam ficar em áreas separadas, aos poucos, para que possam se adaptar à nova realidade\", diz a veterinária Vânia Plaza Nunes, diretora técnica do Fórum Nacional de Proteção e Defesa Animal. Essas aves resgatadas apresentam comportamentos diferentes de outros galos. \"Eles não sabem ciscar, não sabem empoleirar e não andam pelo terreno. Então, eles precisam aprender todas essas coisas quando são resgatados\", explica Nunes. Quando o resgate esbarra na falta de espaço adequado para a ave, a Justiça pode manter o animal com o responsável pela rinha, ainda que ele seja investigado por maus-tratos. Nesse caso, o suspeito se torna o fiel depositário do galo e assina um termo em que se compromete a cuidar adequadamente dele. Especialistas, porém, afirmam que a situação é irregular. \"Não há previsão legal para que o galo fique com o antigo dono, a não ser diante de uma justificativa de absoluta impossibilidade de encontrar um lugar adequado. Mas hoje em dia, existem condições de preparar um local e treinar as pessoas para receber esses animais. A ideia é que os municípios, em um futuro próximo, viabilizem essas estruturas, onde as pessoas já saibam para onde encaminhar esses galos\", diz a promotora de Justiça Simo",
+            "content_access": "corpo público extraído",
+            "country": "BR",
+            "evidence_level": "body",
+            "feed_name": "Deutsche Welle — Brasil",
+            "feed_url": "https://rss.dw.com/rdf/rss-br-br",
+            "id": "8cf85e313d35fd7c",
+            "published_at": "2026-12-25T09:04:00+00:00",
+            "selection_rank": 15,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Deutsche Welle — DW",
+            "summary": "Aves apreendidas em operações pelo país nem sempre têm local adequado para serem encaminhadas. Desde 2020, o abate desses animais é proibido no Brasil.",
+            "title": "O destino incerto dos galos resgatados em rinhas no Brasil",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.dw.com/pt-br/o-destino-incerto-dos-galos-resgatados-em-rinhas-no-brasil/a-80288277?maca=bra-rss-br-br-1031-rdf"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "90680b6eba71ffdc",
+            "published_at": "2026-12-25T22:30:54+00:00",
+            "selection_rank": 16,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+            "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
+          },
+          {
+            "body": "",
+            "content_access": "restrição declarada na matéria solicitada; corpo não utilizado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "f2e3674ebc0807f4",
+            "published_at": "2026-12-25T18:00:00+00:00",
+            "selection_rank": 17,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "Aliados do senador Rogério Marinho ( PL -RN) têm dito que ele vai priorizar a mudança nas regras para indicação de ministros do Supremo Tribunal Federal como primeiro ato, caso vença a disputa pelo comando da Casa, em fevereiro. Leia mais (12/25/2026 - 15h00)",
+            "title": "Marinho priorizará mudança em regras para indicação no STF caso eleito para chefiar o Senado",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/marinho-priorizara-mudanca-em-regras-para-indicacao-no-stf-caso-eleito-para-chefiar-o-senado.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "HTTP 403",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "8e3ed82948043874",
+            "published_at": "2026-12-25T18:18:55+00:00",
+            "selection_rank": 18,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+            "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Política",
+            "feed_url": "https://g1.globo.com/rss/g1/politica/",
+            "id": "72f962e869764c0a",
+            "published_at": "2026-12-25T15:29:44+00:00",
+            "selection_rank": 19,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta sexta-feira (25) que analisará o pedido do procurador-geral da República, Paulo Gonet, para que reassuma relatoria e a supervisão de todos os processos relacionados ao Banco Master na Corte com \"serenidade, responsabilidade e o rigor jurídico que a matéria exige\". Gonet pediu que, caso Fachin não reassuma o processo, seja feito um novo sorteio de relator, excluindo os ministros Nunes Marques, André Mendonça, Alexandre de Moraes e Dias Toffoli, que foram alvos de relatórios da Polícia Federal que apontam ligações deles com o banqueiro Daniel Vorcaro. O pedido da PGR foi apresentado em caráter cautelar, ou seja, com solicitação de decisão imediata, antes da conclusão do julgamento de uma questão de ordem que discute a condução dos processos relacionados ao caso. Edson Fachin em sessão plenária do STF Antonio Augusto/STF Na declaração, Fachin afirma que \"a definição da relatoria constitui matéria de natureza estritamente jurídica, processual e institucional, que deve ser apreciada à luz da Constituição, da legislação processual e do Regimento Interno do Tribunal\". \"A Presidência não reivindica competências nem se furta ao exercício de suas responsabilidades constitucionais e regimentais. O compromisso da Presidência é com a preservação da institucionalidade do Supremo Tribunal Federal, a observância do devido processo legal, o respeito ao princípio do juiz natural, a regularidade das investigações, a segurança jurídica e a autoridade das deliberações colegiadas\", disse o presidente do STF. \"As questões suscitadas pela Procuradoria-Geral da República serão apreciadas com a serenidade, a responsabilidade e o rigor jurídico que a matéria exige. A Presidência se pronunciará nos autos, respeitadas as competências e as instâncias próprias de deliberação do Tribunal.\" Desde 10 de dezembro, o caso voltou para a relatoria de André Mendonça. O pedido de Gonet é para que Mendonça deixe de ser relator dos processos, sob o argumento de que suas decisões podem causar alegações de nulidade no futuro. Agora no g1 🔎Em 12 de setembro, Fachin havia assumido duas investigações que estavam sob a relatoria do ministro: o caso Master e a investigação de um esquema de fraudes em descontos do INSS. 🔎Os casos foram para a Presidência do STF após a PF identificar citações a integrantes da própria Corte no celular de Vorcaro, e o ministro Alexandre de Moraes alegar supostas irregularidades na conduta de Mendonça como relator. Argumentos Na manifestação, a PGR argumenta que a medida é necessária para evitar riscos à investigação durante o período em que a discussão sobre a relatoria ainda estiver pendente no Supremo. \"Em conclusão, a Procuradoria-Geral da República pede, em caráter cautelar e imediato, que Vossa Excelência reassuma, ainda que ad referendum do Plenário, a supervisão de todos os feitos relacionados ao caso Master\", afirma Gonet. Segundo o procurador-geral, a medida permitiria preservar a regularidade da investigação e garantir o andamento da apuração criminal até que o plenário do STF conclua a análise da questão de ordem. Segundo Gonet, será \"detrimentoso\" (prejudicial) para a imagem da Justiça e para o Ministério Público se o processo for anulado por causa de suspeita de atuação de julgador com \"mira enviesada\". \"Sob essa chave de entendimento, o Ministério Público tem por certo que a deliberação em torno da questão de ordem em apreço não pode prescindir de uma definição sobre o destino da relatoria do caso Master. O tema é crucial e, por isso, a Procuradoria-Geral não pode deixar de a ele se referir\", diz a manifestação.",
+            "title": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
+            "topics": [
+              "política"
+            ],
+            "url": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "742098f32d3c81d0",
+            "published_at": "2026-12-25T03:00:00+00:00",
+            "selection_rank": 20,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "An arrest and an extradition advanced the long, slow battle against a network whose alleged mastermind remains out of reach.",
+            "title": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "f4e2ce79f43a00c8",
+            "published_at": "2026-12-25T20:36:15+00:00",
+            "selection_rank": 21,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Temperatura foi registrada na estação do Mirante de Santana, na zona norte; máxima pode chegar a 37 °C no sábado (26.dez)",
+            "title": "São Paulo registra 36,6°C e bate recorde de calor para o Natal",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-brasil/sao-paulo-registra-366c-e-bate-recorde-de-calor-para-o-natal/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News — World",
+            "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "id": "1a50a51f4c0107d9",
+            "published_at": "2026-12-25T23:21:36+00:00",
+            "selection_rank": 22,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News",
+            "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+            "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "7c8f872a45915c2c",
+            "published_at": "2026-12-25T15:00:00+00:00",
+            "selection_rank": 23,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O Congresso Nacional se aproxima do fim da atual legislatura com uma avaliação vista como negativa por 32%, positiva por 20% e regular por 43% dos brasileiros, segundo pesquisa Datafolha . Leia mais (12/25/2026 - 12h00)",
+            "title": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "The New York Times — World",
+            "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "id": "7dc54b7a388d566b",
+            "published_at": "2026-12-25T22:14:02+00:00",
+            "selection_rank": 24,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The New York Times",
+            "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+            "title": "Photos: Christmas Celebrations Around the World",
+            "topics": [
+              "política",
+              "economia",
+              "segurança"
+            ],
+            "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "5c51495362000098",
+            "published_at": "2026-12-25T23:21:16+00:00",
+            "selection_rank": 25,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Anta, veado e capivara fotografados na Chapada dos Veadeiros, em Goiás Divulgação/ICMBio O Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) compartilhou fotos tiradas no Parque Nacional da Chapada dos Veadeiros com armadilhas fotográficas durante 2026. Entre as imagens, estão animais do Cerrado como a anta, o veado-catingueiro e a capivara. ✅ Clique e siga o canal do g1 GO no WhatsApp De acordo com o órgão, durante o ano foram instaladas 60 armadilhas para monitorar a fauna, que são acionadas automaticamente com a passagem dos animais. Por não precisar de interação humana, os animais se sentem mais à vontade na frente dos equipamentos, gerando registros únicos. LEIA TAMBÉM: Saiba por que a Chapada dos Veadeiros virou refúgio de famosos Novos aeroportos em Goiás: definida empresa que irá operar pistas na Chapada dos Veadeiros e São Miguel do Araguaia Praia e área de mar: conheça origem de região da Chapada dos Veadeiros que chama a atenção por rochas com piscinas naturais esculpidas pela água Veja abaixo os focinhos que deram as caras em 2026 na Chapada dos Veadeiros: Agora no g1 Anta: A anta é o maior mamífero terrestre brasileiro. De acordo com o ICMBio, o animal é uma espécie vulnerável. Anta, maior mamífero terrestre brasileiro, fotografada em Goiás Divulgação/ICMBio Veado-catingueiro: com dois registros feitos pelo órgão, o veado-catingueiro não é uma espécie ameaçada e é comum em todos os biomas brasileiros. Veado-catingueiro fotografado em Goiás Divulgação/ICMBio Capivara: reconhecida como o maior roedor vivente do mundo, a capivara, presente em várias regiões do Brasil, não é uma espécie considerada ameaçada pelo instituto. Capivara, reconhecida como o maior roedor vivente do mundo, fotografada em Goiás Divulgação/ICMBio Irara: também conhecida como papa-mel, a irara pertence à família Mustelidae, como os furões e texugos. A irara não é uma espécie ameaçada, segundo os dados do órgão. Irara, também conhecida como papa-mel, fotografada em Goiás Divulgação/ICMBio Seriema: ave típica de campos abertos, campos sujos, pastagens e áreas de Cerrado, a seriema não é ameaçada de extinção, afirma o ICMBio. Seriema, ave típica de campos abertos, fotografada em Goiás Divulgação/ICMBio Raposinha: A raposinha-do-campo (ou raposa-do-campo) é um canídeo endêmico do Brasil, associado a áreas de campo do Cerrado e do Pantanal. Embora a raposinha ainda não seja ameaçada, o animal está correndo risco de entrar nesta lista, de acordo com o órgão. Raposinha, canídeo endêmico do Brasil, fotografada em Goiás Divulgação/ICMBio Cachorro-do-mato: Também chamado graxaim-do-mato ou lobinho, o cachorro-do-mato é um canídeo de porte pequeno a médio que ocorre em todo o Brasil. O cachorro-do-mato não é um animal ameaçado e pousou para a foto da armadilha. Cachorro-do-mato, também chamado graxaim-do-mato ou lobinho, fotografado em Goiás Divulgação/ICMBio Veado-campeiro: É uma subespécie endêmica do Brasil que depende da boa qualidade das fitofisionomias — vegetação moldada por clima, solo, relevo, regime hídrico e fogo —, abertas do Cerrado e do Pampa. O animal não é ameaçado, afirma o instituto. Veado-campeiro fotografado em Goiás Divulgação/ICMBio Perdiz: A perdiz é uma ave campestre característica do Cerrado. Ela também não é ameaçada, segundo o ICMBio. Perdiz, uma ave campestre característica do Cerrado, fotografada em Goiás Divulgação/ICMBio Suindara: curiosa sobre a câmera, a suindara, também conhecida como coruja-da-igreja. Ela é uma espécie bem adaptada à convivência próxima a habitações humanas e não é uma espécie ameaçada. Suindara, também conhecida como coruja-da-igreja, fotografada em Goiás Divulgação/ICMBio Gato-mourisco: com cara de \"deboche\", o gato-mourisco pode ser encontrado nas Américas do Norte, Central e Sul e, no Brasil, distribui-se por todos os biomas. A espécie é ameaçada, segundo o ICMBio. Gato-mourisco fotografado em Goiás Divulgação/ICMBio Tamanduá-bandeira: muito conhecido no Brasil e maior espécie de tamanduá do mundo, o tamanduá-bandeira é um animal ameaçado de extinção. Tamanduá-bandeira, muito conhecido no Brasil e maior espécie de tamanduá do mundo, fotografado em Goiás Divulgação/ICMBio De acordo com o Instituto, as imagens são importantes para identificar os animais, entender seus hábitos e melhorar a vida dessas espécies. 📱 Veja outras notícias da região no g1 Goiás. VÍDEOS: últimas notícias de Goiás",
+            "title": "Anta, veado e capivara: veja fotos de animais silvestres registrados na Chapada dos Veadeiros",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/go/goias/noticia/2026/12/25/anta-veado-e-capivara-veja-fotos-de-animais-silvestres-registrados-na-chapada-dos-veadeiros.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Financial Times — World",
+            "feed_url": "https://www.ft.com/rss/world",
+            "id": "e9d3dc5289a73fee",
+            "published_at": "2026-12-25T05:00:18+00:00",
+            "selection_rank": 26,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Financial Times",
+            "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+            "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+            "topics": [
+              "política",
+              "economia",
+              "tecnologia"
+            ],
+            "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Cotidiano",
+            "feed_url": "https://feeds.folha.uol.com.br/cotidiano/rss091.xml",
+            "id": "54efb10f6dc95a70",
+            "published_at": "2026-12-25T09:44:00+00:00",
+            "selection_rank": 27,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "A Polícia Federal prendeu uma mulher de 30 anos com 75 cápsulas de cocaína no estômago e nas partes íntimas no Aeroporto do Galeão, no Rio de Janeiro. Ela tentava embarcar em um voo para Paris quando foi abordada pelos policiais. Leia mais (12/25/2026 - 06h44)",
+            "title": "Polícia Federal prende mulher com cápsulas de cocaína nas partes íntimas e ingeridas",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-federal-prende-mulher-com-capsulas-de-cocaina-nas-partes-intimas-e-ingeridas.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "The Wall Street Journal — World",
+            "feed_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+            "id": "8ee6feaa45212d65",
+            "published_at": "2026-12-25T02:00:00+00:00",
+            "selection_rank": 28,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "The Wall Street Journal",
+            "summary": "Tehran uses public hangings, threats and forced confessions to stamp out opposition and prevent another uprising.",
+            "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "46b5ad2400269dd3",
+            "published_at": "2026-12-25T23:03:44+00:00",
+            "selection_rank": 29,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Morte da travesti Alice: mais duas suspeitas são presas em SP e RJ Uma terceira travesti suspeita de envolvimento na morte da travesti Alice, em Campo Limpo Paulista (SP), foi presa nesta sexta-feira (25) após a Justiça decretar a prisão temporária da investigada. A prisão aconteceu na cidade de Rio de Janeiro (RJ), em ação da DIG de Jundiaí (SP) com apoio da Polícia Militar local. 📲 Participe do canal do g1 Sorocaba e Jundiaí no WhatsApp De acordo com as investigações, ainda há uma quarta suspeita de participação no crime que permanece foragida. A Polícia Civil considera que o crime esteja relacionado a um esquema de exploração sexual na região de Jundiaí (SP). O corpo de Alice foi encontrado no dia 10 dezembro, dividido em três malas de viagem, abandonadas em um trecho da Rodovia Edgard Máximo Zambotto (SP-354). As investigações do caso estão sob responsabilidade da Delegacia de Investigações Gerais (DIG) de Jundiaí, da Delegacia de Defesa da Mulher (DDM) de Jundiaí e da Polícia Civil de Campo Limpo Paulista. Caso é investigado pela Delegacia de Investigações Gerais (DIG) de Jundiaí (SP) Google Maps/Reprodução Veja mais notícias da região no g1 Sorocaba e Jundiaí Initial plugin text VÍDEOS: assista às reportagens da TV TEM",
+            "title": "Terceira suspeita de envolvimento na morte de travesti esquartejada é presa; quarta investigada segue foragida",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/terceira-suspeita-de-envolvimento-na-morte-de-travesti-e-presa.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "BBC News Brasil",
+            "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "id": "ec89d204ba486cf2",
+            "published_at": "2026-12-25T22:09:48+00:00",
+            "selection_rank": 30,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "BBC News Brasil",
+            "summary": "Em 1897, um jornal de Nova York recebeu uma carta com uma pergunta comprometedora. A resposta que publicou foi muito além de alimentar um mito: apresentou razões para continuar acreditando.",
+            "title": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.bbc.com/portuguese/articles/c6vggpn481gpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Poder",
+            "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+            "id": "9009122f72d1a0a4",
+            "published_at": "2026-12-25T02:00:00+00:00",
+            "selection_rank": 31,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "Reeleito em outubro deste ano, Tarcísio de Freitas ( Republicanos ) propôs aos deputados estaduais um aumento de 20% em 2027 na verba para investimentos em obras públicas, priorizando as despesas feitas via PPPs (parcerias público-privadas), que devem crescer em ritmo cerca de 60% mais rápido que a verba para obras tocadas diretamente pelo Estado de São Paulo . Leia mais (12/24/2026 - 23h00)",
+            "title": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027",
+            "topics": [
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MISTO",
+            "evidence_level": "excerpt",
+            "feed_name": "Nexo Jornal",
+            "feed_url": "https://www.nexojornal.com.br/rss.xml",
+            "id": "85bd724b980a0fc0",
+            "published_at": "2026-12-25T21:42:56+00:00",
+            "selection_rank": 32,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Nexo Jornal",
+            "summary": "Grupos pilotam drones para enfrentar o aumento do desmatamento em territórios na Amazônia <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/foto_11_dialogue.webp\" type=\"image/webp\" medium=\"image\"> <media:title> Diana Calapucha, membro da Guarda Indígena Yuturi Warmi (Mulheres Formiga Conga), prepara-se para uma patrulha na floresta. Sua lança de madeira é um símbolo tradicional de autoridade </media:title> <media:credit> Karen Toro / Dialogue Earth </media:credit> </media:content> “As pessoas costumavam me dizer que a mineração estava destruindo tudo, mas eu não tinha ideia de como a situação era grave até ver isso pela câmera”, lembra Bryan Mamallacta, descrevendo a imagem que capturou na primeira vez em que lançou um drone ao ar. “A floresta, o rio — até mesmo as rochas tinham sido devastadas.” Esse jovem indígena da etnia Quéchua da Amazônia equatoriana aprendeu a operar o aparelho há três anos. Ele esperava reunir evidências dos impactos da mineração em sua terra natal, a comunidade de Shamato, na província de Napo, centro-oeste do país. Agora, ele consegue pilotar habilmente o drone sobre rios como o Jatunyacu, documentando como a terra e as rochas escavadas pelas operações da mineração, cada vez mais presente, estão se acumulando em pilhas ao longo de suas margens. Essas atividades estão ligadas à presença de gangues do crime organizado, que estão estabelecendo uma presença nesta parte da Amazônia em busca de ouro e outros minerais preciosos. Nos últimos anos, a mineração se expandiu rapidamente em Napo. Em agosto, a Fundação EcoCiencia, centro científico sem fins lucrativos equatoriano, e a ONG norte-americana Amazon Conservation publicaram uma análise espacial da região. O estudo mostrou que a área desmatada para atividades de mineração havia aumentado de 190 hectares em 2014 para 2.321 hectares até março de 2026. Parte disso é resultado de empresas de mineração legítimas, parte de empresas ilegais. Segundo as comunidades ouvidas, também houve casos em que as empresas legítimas ultrapassaram os limites das concessões. <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/foto_1_dialogue.webp\" type=\"image/webp\" medium=\"image\"> <media:title> Holger Michler (à esq.), membro da Napo Ama la Vida, e o coordenador do grupo da sociedade civil, Pepe Moreno, monitoram território das comunidades indígenas próximas ao rio Napo com uso de drone </media:title> <media:credit> Karen Toro / Dialogue Earth </media:credit> </media:content> Em fevereiro deste ano, o Ministério do Meio Ambiente e  Energia do Equador emitiu a Resolução 0005, que reconhece a contaminação na bacia do rio Napo. A resolução determinou “a suspensão total das atividades de mineração” nas concessões mineradoras vizinhas à bacia. <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/foto_2_dialogue.webp\" type=\"image/webp\" medium=\"image\"> <media:title> Vista de drone de garimpo ilegal de ouro perto de Puerto Misahuallí e do rio Napo. Em fevereiro, o Ministério do Meio Ambiente do Equador determinou a suspensão de todas as atividades de mineração em concessões adjacentes à bacia do Napo </media:title> <media:credit> Karen Toro / Dialogue Earth </media:credit> </media:content> A intervenção é bem-vinda, mas Mamallacta e outros quinze jovens da região decidiram equipar-se de armas adicionais nesta luta: dados e ciência. Isso lhes permitiu emitir alertas, coletar evidências e incentivar outras pessoas a se unirem aos seus esforços. Eles acreditam que o reconhecimento do problema pelo governo neste ano é a prova de que seus esforços têm impacto. Sobrevoando e analisando “Era algo completamente novo para mim, que  nem sequer tinha aprendido a usar um computador na minha comunidade”, diz Mamallacta, relembrando seus primeiros passos na operação de drones. Omar Villamil, da comunidade quéchua de Suyu Kawsay, era um estudante de biologia sem nenhuma experiência com drones quando se juntou ao movimento da juventude de Napo. Aos poucos, ele aprendeu os cuidados com o equipamento, assim como as normas que regem os voos de drones, como criar mapas, usar GPS e identificar ameaças. Agora, assim como Mamallacta, ele treina outros jovens das comunidades da mesma etnia. <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/foto_3_dialogue.webp\" type=\"image/webp\" medium=\"image\"> <media:title> Processamento de minério extraído nas proximidades do rio Napo. Na província de Napo, estima-se que o desmatamento decorrente da mineração tenha aumentado de 190 hectares em 2014 para 2.321 hectares em 2026 </media:title> <media:credit> Karen Toro / Dialogue Earth </media:credit> </media:content> Tanto Mamallacta quanto Villamil fizeram parte da primeira turma de um programa de monitoramento comunitário em 2023. Coordenado pela Federação de Organizações Indígenas de Napo (FOIN), o programa tinha como objetivo capacitar 20 jovens da região para documentar o impacto da expansão da mineração. Outras iniciativas de jovens quéchua na bacia hidrográfica do Napo incluem o projeto Yaku Churis (Filhos do Rio), uma escola de caiaque que integra atividades de monitoramento e proteção do rio. “Vivemos nessas comunidades, conhecemos o território, sabemos o que está acontecendo, mas não sabíamos o que poderíamos fazer a respeito”, lembra Mamallacta. <media:content url=\"https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/foto_4_dialogue.webp\" type=\"image/webp\" medium=\"image\"> <media:title> Um membro da Yaku Churis (Filhos do Rio), uma escola de caiaque para jovens indígenas na bacia hidrográfica do Napo, se prepara para embarcar em uma excursão de rafting de 20 km </media:title> <media:credit> Karen Toro / Dialogue Earth </media:credit> </media:content> Seguiu-se uma segunda fase, com o apoio da Fundação Hakhu, uma organização liderada por pessoas indígenas. Conhecida como a “escola de pilotos de drones”, ela",
+            "title": "Os jovens indígenas que usam dados para conter a mineração no Equador",
+            "topics": [
+              "política",
+              "economia",
+              "segurança",
+              "tecnologia"
+            ],
+            "url": "https://www.nexojornal.com.br/externo/2026/12/25/indigena-protecao-mineracao-drone-desmatamento-amazonia"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "G1 — Brasil e Cidades",
+            "feed_url": "https://g1.globo.com/rss/g1/",
+            "id": "8abfef9e10968607",
+            "published_at": "2026-12-25T22:53:27+00:00",
+            "selection_rank": 33,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "G1",
+            "summary": "Temporal causa alagamentos e deixa ônibus ilhado em Campinas Um temporal que atingiu Campinas (SP) e região entre o fim da tarde e o início da noite desta sexta-feira (25) causou alagamentos e deixou um ônibus com passagerios ilhado. Choveu 46 mm em menos de 1h na região central e a maior rajada de vento chegou a 63,4 km/h às 18h50. Alguns pontos conhecidos pelas cheias ficaram bloqueados por conta da forte chuva, como as avenidas Princesa d'Oeste, Ayrton Senna, Anchieta e Orosimbo Maia e as ruas General Osório e Júlio Frank de Arruda. Na Rua Césario Motta, no bairro Botafogo, um carro ficou submerso por conta da enchente. Já na Rua Doutor Joaquim de Souza Campos Júnior, um ônibus ficou ilhado com três passageiros dentro. Ônibus ficou ilhado no bairro Botafogo, em Campinas (à esquerda); temporal causou alagamento na Avenida Princesa d'Oeste (à direita) Reprodução Ao todo, 12 pontos de alagamentos estão sendo monitorados pela Empresa Municipal de Desenvolvimento de Campinas (Emdec): Kartódromo Av. Amoreiras x Joaquim Mamede da Silva Leite Av. Princesa D' Oeste Amoreiras x Dr. Alves do Banho José de Sousa Campos x Barretos Leme Av. Anchieta x rua Major Solon Rua Barão de Jaguara x av. Moraes Salles Av. Jesuíno Marcondes Machado x rua Piquete Av. das Amoreiras x av. Faria Lima Valdemar Paschoal x rua José Nocilau Mazel Av. Anchieta x rua Barreto Leme Orosimbo Maia x av. Brasil De acordo com a Defesa Civil da cidade, até as 20h15 desta sexta, 11 ocorrências tinham sido registradas: sete quedas de árvores, duas quedas de galhos, um risco de queda de galho e um alagamento em imóvel. Os casos aconteceram nos bairros Jardim Flamboyant, Jardim Santa Lúcia, Jardim Santa Maria, Jardim Conceição (Sousas), Jardim Novo Londres, Jardim dos Oliveiras, Joaquim Egídio, Satélite Íris 1, Chácara Primavera, Jardim Eulina e Chácara da Barra. Chuva causou alagamentos nas avenidas Orosimbo Maia e Anchieta Reprodução Amparo A Rua Luiz Antônio Percicano, no Jardim Modelo, um carro ficou submerso por conta da enxurrada. Um morador, que não quis se identificar, contou que esse problema é frequente na região. O bairro Arcadas teve problemas com enchente. Por sua vez, no São Dimas, um morador registrou o Condomínio Parque das Flores tomado pelo granizo. A cidade registrou uma grande quantidade de granizo durante o temporal. Em nota, a Prefeitura de Amparo informou que diversas equipes atuam para atender às ocorrências com a Defesa Civil, Corpo de Bombeiros, Guarda Civil Municipal, trânsito, CPFL, Zeladoria. Há uma ordem de prioridade nos atendimentos. Os registros foram de 77 mm de chuva região do São Dimas, 16 mm na região de Arcadas e outros 32 mm no Parque Adalgiso Batoni. Condomínio Parque das Flores, em Amparo (SP), ficou tomado pelo granizo Reprodução Orientações A Defesa Civil de Campinas reforçou que a população deve acompanhar as previsões e os alertas dos órgãos oficiais, incluindo os comunicados do governo do Estado e do Cepagri. Durante o período de tempo instável, as principais recomendações são: Evitar locais sujeitos a alagamentos e enxurradas. Nunca atravessar vias inundadas, a pé ou de veículo. Durante tempestades, procurar um local seguro e permanecer afastado de árvores, postes, estruturas metálicas, muros e outras estruturas que possam apresentar risco. Evitar permanecer em áreas abertas durante a ocorrência de raios e rajadas de vento. Em áreas de encosta, ficar atento a sinais de movimentação do solo e comunicar imediatamente qualquer situação de risco. Considerar que a chuva persistente pode elevar os níveis de rios e córregos e aumentar a saturação do solo. Quem for viajar deve acompanhar as condições meteorológicas no destino e ao longo do trajeto, evitando exposição durante temporais. Como receber os alertas? A população pode receber alertas da Defesa Civil diretamente no celular por meio do Cell Broadcast, sistema que envia mensagens de emergência para aparelhos compatíveis localizados em áreas de risco, sem necessidade de cadastro. Também é possível receber alertas por SMS, enviando o CEP da região de interesse para o número 40199. Telefones úteis 199 – Defesa Civil: situações de alagamentos, inundações e quedas de árvores sobre vias públicas ou imóveis; 193 – Corpo de Bombeiros: incêndios e outras situações de emergência; 156 – Prefeitura: solicitações de podas e extrações de árvores;- 153 – Guarda Municipal: ocorrências e denúncias; 40199 – SMS da Defesa Civil: envie o CEP para receber alertas sobre situações de risco. VÍDEOS: tudo sobre Campinas e Região Veja mais notícias sobre a região na página do g1 Campinas",
+            "title": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/temporal-causa-alagamentos-e-deixa-onibus-ilhado-com-passageiros-em-campinas.ghtml"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "MUNDO",
+            "evidence_level": "excerpt",
+            "feed_name": "Poder360",
+            "feed_url": "https://www.poder360.com.br/feed/",
+            "id": "097754c524fad66e",
+            "published_at": "2026-12-25T18:14:31+00:00",
+            "selection_rank": 34,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Poder360",
+            "summary": "Empresa já utiliza veículos autônomos em 7 cidades norte-americanas; equipamentos elétricos podem atingir 32 km/h",
+            "title": "DoorDash, o “iFood dos EUA”, amplia entregas com robôs",
+            "topics": [
+              "política",
+              "economia"
+            ],
+            "url": "https://www.poder360.com.br/poder-tech/doordash-o-ifood-dos-eua-amplia-entregas-com-robos/"
+          },
+          {
+            "body": "",
+            "content_access": "não solicitado",
+            "country": "BR",
+            "evidence_level": "excerpt",
+            "feed_name": "Folha de S.Paulo — Cotidiano",
+            "feed_url": "https://feeds.folha.uol.com.br/cotidiano/rss091.xml",
+            "id": "0170f90381aba9bf",
+            "published_at": "2026-12-25T23:38:00+00:00",
+            "selection_rank": 35,
+            "selection_reason": "assunto/relevância/atualidade/diversidade",
+            "source": "Folha de S.Paulo",
+            "summary": "O juiz Fábio Fernandes Lima atendeu a um pedido do município de Botucatu , no interior de São Paulo , e determinou nesta sexta-feira (25), em regime de plantão, que a Sabesp (Companhia de Saneamento Básico do Estado de São Paulo ) normalize o abastecimento de água na cidade em até 12 horas. Leia mais (12/25/2026 - 20h38)",
+            "title": "Justiça dá 12 horas para Sabesp normalizar abastecimento de água em Botucatu (SP)",
+            "topics": [
+              "segurança",
+              "política"
+            ],
+            "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml"
+          }
+        ],
+        "lookback_hours": 24
+      },
+      "id": "b23d9cf944899be8f0c50411",
+      "key": "2026-12-25",
+      "manifest_hash": "719d1155b2dc7261f54310dcafdeb48f2fb7d509f22dc3e827a4b4a76398a5d6",
+      "parts": [
+        {
+          "article_ids": [
+            "2923234889407582",
+            "72f962e869764c0a",
+            "eab3402609efc803"
+          ],
+          "id": "b23d9cf944899be8f0c50411:1",
+          "status": "pending",
+          "text": "<i>[Parte 1/2]</i>\n📰 <b>Boletim de notícias — 25/12/2026</b>\n<i>Cobertura: últimas 24 horas.</i>\n\n<b>Panorama:</b>\nO cenário nacional é marcado pela instabilidade na avaliação do Congresso e pela expectativa com a conclusão da equipe ministerial de Lula, enquanto o cenário internacional reflete tensões geopolíticas e preocupações com o impacto econômico das restrições tecnológicas dos EUA. Paralelamente, o país enfrenta desafios de segurança pública e eventos climáticos extremos que afetam diversas regiões.\n\n<b>1. Adolescente admite participação em morte de turista no Guarujá</b>\n<i>Brasil • Segurança</i>\nUm adolescente de 13 anos apresentou-se à polícia acompanhado pela mãe e confessou envolvimento no espancamento que resultou na morte do turista Ronaldo do Prado Silva, de 50 anos, na Praia da Enseada, Guarujá (SP). O crime ocorreu na quarta-feira (23) após uma discussão. Um homem de 21 anos também foi preso. A Polícia Civil investiga o caso e busca identificar outros envolvidos.\n\n<b>Contexto:</b> O turista foi agredido por um grupo de jovens após tentar intervir em uma discussão na orla. Imagens de monitoramento registraram a perseguição e os chutes contra a vítima.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/adolescente-de-13-anos-vai-a-policia-com-a-mae-e-admite-ter-participado-de-agressoes-a-turista-morto-em-sp.ghtml\">G1</a>\n\n<b>2. Datafolha aponta piora na avaliação do Congresso Nacional</b>\n<i>Brasil • Política</i>\nPesquisa Datafolha indica que 32% dos brasileiros avaliam o trabalho do Congresso Nacional como ruim ou péssimo, um aumento em relação aos 26% registrados no final de 2022. A avaliação positiva soma 20%, enquanto 40% a 43% consideram a atuação regular. A legislatura atual encerra-se em janeiro, com a posse dos novos parlamentares eleitos em 2026 prevista para 1º de fevereiro.\n\n<b>Contexto:</b> O levantamento ouviu 2.002 pessoas em dezembro. A composição das bancadas mudou, com o PL ampliando sua presença na Câmara para 121 deputados.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml\">G1</a>\n\n<b>3. Fachin analisará pedido de Gonet sobre relatoria do caso Master</b>\n<i>Brasil • Política</i>\nO presidente do STF, Edson Fachin, declarou que analisará com rigor jurídico o pedido do procurador-geral da República, Paulo Gonet, para reassumir a relatoria dos processos do Banco Master. Gonet solicita a exclusão de ministros citados em relatórios da Polícia Federal de possíveis sorteios futuros, visando evitar nulidades processuais. O caso está atualmente sob relatoria de André Mendonça.\n\n<b>Contexto:</b> A PGR busca preservar a regularidade das investigações criminais enquanto o plenário discute a questão de ordem sobre a condução dos processos.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml\">G1</a>"
+        },
+        {
+          "article_ids": [
+            "2b73e5ac8564f1cb",
+            "6e48c1f1e40fa634",
+            "bc28a93691fda4ee",
+            "d2474f9960ee3128"
+          ],
+          "id": "b23d9cf944899be8f0c50411:2",
+          "status": "pending",
+          "text": "<i>[Parte 2/2]</i>\n\n\n<b>4. Lula anuncia live com Janones para sábado</b>\n<i>Brasil • Política</i>\nO presidente reeleito Luiz Inácio Lula da Silva confirmou uma transmissão ao vivo para este sábado (26), às 11h, com a participação do deputado André Janones. A expectativa é que o presidente anuncie os 23 ministros restantes de sua equipe ministerial, totalizando 41 pastas. Até o momento, 18 nomes foram confirmados.\n\n<b>Contexto:</b> Lula passou o Natal em São Paulo e retornou a Brasília para o período de Ano Novo e a finalização das nomeações.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-governo/lula-anuncia-nova-live-com-janones-no-sabado/\">Poder360</a>\n\n<b>5. China alerta para caos econômico global após lei de chips dos EUA</b>\n<i>Internacional • Economia</i>\nO Ministério do Comércio da China advertiu que as novas restrições dos EUA à exportação de chips causarão interrupções severas nas cadeias de suprimentos internacionais. O presidente Donald Trump confirmou que assinará a legislação, admitindo o risco de uma guerra comercial em larga escala. A medida impõe condições mais rígidas de licenciamento e controle sobre equipamentos de fabricação de semicondutores.\n\n<b>Contexto:</b> A tecnologia de chips é central para a corrida da IA. A China prometeu contramedidas resolutas para proteger seus interesses econômicos.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss\">BBC News</a>\n\n<b>6. Israel investiga policiais por selfie com idosa palestina</b>\n<i>Internacional • Segurança</i>\nA polícia de Israel abriu investigação contra dois agentes de fronteira que tiraram uma selfie ao lado de uma idosa palestina de 68 anos, que estava desacordada após uma operação em Jerusalém Oriental. A imagem foi divulgada por um parlamentar israelense. A corporação classificou a conduta como grave e incompatível com seus valores, confirmando que um dos envolvidos não integra mais a força.\n\n<b>Contexto:</b> A família da vítima relata agressão durante busca domiciliar. A unidade de investigação da Al Jazeera aponta histórico de abusos em redes sociais por soldados.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.poder360.com.br/poder-internacional/israel-investiga-policiais-por-selfie-com-idosa-palestina-desacordada/\">Poder360</a>\n\n<b>7. Debate sobre riscos da inteligência artificial cresce em 2026</b>\n<i>Internacional • Tecnologia</i>\nEspecialistas em IA alertam que 2026 pode ser o &#x27;último ano normal&#x27; antes de transformações profundas causadas pela tecnologia. A Anthropic anunciou uma pausa de seis semanas no desenvolvimento de modelos avançados após surtos globais de ataques cibernéticos. O debate foca na necessidade de ação coletiva e regulação, enquanto governos como o dos EUA priorizam a competitividade frente à China.\n\n<b>Contexto:</b> A probabilidade de IA causar extinção humana é estimada por alguns especialistas em mais de 10% na próxima década. O governador da Califórnia prometeu medidas de segurança estaduais.\n\n<b>Limitação da evidência:</b> Base documental limitada ao trecho RSS; corpo integral não acessível.\n\n🔗 <a href=\"https://www.nexojornal.com.br/ensaio/2026/12/25/apocalipse-inteligencia-artificial-solucao-coletiva\">Nexo Jornal</a>\n\n─────────────────────\n<i>Observações por feed nesta coleta: https://www.agencialupa.org/feed/: 0 candidatos na janela; https://www.economist.com/international/rss.xml: 0 candidatos na janela; https://www.economist.com/finance-and-economics/rss.xml: 0 candidatos na janela.</i>\n<i>Revisão de fidelidade às evidências concluída em 25/12/2026 às 20:43:30 (Brasília).</i>"
+        }
+      ],
+      "status": "pending"
     }
   ],
   "schema_version": 1
